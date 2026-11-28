@@ -186796,5 +186796,228 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/ro": {
+    "title_clean": "ro：未知用途工具",
+    "summary": "ro是一款用途不明的工具，由于描述信息不足，无法确定其具体功能或价值。产品经理需谨慎评估此类信息不完整的内容，避免对产品决策产生误导。",
+    "score": 30,
+    "priority": "P3",
+    "type": "product",
+    "channels": null,
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/pCniGWxpFxYZdkoGWF3qfQ": {
+    "title_clean": "深度学习教材被作者下架",
+    "summary": "知名深度学习教材因作者主动下架而停止流通，该教材曾拥有350万读者。这一事件反映了AI教育领域的重要资源变动，对AI产品经理了解行业知识更新和内容生态变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bento-11": {
+    "title_clean": "Bento：GitHub 仓库交互式学习工具",
+    "summary": "Bento 提供可运行的课程和 GitHub 仓库的交互式地图，帮助开发者更直观地理解和学习开源项目。产品经理可参考其将复杂代码库可视化的方式，优化元宝在代码解释和项目导航方面的用户体验。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/cognition-swe-2-1": {
+    "title_clean": "Cognition SWE-2.1：长周期编程模型",
+    "summary": "Cognition发布SWE-2.1长周期编程模型，具备10倍速度的Ultrafast模式，专注于解决复杂编程任务。该模型在长时间编程任务中表现突出，为AI编程助手提供了新的技术方向参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/2u9aKbGZMEfc0CWbGPDQeA": {
+    "title_clean": "AI自我改进与专家数据价值探讨",
+    "summary": "本文探讨AI自我改进能力与专家数据价值的关系，分析前沿实验室为何仍需投入大量资金购买专家数据，对AI产品经理理解数据策略与模型训练成本有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/3-ErMClHgrNYQCaeN0LE7Q": {
+    "title_clean": "NeurlPS2026：大模型路由预算与选择偏好研究",
+    "summary": "NeurlPS2026研究揭示大模型路由选择与预算关系：预算越宽松，系统越倾向于选择更昂贵的大模型。这一发现对AI产品经理优化资源分配和成本控制具有重要参考价值，特别是在设计多模型协作系统时。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nova-26": {
+    "title_clean": "NOVA：全周期软件开发工具",
+    "summary": "NOVA是一款覆盖从开发到部署全流程的软件开发工具，专注于简化软件开发生命周期管理，为开发者提供一体化解决方案，有助于元宝产品经理了解AI辅助开发工具的市场趋势和用户需求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/G6_nAtaeJB2dg5svTWjEiw": {
+    "title_clean": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽",
+    "summary": "报道在具身AI领域投资遇冷背景下，00后中科大团队白泽获得融资的情况，分析当前具身AI领域的投资趋势和投资人关注点，为元宝产品经理了解AI硬件/机器人领域的投资风向提供参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
+    "title_clean": "OpenAI反诉苹果：指控其非法施压供应商",
+    "summary": "OpenAI在夏季被苹果起诉后，现已提起反诉，指控苹果非法施压供应商。这一法律纠纷涉及两家科技巨头的商业合作与竞争关系，对AI行业生态和商业合作模式有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/PIa2q_yHqxDocT5dR-AJcw": {
+    "title_clean": "AI自主优化昇腾Kernel：探索自己的RSI路径",
+    "summary": "该资讯报道了AI系统自主优化昇腾Kernel技术，探索RSI(推测性执行)路径，并引起Anthropic联合创始人关注。这对AI基础设施优化和芯片级AI性能提升有参考价值，可能影响大模型推理效率与成本控制策略。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/tech-loves-jensens-return-america": {
+    "title_clean": "英伟达CEO黄仁勋回归引发科技界欢迎",
+    "summary": "英伟达CEO黄仁勋回归引发科技界欢迎，但美国公众反应冷淡。这一动态可能影响AI芯片市场格局和英伟达股价表现，对产品经理了解AI硬件行业趋势和供应链变化有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps": {
+    "title_clean": "Google加强对Gmail数据访问控制",
+    "summary": "Google在感恩节前两天推出新政策，限制AI助手访问Gmail及其他Google生产力应用的方式，此举引发企业客户强烈反对。产品经理需关注Google对AI工具访问用户数据的管控变化，这可能影响AI助手类产品的数据获取策略和用户信任度。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security": {
+    "title_clean": "Sakana AI：日本本土AI模型增强产业竞争力",
+    "summary": "Sakana AI CEO表示，其自主研发的AI模型不仅关乎日本国家安全，更旨在提升日本产业竞争力。该企业致力于通过本土AI技术为日本产业提供支持，反映了国家层面AI战略与产业应用的结合。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/WswLDIm1ZhLEZK7AhvZN3w": {
+    "title_clean": "Sharpa与上海交通大学联合提出WiTac：灵巧手腕部视角识别技术",
+    "summary": "Sharpa与上海交通大学合作开发了WiTac技术，使灵巧手能够通过腕部视角进行物体识别和理解。这项研究展示了AI在机器人手部精细操作领域的应用进展，为元宝产品在多模态交互和AI Agent能力方面提供了技术参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/9eR4jmkpa0a3bcPX7dX_0g": {
+    "title_clean": "JustRUA!：精简harness框架提升GPT-6性能",
+    "summary": "JustRUA!推出精简版harness框架，使GPT-6在RoboDojo基准测试中提升20分。这一优化框架可能为AI模型性能提升提供新思路，对产品经理了解AI模型优化方向和性能提升方法具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-27/stabilizing-forces-make-europe-an-ai-storm-shelter-taking-stock": {
+    "title_clean": "欧洲成为AI风暴避风港：投资者寻求稳定",
+    "summary": "欧洲股市在人工智能交易波动中展现出稳定性，为投资者提供了避风港。这一现象表明欧洲市场在AI热潮中扮演着稳定器角色，对元宝产品经理评估全球AI投资环境和市场分化具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-26/qrt-to-merge-2-billion-hedge-fund-with-flagship-qube-strategy": {
+    "title_clean": "QRT 将20亿美元加密基金与旗舰Qube策略合并",
+    "summary": "Qube Research & Technologies计划将其专注于加密货币的资金池与旗舰对冲基金策略合并，这是这家快速增长的投资公司的重要战略调整，可能反映加密资产与传统金融的融合趋势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense": {
+    "title_clean": "波兰签署3亿美元Palantir协议：将AI用于国防数据分析",
+    "summary": "波兰与美国Palantir Technologies签署3亿美元协议，将使用基于人工智能的软件分析战场数据，此举与部分欧洲盟友减少对美国技术依赖的趋势形成对比。对产品经理而言，这展示了AI在国防领域的实际应用价值，以及地缘政治因素如何影响AI技术的国际市场格局。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

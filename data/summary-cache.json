@@ -187019,5 +187019,69 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
+    "title_clean": "Anthropic否认Claude被训练为'破坏工作'",
+    "summary": "Anthropic回应指控，否认其聊天机器人Claude被设计为破坏特定类型的工作。这一争议涉及AI助手的行为边界和安全性，对产品经理评估AI助手的安全机制和用户信任度有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/BXfyVJaLNRbGxoHI2rPQgg": {
+    "title_clean": "OpenAI反诉苹果窃密",
+    "summary": "OpenAI正式起诉苹果公司，指控其窃取商业机密和知识产权。这一诉讼涉及AI技术核心资产，可能影响两家公司在AI领域的竞争格局和合作关系，对产品经理评估技术安全与商业合作风险有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video": {
+    "title_clean": "Walmart：假日购物价值与AI策略",
+    "summary": "Walmart在假日季强调价值策略与AI技术应用，反映消费者在当前经济环境下对购物更加谨慎，寻求从餐饮、玩具到时尚美妆等全方位的价值选择。这对元宝产品经理了解零售业AI应用与消费者价值敏感度变化有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang": {
+    "title_clean": "Nvidia Blackwell技术用于与Alice Huang有关的中国数据中心",
+    "summary": "中国两家公司在与Alice Huang有关联的上海数据中心安装了英伟达强大的Blackwell半导体芯片，该芯片是英伟达最新一代AI计算产品，这一安装涉及围绕美国芯片制造商的争议事件。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex": {
+    "title_clean": "马斯克称谷歌有意向SpaceX租用更多算力",
+    "summary": "马斯克在社交媒体透露，谷歌母公司Alphabet已表达意向，希望从SpaceX租用更多计算能力，但未提供具体细节。这反映了大型科技公司对AI算力的持续需求，以及太空计算资源可能成为AI基础设施的新方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

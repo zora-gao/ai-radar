@@ -187083,5 +187083,116 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/yalqen-browser": {
+    "title_clean": "Yalqen Browser：面向开发者的开源Arc替代浏览器",
+    "summary": "Yalqen Browser是一款开源浏览器，定位为Arc浏览器的替代品，专门为开发者群体设计。作为Arc浏览器的开源替代方案，它可能提供类似的功能特性，但面向开发者的特定需求进行了优化，为产品经理提供了浏览器产品差异化设计的参考方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/skillland": {
+    "title_clean": "Skillland：AI Agent技能评分平台",
+    "summary": "Skillland是一个为AI Agent提供技能评分的平台，用户可以在安装前评估Agent技能的质量和适用性，帮助产品经理了解AI Agent技能评估和筛选机制的市场需求。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/pulldog": {
+    "title_clean": "Pulldog：移动端PR管理工具",
+    "summary": "Pulldog是一款移动端PR管理工具，让用户能够随时随地处理所有Pull Request。产品经理可关注其移动优先的代码协作模式，思考如何将类似轻量化、随时可用的交互理念应用到AI助手的工作流管理场景中。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nextcloud": {
+    "title_clean": "Nextcloud Office Desktop：开源办公套件",
+    "summary": "Nextcloud Office Desktop是欧洲推出的开源办公套件，作为Microsoft Office的替代方案。这对元宝产品经理有参考价值，因为开源办公工具的发展可能影响AI助手在办公场景的集成机会和竞争格局。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/dissnation": {
+    "title_clean": "DissNation：嘻哈 diss 曲库与解析平台",
+    "summary": "DissNation 是一个嘻哈 diss 曲库平台，收录各类 diss 音乐作品并提供隐藏含义解析。对于产品经理而言，该平台展示了垂直领域内容聚合与深度解析的产品模式，可参考其在特定文化圈层中的内容组织与用户互动方式。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/rudimate": {
+    "title_clean": "Rudimate：AI鼓点节奏生成工具",
+    "summary": "Rudimate是一款AI音乐工具，可生成鼓点节奏、读取乐谱并支持用户跟随演奏。对于元宝产品经理而言，这展示了AI在音乐创作辅助领域的应用场景，可作为多模态交互和垂直领域AI服务的参考案例。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/voice-cursor": {
+    "title_clean": "Voice Cursor：语音控制电脑工具",
+    "summary": "Voice Cursor是一款语音控制工具，用户可通过语音指令直接操作电脑，实现无需键盘鼠标的交互方式。该产品对元宝产品经理有参考价值，可作为语音交互AI助手在电脑操作场景的应用案例，探索语音控制替代传统输入方式的用户体验可能性。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says": {
+    "title_clean": "英国流媒体用户将需支付BBC许可费",
+    "summary": "英国计划改革公共广播机构BBC的资助方式，要求Netflix和Amazon Prime Video等流媒体服务的用户支付BBC许可费。这一政策变化可能影响全球流媒体平台的商业模式和用户付费策略，对元宝产品经理了解内容付费机制和监管趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bobble-do": {
+    "title_clean": "Bobble.do：Mac系统个性化头像生成工具",
+    "summary": "Bobble.do是一款为Mac用户设计的个性化头像生成工具，可将用户照片制作成可爱的摇头玩偶风格头像。产品经理可关注此类个性化表达工具在AI助手产品中的应用潜力，以及如何将用户照片转化为有趣互动元素的产品设计思路。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

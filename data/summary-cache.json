@@ -187357,5 +187357,101 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings": {
+    "title_clean": "非洲最大炼油厂IPO为非洲企业上市提供蓝图",
+    "summary": "尼日利亚富豪Aliko Dangote的巨型炼油厂上市将为寻求通过非洲大陆财富融资增长的企业提供模板。这一事件展示了非洲资本市场的发展潜力，对元宝产品经理了解新兴市场资本运作模式具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aide-4": {
+    "title_clean": "Aide：Mac极简活动监控工具",
+    "summary": "Aide是一款面向Mac的极简活动监控工具，帮助用户系统性地追踪和管理日常活动。对于元宝产品经理而言，这类轻量级监控工具的设计理念可能启发我们在AI助手中如何简化用户行为追踪与反馈机制。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-30/the-economics-of-a-shrinking-population": {
+    "title_clean": "人口减少的经济影响：投资者应对策略",
+    "summary": "本文探讨全球人口停止增长对经济的影响，以及投资者应如何应对。内容包含人口学家Paul Morland和Equitile创始人George Cooper的观点，分析人口结构变化带来的经济挑战与机遇。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/singapore-prosus-spinout-targets-100-million-debut-fund": {
+    "title_clean": "Sitara Capital：新加坡风投机构设立1亿美元首支基金",
+    "summary": "新加坡风投机构Sitara Capital由Prosus前高管创立，宣布设立首支1亿美元基金，成为东南亚低迷募资环境中的亮点。该机构专注于东南亚市场，对元宝产品经理了解区域AI投资趋势和潜在合作机会有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia": {
+    "title_clean": "英伟达芯片分配机制解析",
+    "summary": "本文探讨英伟达CEO黄仁勋如何管理公司芯片在云客户间的分配机制，随着市场对芯片供应紧张的关注增加，这一分配策略对AI服务提供商获取计算资源具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
+    "title_clean": "Rocket：印度代码协作平台关闭",
+    "summary": "Rocket是印度一家获得Accel和Salesforce Ventures投资的代码协作平台，现因投资者取消计划中的融资轮而面临资金耗尽，即将关闭。这反映了AI开发工具领域的竞争激烈和融资环境变化，对元宝在类似领域的商业化策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/u-s-black-friday-sales-online-top-13-billion": {
+    "title_clean": "美国黑色星期五线上销售额创新高",
+    "summary": "美国消费者在黑色星期五当天线上消费达131亿美元，创下历史新高，与此同时实体店购物增速放缓。这一趋势表明消费者购物习惯正加速向线上转移，对AI助手在电商场景中的应用和用户购物行为分析具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/rfEfDkrVhlu1XieBbg-H4Q": {
+    "title_clean": "Karpo：开源快思考浏览器Agent",
+    "summary": "Karpo是一款开源的浏览器Agent，提供旗舰级性能，运行速度是传统方案的2倍，同时仅消耗8%的计算成本。这款产品对元宝产品经理在AI Agent性能优化和成本控制方面具有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

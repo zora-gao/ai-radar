@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-11-30T06:22:17.338Z",
+  "generated_at": "2026-11-30T18:47:54.383Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "name": "Kimi Pro Latest",
+      "vendor": "Moonshot AI",
+      "vendor_slug": "moonshotai",
+      "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "created_at": "2026-11-30T14:10:03Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.24,
+      "price_out": 8.152,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "description_zh": null
+    },
+    {
+      "id": "stepfun/step-5",
+      "name": "Step 5",
+      "vendor": "Stepfun",
+      "vendor_slug": "stepfun",
+      "url": "https://openrouter.ai/stepfun/step-5-20261130",
+      "created_at": "2026-11-30T06:15:25Z",
+      "context_length": 1000000,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1,
+      "price_out": 2.7,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+      "description_zh": null
+    },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "name": "LingSante 3.1 Air VL",
@@ -25,6 +75,30 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
+      "description_zh": null
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "name": "Ling 3.2 Air",
+      "vendor": "Inclusionai",
+      "vendor_slug": "inclusionai",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-air-20261125",
+      "created_at": "2026-11-25T06:52:40Z",
+      "context_length": 262144,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.5,
+      "price_out": 1,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
       "description_zh": null
     },
     {
@@ -441,8 +515,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.035,
-      "price_out": 0.141,
+      "price_in": 0.07,
+      "price_out": 0.281,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -651,30 +725,6 @@
       "supports_reasoning": true,
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
       "description_zh": "Gemini 4 Carbon 是 Google 的前沿 Gemini 4 模型，用于编码、代理和复杂推理工作。它接受文本、图像、音频、视频和文件输入，支持长解码..."
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "name": "Nex-N2.6",
-      "vendor": "Nex Agi",
-      "vendor_slug": "nex-agi",
-      "url": "https://openrouter.ai/nex-agi/nex-n2.6-20261110",
-      "created_at": "2026-11-10T03:46:19Z",
-      "context_length": 262144,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.12,
-      "price_out": 0.4,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Nex-N2.6 is an agentic model from Nex AGI, built on GLM-5.3-Flash with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-      "description_zh": "Nex-N2.6 是 Nex AGI 的代理模型，基于 GLM-5.3-Flash 构建，具有约 321B 参数。它适合计算机使用、编码和涉及工具的长期任务。与...相比"
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -1287,8 +1337,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.15,
-      "price_out": 0.6,
+      "price_in": 0.075,
+      "price_out": 0.3,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1311,8 +1361,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.3,
-      "price_out": 1.2,
+      "price_in": 0.15,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1414,54 +1464,6 @@
       "supports_reasoning": true,
       "description": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient...",
       "description_zh": "Ternary Bonsai 2 9B 是 PrismML 的紧凑、开放权重语言模型，适用于对话式 AI、推理和工具使用。它基于 Qwen3.5 构建，使用打包成 2 位的三元权重来实现高效..."
-    },
-    {
-      "id": "moondream/moondream3-preview",
-      "name": "Moondream 3 Preview",
-      "vendor": "Moondream",
-      "vendor_slug": "moondream",
-      "url": "https://openrouter.ai/moondream/moondream3-preview-20261013",
-      "created_at": "2026-10-15T22:13:05Z",
-      "context_length": 32000,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.3,
-      "price_out": 2.5,
-      "is_free": false,
-      "supports_tools": false,
-      "supports_reasoning": true,
-      "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-      "description_zh": "Moondream 3 Preview 是 Moondream 的视觉语言模型，具有 9B 总参数和 2B 活跃参数（专家混合）。它处理视觉问答、字幕、OCR 和图像视觉推理，..."
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "name": "Moondream 3.1",
-      "vendor": "Moondream",
-      "vendor_slug": "moondream",
-      "url": "https://openrouter.ai/moondream/moondream3.1-9b-a2b-20261013",
-      "created_at": "2026-10-15T22:12:53Z",
-      "context_length": 32000,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.3,
-      "price_out": 2.5,
-      "is_free": false,
-      "supports_tools": false,
-      "supports_reasoning": true,
-      "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-      "description_zh": "Moondream 3.1 是 Moondream 的视觉语言模型，是 Moondream 3 Preview 的后继者，具有 9B 总参数和 2B 活动参数（专家混合）。它处理视觉问答、字幕、OCR 和..."
     },
     {
       "id": "meta/muse-spark-open",

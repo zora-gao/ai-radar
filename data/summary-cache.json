@@ -188024,5 +188024,535 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/besydr": {
+    "title_clean": "Besydr：AI编程代理自我学习监督工具",
+    "summary": "Besydr是一款专为AI编程代理设计的自我学习监督工具，能够帮助编程代理自主学习并改进代码质量。这类工具对元宝产品经理有参考价值，特别是在AI代理的自我学习和任务监督方面，可能启发元宝在代码辅助场景的产品设计。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/tend-6": {
+    "title_clean": "Tend：付费会议预约工具",
+    "summary": "Tend是一个允许他人预约付费会议的平台，帮助专业人士将时间转化为收入来源。该工具为元宝产品经理提供了关于AI助手商业化模式的参考，特别是如何将对话服务转化为直接变现渠道。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/orthogonal": {
+    "title_clean": "Orthogonal：AI代理数据交易平台",
+    "summary": "Orthogonal是一个专门为AI代理设计的数据交易平台，旨在解决AI代理获取和处理数据的需求。这一平台的出现反映了AI代理生态系统中数据服务的重要性，为元宝产品经理在构建AI代理服务时提供了数据获取和商业化模式的重要参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aws-quick-docs-sheets-slides": {
+    "title_clean": "AWS Quick Docs, Sheets & Slides：亚马逊AI办公套件",
+    "summary": "亚马逊推出AI原生办公套件，作为Microsoft Office的替代品，包含文档、表格和幻灯片功能。这表明科技巨头正加速布局AI办公领域，对元宝在办公场景的AI助手功能开发具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/inba": {
+    "title_clean": "Inba：AI代理群聊协作工具",
+    "summary": "Inba是一个群聊平台，允许用户的AI代理之间共享上下文信息，实现多AI协作。这种设计有助于解决多AI系统间的信息孤岛问题，为元宝产品经理在构建多AI协作场景和提升AI代理间通信效率方面提供了参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bare-page": {
+    "title_clean": "Bare Page：极简笔记工具",
+    "summary": "Bare Page是一款极简主义笔记工具，专注于提供单页面的快速记录功能，适合用户即时捕捉想法和笔记。产品经理可参考其极简设计理念，为元宝增加轻量级笔记功能，满足用户快速记录需求。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/tally-15": {
+    "title_clean": "Tally：AI记账工具",
+    "summary": "Tally是一款AI驱动的记账应用，能够自动追踪用户的消费支出。这款产品通过AI技术简化个人财务管理流程，为用户提供便捷的支出记录和分析功能，对元宝在金融服务场景下的AI应用具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/orchestra-personal": {
+    "title_clean": "Orchestra Personal：AI聊天与文件共享记忆工具",
+    "summary": "Orchestra Personal是一款AI工具，为用户的聊天、编程会话和文件提供共享记忆功能，帮助用户在不同场景间保持上下文连贯性，提升AI助手的使用体验和效率。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/browser-layer": {
+    "title_clean": "Browser Layer：AI代理终端浏览器",
+    "summary": "Browser Layer是一款专为AI代理设计的终端浏览器工具，使AI能够直接在浏览器环境中执行操作。这一产品解决了AI代理与网页交互的技术障碍，为元宝产品经理提供了AI代理能力扩展的新思路，特别是在自动化网页操作和跨应用服务场景方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/upgaze": {
+    "title_clean": "Upgaze：MacBook摄像头提词器工具",
+    "summary": "Upgaze是一款在MacBook刘海屏摄像头旁提供提词器功能的应用，帮助用户在视频通话或录制时查看提示内容，提升演讲和视频内容的流畅性。该工具针对MacBook用户解决了需要频繁看笔记但又要保持眼神接触的痛点，对元宝在多场景应用和硬件适配方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/xiaomi-lens-0": {
+    "title_clean": "Xiaomi-Lens-0：像素级物体识别开源模型",
+    "summary": "小米发布名为Xiaomi-Lens-0的40亿参数开源模型，具备像素级物体识别能力，能够精确定位图像中的物体。这对AI助手和图像识别领域的产品经理具有重要参考价值，展示了小米在计算机视觉技术上的进展。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/parallel-4": {
+    "title_clean": "Parallel AI for Google Ads：Google广告智能管理工具",
+    "summary": "Parallel AI推出专门针对Google Ads的广告管理工具，帮助用户审核、构建和运行广告活动，旨在优化广告支出并提高广告效果。该工具为元宝产品经理提供了AI在广告营销领域的应用参考，特别是如何将AI技术应用于特定场景的广告管理。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nullfar": {
+    "title_clean": "nullfar：零配置加密视频通话工具",
+    "summary": "nullfar是一款基于WebRTC技术的视频通话工具，无需任何设置即可进行加密的视频通话。它为用户提供了一种简单、安全的视频通信解决方案，可能对元宝在视频交互功能开发方面提供参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/truedraft-cad": {
+    "title_clean": "TrueDraft CAD：浏览器端开源多层平面图CAD工具",
+    "summary": "TrueDraft CAD是一款开源的2D/3D多层平面图CAD工具，可直接在浏览器中使用。它为产品经理提供了轻量级CAD解决方案的可能性，无需安装专业软件即可进行建筑设计，这对需要简化设计流程或提供在线设计服务的AI助手产品具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/rystic": {
+    "title_clean": "Rystic：AI Agent测试模拟器",
+    "summary": "Rystic提供真实的API模拟器，用于测试AI Agent的功能和性能。产品经理可参考其如何解决Agent测试中的环境模拟问题，为元宝的Agent测试能力建设提供思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/obvious": {
+    "title_clean": "Obvious：AI软件开发工厂构建工具",
+    "summary": "Obvious是一款帮助用户构建软件开发工厂的工具，可能通过AI技术自动化软件开发流程，提高开发效率。对于元宝产品经理而言，这类工具可能启发AI在软件开发场景的应用，以及如何将AI能力整合到产品开发流程中。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/conviction-4": {
+    "title_clean": "Conviction：AI交易策略回测与执行平台",
+    "summary": "Conviction是一个市场创意描述与回测平台，用户可描述市场想法，让AI代理进行回测并实际交易。该产品为AI在金融交易领域的应用提供了新场景，对元宝产品经理探索AI代理在专业领域的自动化执行能力有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hexby-ai": {
+    "title_clean": "Hexby.ai：AI团队协作代码设计工具",
+    "summary": "Hexby.ai是一款允许开发者在代码库中直接与AI代理和团队进行协作的设计工具，它将设计工作直接集成到开发环境中，可能提高团队协作效率和代码设计质量。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/corner-cool": {
+    "title_clean": "Corner.Cool：像素化互联网店铺构建工具",
+    "summary": "Corner.Cool是一款允许用户在虚拟互联网街道上创建像素风格店铺的工具，为电商和虚拟空间展示提供了新思路，对元宝探索虚拟场景交互和创意表达场景有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/624A_DZAjQOI6EltZ5jHFg": {
+    "title_clean": "TRAE宝2.0：开发者智能编程助手",
+    "summary": "TRAE宝2.0全面升级，提供开发者需要的编程助手功能，支持离线开发模式，即使在关机状态下也能进行开发工作，提升了开发效率和灵活性。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/GB5Y3h4y9hNjQHzhKv-8pw": {
+    "title_clean": "大晓Mundo：可编辑交互的世界模型",
+    "summary": "大晓Mundo是一款世界模型产品，实现了模型的编辑、交互和仿真功能。这一技术突破为AI系统理解物理世界提供了新路径，对元宝产品经理在多模态交互和物理世界理解方面具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/enLPDLvtaoLZh2O866AjtA": {
+    "title_clean": "智源发布原生具身世界系统悟界·Innata-0",
+    "summary": "智源研究院发布了原生具身世界系统悟界·Innata-0，这是一个面向具身智能研究的开放平台，旨在探索AI与物理世界交互的新范式。该系统为AI Agent提供了模拟环境，有助于研究具身智能的感知、决策和执行能力，对开发具有物理世界交互能力的AI助手具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/general-catalyst-invests-500-million-in-software-rollup-aries-global": {
+    "title_clean": "General Catalyst向企业软件收购整合公司Aries Global投资5亿美元",
+    "summary": "Aries Global是一家收购企业软件公司并利用人工智能技术增强其功能的企业，获得了General Catalyst的5亿美元增长融资。这笔投资反映了AI在企业软件整合领域的商业机会，对元宝产品经理了解AI在企业服务场景的应用和商业化路径有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/nomura-ceo-says-ai-will-make-his-job-harder-increase-decisions": {
+    "title_clean": "野村CEO称AI将增加决策难度",
+    "summary": "野村控股CEO冈田元太郎表示人工智能正深刻变革金融机构，包括使其自身工作更具挑战性。这反映了AI在金融决策领域的应用趋势及对高管角色的潜在影响，对元宝产品经理了解AI在专业决策场景中的应用价值有参考意义。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots": {
+    "title_clean": "中国对高性能机器人实施出口管制",
+    "summary": "中国商务部宣布将限制部分可用于军事操作的高性能机器人出口，理由是国家安全考量。这一政策变化可能影响全球机器人供应链，对元宝产品经理评估AI硬件相关服务场景和供应链风险具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/world-s-top-e-commerce-stock-owes-much-to-eu-s-small-parcel-duty": {
+    "title_clean": "欧盟小额包裹关税助力波兰电商平台成为全球最佳电商股",
+    "summary": "欧盟针对中国低成本竞争的小额包裹关税政策，帮助波兰电商平台Allegro成为今年全球表现最佳的主要电商股。这一政策变化为欧洲本土电商平台创造了竞争优势，对元宝产品经理了解区域政策对电商生态的影响具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/china-manufacturing-gauge-shows-slowest-activity-in-three-months": {
+    "title_clean": "中国出口放缓：工厂疲软蔓延至出口企业",
+    "summary": "中国出口企业活动增速降至三个月最低水平，引发对世界第二大经济引擎强度的质疑。这一经济动态可能影响全球供应链，对元宝产品经理评估国际市场风险和用户消费行为变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropic-delays-model-google-edges-forward": {
+    "title_clean": "Anthropic推迟模型发布，谷歌领先一步",
+    "summary": "Anthropic推迟模型发布，而谷歌在AI安全与控制方面取得进展。这反映了AI行业对安全与控制权竞争的加剧，对元宝产品经理了解行业巨头战略方向和安全考量有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/xpeng-says-robots-could-overtake-cars-in-profits-by-decade-s-end": {
+    "title_clean": "小鹏：机器人业务或将在十年内超越汽车业务利润",
+    "summary": "小鹏CEO何小鹏表示，公司人形机器人业务预计在三到五年内将产生超过汽车业务的利润，并设定了雄心勃勃的时间表。这一战略转向表明小鹏正积极布局机器人领域，可能成为未来重要的利润增长点，对AI服务场景和商业化方向有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+    "title_clean": "State of Open Source on Hugging Face：2026年秋季开源状态报告",
+    "summary": "Hugging Face发布2026年秋季开源状态报告，全面展示AI开源模型、工具和生态的发展趋势。报告涵盖模型性能、应用场景、社区活跃度等关键指标，为元宝产品经理提供开源AI技术发展的重要参考，有助于把握行业技术方向和潜在合作机会。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": {
+    "title_clean": "OpenAI最新模型破解历史谜题",
+    "summary": "OpenAI最新模型成功识别出1808年匿名素描本的作者为一位鲜为人知的法国贵族。这一案例展示了AI在历史研究和艺术鉴定领域的潜力，对元宝产品经理评估AI在专业领域的应用能力具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build": {
+    "title_clean": "Cursor：AI编程工具更名为Grok Build",
+    "summary": "SpaceX收购的AI编程工具Cursor更名为Grok Build，此前SpaceX以60亿美元收购了该公司。这一更名反映了马斯克旗下产品线的整合，对AI编程工具市场格局和产品命名策略有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nvidia-adds-three-compliance-security-roles-report-huang": {
+    "title_clean": "Nvidia新增三项合规与安全高管职位",
+    "summary": "Nvidia宣布新增三项合规与安全高管职位，直接向CEO黄仁勋汇报，此举源于美国检方、监管机构和国会调查其芯片如何被用于特定用途。这反映了AI芯片企业在合规与安全方面的战略调整，对元宝产品经理了解AI硬件企业的风险管控与合规架构有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-30/summit-s-cancer-drug-tops-keytruda-in-late-trial-video": {
+    "title_clean": "Summit新一代肺癌疗法优于Keytruda",
+    "summary": "Summit Therapeutics公司的下一代肺癌疗法在关键临床试验中表现优于默克公司的重磅药物Keytruda，这一结果可能改变肺癌治疗格局，为AI药物研发提供成功案例参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-30/ai-debt-boom-upends-credit-s-playbook-for-market-stress-video": {
+    "title_clean": "AI债务热潮颠覆信贷市场传统避险策略",
+    "summary": "今年AI相关债务发行激增，打破了信贷投资者在市场波动时转向更安全债券的传统规则。这一现象表明AI领域正在吸引大量资本投入，可能改变金融市场的风险偏好和投资策略，对元宝产品经理了解AI商业化进程和资本动向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
+    "title_clean": "Google撤销有争议的AI训练政策",
+    "summary": "Google在面临消费者倡导者批评和律师事务所调查后，撤销了其AI训练政策。这一政策变化反映了AI公司在数据使用和隐私保护方面的持续博弈，对元宝产品经理在制定AI训练伦理和数据合规策略方面具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful": {
+    "title_clean": "Apple与新闻媒体达成合作，提升Siri AI实用性",
+    "summary": "Apple正与主流媒体品牌和地方新闻机构建立合作关系，以增强Siri AI的功能。此举与其他AI公司因使用新闻内容面临诉讼形成对比，表明Apple正通过合法途径获取训练数据，提升AI助手的内容理解能力。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest": {
+    "title_clean": "AI客户支持初创公司Decagon寻求60亿美元估值融资与收购意向",
+    "summary": "Decagon是一家AI客户支持初创公司，正寻求以60亿美元的估值进行融资，并吸引了收购方的兴趣。该公司虽未实现疯狂的收入增长，但已产生数亿美元的年收入，反映了AI客户支持领域的高估值趋势。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+    "title_clean": "Netomi：企业级智能代理数字体验平台",
+    "summary": "Netomi推出Agentic Digital Experience Studio，利用OpenAI的前沿智能技术，为企业打造个性化数字体验平台，可根据客户探索行为动态调整品牌数字世界。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns": {
+    "title_clean": "中国限制人形机器人出口：出于安全考虑实施管控",
+    "summary": "中国计划对部分先进人形机器人及相关技术实施出口管制，这是对美国此前类似限制措施的回应。这一政策变化可能影响全球AI机器人供应链，对元宝产品经理评估AI硬件出口风险和供应链多元化有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/microsoft-considered-buying-substack": {
+    "title_clean": "微软曾考虑收购Substack",
+    "summary": "据华尔街日报报道，微软在过去一年曾与Substack进行收购谈判，考虑将这家通讯平台作为其LinkedIn业务的增长助推器。这反映了微软对内容生态和社交网络扩张的战略意图，对元宝产品经理评估内容平台整合与社交网络增值服务有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-11-29/netflix-fox-and-amazon-compete-for-the-next-world-cup": {
+    "title_clean": "Netflix、Fox和Amazon争夺下一届世界杯转播权",
+    "summary": "世界杯刚刚创下电视收视纪录，但多家媒体巨头却选择放弃下一届世界杯转播权。Netflix、Fox和Amazon等公司正在激烈竞争获取世界杯转播权，这反映了流媒体平台与传统媒体在体育内容领域的竞争格局变化，对元宝产品经理了解内容战略和用户行为有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

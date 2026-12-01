@@ -1,8 +1,89 @@
 {
-  "generated_at": "2026-11-30T18:47:54.383Z",
+  "generated_at": "2026-12-01T09:14:10.381Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "name": "Gemini Hydrogen Latest",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
+      "created_at": "2026-11-30T22:02:37Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1.5,
+      "price_out": 7.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+      "description_zh": null
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "name": "Gemini Carbon Latest",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+      "created_at": "2026-11-30T22:02:36Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 2,
+      "price_out": 10,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Gemini Carbon family.",
+      "description_zh": null
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "name": "Gemini Neon Latest",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/~google/gemini-neon-latest",
+      "created_at": "2026-11-30T21:52:59Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 3,
+      "price_out": 15,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Gemini Neon family.",
+      "description_zh": null
+    },
     {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "Kimi Pro Latest",
@@ -1337,8 +1418,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.075,
-      "price_out": 0.3,
+      "price_in": 0.15,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1361,8 +1442,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.15,
-      "price_out": 0.6,
+      "price_in": 0.02,
+      "price_out": 0.2,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1417,80 +1498,6 @@
       "supports_reasoning": true,
       "description": "Glimpse is a multimodal visual reasoning model from Elorian, built for visual understanding and complex visual reasoning in the physical world. It reasons directly over images and video rather than...",
       "description_zh": "Glimpse 是 Elorian 的多模态视觉推理模型，专为物理世界中的视觉理解和复杂视觉推理而构建。它直接通过图像和视频进行推理，而不是......"
-    },
-    {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "name": "Beam 1.0 501B A23B",
-      "vendor": "Reflection",
-      "vendor_slug": "reflection",
-      "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b-20261016",
-      "created_at": "2026-10-16T14:21:39Z",
-      "context_length": 1048576,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.3,
-      "price_out": 1,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
-      "description_zh": "Beam 1.0 是 Reflection 的开放权重推理模型，用于编码和长期代理工作流程。它使用稀疏的专家混合架构，每个令牌有 501B 总数和 23B 活动参数，以及..."
-    },
-    {
-      "id": "prism-ml/ternary-bonsai-2-9b",
-      "name": "Ternary Bonsai 2 9B",
-      "vendor": "Prism Ml",
-      "vendor_slug": "prism-ml",
-      "url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b-20261015",
-      "created_at": "2026-10-16T06:09:55Z",
-      "context_length": 262144,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.08,
-      "price_out": 0.13,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Ternary Bonsai 2 9B is PrismML’s compact, open-weight language model for conversational AI, reasoning, and tool use. Built on Qwen3.5, it uses ternary weights packed into 2 bits for efficient...",
-      "description_zh": "Ternary Bonsai 2 9B 是 PrismML 的紧凑、开放权重语言模型，适用于对话式 AI、推理和工具使用。它基于 Qwen3.5 构建，使用打包成 2 位的三元权重来实现高效..."
-    },
-    {
-      "id": "meta/muse-spark-open",
-      "name": "Muse Spark Open",
-      "vendor": "Meta",
-      "vendor_slug": "meta",
-      "url": "https://openrouter.ai/meta/muse-spark-open-20261015",
-      "created_at": "2026-10-15T17:57:49Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1.25,
-      "price_out": 4.25,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Muse Spark Open is a coding-optimized open-weight model. Trained specifically for agentic coding workflows, it delivers higher first-attempt accuracy, reliable tool calling, and deep codebase understanding across the repos developers...",
-      "description_zh": "Muse Spark Open 是一种编码优化的开放权重模型。它专门针对代理编码工作流程进行了培训，可为存储库开发人员提供更高的首次尝试准确性、可靠的工具调用以及深入的代码库理解......"
     }
   ]
 }

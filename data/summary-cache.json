@@ -188554,5 +188554,590 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/rho": {
+    "title_clean": "Rho Incorporation：企业注册服务平台",
+    "summary": "Rho提供有限责任公司(LLC)和特拉华州C类公司(C-corp)注册服务，帮助企业快速完成公司设立流程。对于元宝产品经理而言，这反映了企业服务场景中AI助手可能介入的行政流程自动化机会。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/couchclash": {
+    "title_clean": "CouchClash：电视多人问答派对游戏",
+    "summary": "CouchClash是一款电视多人问答派对游戏，参与者通过手机进行游戏，将电视作为公共显示界面，适合家庭聚会或朋友社交场景，为产品经理提供了社交游戏与多设备交互的参考案例。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aulopolis-slides": {
+    "title_clean": "Aulopolis 2.0：AI交互式网页演示生成工具",
+    "summary": "Aulopolis 2.0是一款AI工具，可将创意转化为交互式网页演示。产品经理可关注其AI内容生成与交互设计能力，为元宝在演示创作场景提供参考，特别是如何将AI与用户创作流程结合。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/raybeam": {
+    "title_clean": "Raybeam：macOS屏幕共享工具",
+    "summary": "Raybeam是一款macOS平台的应用程序，允许用户共享屏幕的部分区域。对于元宝产品经理而言，这反映了屏幕共享功能在AI助手场景中的应用潜力，特别是在远程协作和演示场景下的多模态交互需求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/wrap-for-mac": {
+    "title_clean": "Wrap：Mac操作记录工具",
+    "summary": "Wrap是一款Mac平台上的操作记录工具，能够追踪并记录用户在电脑上的操作行为。这款产品对产品经理有参考价值，因为它可能启发AI助手如何更好地理解用户操作习惯，提供个性化服务或自动化建议。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/heydot": {
+    "title_clean": "HeyDot：语音唤醒ChatGPT助手",
+    "summary": "HeyDot是一款语音助手工具，用户通过说出'Hey'加自定义名称即可唤醒ChatGPT进行对话。该产品简化了AI语音交互流程，为产品经理提供了语音唤醒AI助手的设计参考，特别是在降低用户使用门槛方面的创新思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nevermind-2": {
+    "title_clean": "Nevermind：AI Agent原生知识库工具",
+    "summary": "Nevermind是一款专为AI Agent设计的知识库工具，旨在提升AI助手的信息处理和知识管理能力。产品经理可关注其如何优化AI的知识获取与调用机制，这对构建更智能的AI助手和Agent服务具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/petal-memory": {
+    "title_clean": "PeTal Memory：AI提示词保存工具",
+    "summary": "PeTal Memory是一款专注于保存和管理AI提示词的工具，帮助用户保存项目中的AI提示词，避免重复创作和丢失。对于产品经理而言，这反映了AI工具用户对提示词管理和复用的需求，可作为元宝提示词管理功能的参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/jinko": {
+    "title_clean": "Jinko：AI旅行预订基础设施",
+    "summary": "Jinko为AI代理提供旅行搜索和预订的基础设施服务，使AI助手能够帮助用户完成旅行相关的预订任务。这为元宝产品经理提供了AI助手在旅行服务场景中的技术实现参考，以及如何构建AI代理与外部服务集成的能力。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/BKvRPkptSv2n2ShyJwd0lQ": {
+    "title_clean": "Einsia AI：开源AI Scientist领域知识Agent",
+    "summary": "Einsia AI开源了AI Scientist，这是一种能将整个领域知识整合到单Agent上下文中的工具。该产品展示了如何构建高质量的知识密集型AI系统，对元宝产品经理在知识管理和Agent架构设计方面有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/CFnSuEisotfz9_3mRoY17g": {
+    "title_clean": "前阿里字节大模型核心团队出手：百万美元从零训出一线大模型",
+    "summary": "前阿里和字节跳动的大模型核心团队宣布，仅用百万美元预算就从零开始训练出达到一线水平的大模型。这一成果展示了高效训练大模型的可能路径，对AI产品经理评估成本效益和研发策略具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-gridcare": {
+    "title_clean": "Executive Interview: GridCARE",
+    "summary": "GridCARE高管分享其市场观点、客户需求及公司定位，但描述不完整，无法确定其具体产品内容和应用场景。对元宝产品经理参考价值有限，缺乏明确的AI产品相关信息。",
+    "score": 35,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china": {
+    "title_clean": "黄仁勋称英伟达AI芯片被 diverted to 中国",
+    "summary": "英伟达CEO黄仁勋在宣誓作证时承认，公司的高价值AI芯片被 diverted to 中国，扭转了多年来否认违反美国贸易限制的立场。这一信息对产品经理了解AI芯片供应链合规风险及地缘政治对AI产品市场的影响具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nvidia-concedes-nothing": {
+    "title_clean": "Nvidia：CEO在国会强硬表态不妥协",
+    "summary": "Nvidia CEO黄仁勋在国会听证会上采取强硬立场，首席财务官Colette Kress也表达了类似态度，显示公司在面对监管压力时采取不妥协策略，这对AI芯片市场格局和监管关系有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress": {
+    "title_clean": "Nvidia CEO黄仁勋赴国会应对间谍指控，同时展示公司经济实力",
+    "summary": "Nvidia CEO黄仁勋赴国会应对间谍指控，同时公司高管在华盛顿展示经济影响力。这一事件反映了AI芯片巨头在政治环境下面临的挑战，对元宝产品经理了解AI硬件厂商的政治风险和公关策略有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video": {
+    "title_clean": "Marc Pinto：2027年AI投资者将要求投资回报证明",
+    "summary": "Janus Henderson美洲股票主管Marc Pinto预计AI需求将持续强劲至2027年，但投资者将更加谨慎选择部署AI技术的公司，这反映了AI投资从概念炒作转向实际回报的趋势，对产品经理评估AI商业化路径有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
+    "title_clean": "Claude：Apple Watch语音助手应用",
+    "summary": "Anthropic推出Claude专用Apple Watch应用，用户可通过语音命令与聊天机器人交互。这标志着AI助手向可穿戴设备扩展，为元宝产品在移动端和语音交互场景提供了竞品参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/ex-anthropic-staffer-criticizes-company-for-accelerating-ai-race": {
+    "title_clean": "前Anthropic员工批评公司加速AI竞赛",
+    "summary": "前Anthropic员工公开批评公司加速AI竞赛可能带来的危险，并因此离职。这反映了AI安全与商业竞争之间的矛盾，对产品经理评估AI发展速度与安全边界有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-01/imax-ceo-on-dune-part-3-2027-film-lineup-super-bowl-video": {
+    "title_clean": "IMAX CEO谈电影业务规划：2027年电影阵容与超级碗合作",
+    "summary": "IMAX CEO与彭博社讨论了《沙丘：第三部》预售情况、2024年电影阵容以及2027年公司计划，包括在影院举办超级碗活动。这反映了IMAX在大型娱乐事件中的战略布局，对元宝产品经理了解线下娱乐与AI结合的场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-01/alondra-nelson-on-jensen-huang-testimony-ai-regulation-video": {
+    "title_clean": "Alondra Nelson谈黄仁勋证词与AI监管",
+    "summary": "普林斯顿大学教授、联合国AI顾问Alondra Nelson分析华盛顿对英伟达等科技公司的监管影响，探讨AI监管政策对行业发展的潜在影响，对元宝产品经理了解AI监管趋势与政策环境变化有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-01/gerber-says-ai-demand-will-keep-nvidia-s-outlook-strong-video": {
+    "title_clean": "Ross Gerber：AI需求将持续支撑Nvidia前景",
+    "summary": "投资公司Gerber Kawasaki总裁Ross Gerber表示，国会调查Nvidia CEO黄仁勋不会导致任何实质性行动，他预计AI需求将持续支撑Nvidia的强劲表现。这对元宝产品经理了解AI芯片市场与AI应用发展的关联性有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-01/here-s-what-meta-s-new-charm-device-can-and-can-t-do-video": {
+    "title_clean": "Meta 推出 Muse Charm：AI 智能助手设备",
+    "summary": "Meta 发布售价 299 美元的 Muse Charm 专用 AI 助手设备，可接管部分 iPhone 用户操作。该产品于周二上市，标志着 Meta 在 AI 硬件领域的进一步探索，对产品经理了解 AI 助手硬件化趋势和竞品布局有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations": {
+    "title_clean": "Marvell：AI芯片销售预测不及预期",
+    "summary": "Marvell Technology发布当前季度销售预测，低于分析师最高预期，表明AI芯片需求可能不如投资者预期强劲。这对AI硬件市场趋势和芯片供应商业务规划具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/amazon-launches-open-weight-ai-model": {
+    "title_clean": "Amazon发布开源AI模型Ergo",
+    "summary": "Amazon在AWS Re:Invent大会上推出开源推理模型Ergo，正式进入开源AI领域。该模型采用开放权重设计，具备智能代理推理能力，标志着亚马逊在开源AI模型市场的战略布局，对元宝产品经理了解科技巨头AI战略方向具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale": {
+    "title_clean": "Amazon 计划发行130亿美元可转换债券",
+    "summary": "Amazon宣布将通过私人发行130亿美元可转换高级债券筹集资金，这反映了科技公司越来越多地利用替代债务市场为大规模项目提供资金，对产品经理了解科技巨头的资金策略和投资方向有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": {
+    "title_clean": "Amazon发布首个开源模型Ergo，保护企业数据隐私",
+    "summary": "AWS推出首个内部开发的开源AI模型Ergo，旨在成为美国本土模型，帮助企业避免向专有模型提供商共享提示词和数据，保护企业数据隐私和安全性。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-amae-health-2": {
+    "title_clean": "Executive Interview: Amae Health",
+    "summary": "Amae Health联合创始人兼首席增长官Sonia Garcia接受CB Insights采访，分享公司对市场的看法、客户需求以及合同谈判中支付方最看重的因素。这对了解医疗健康AI服务市场动态和客户需求有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
+    "title_clean": "Google扩展出版商工具以应对搜索流量下降",
+    "summary": "Google正在扩展'收藏夹'功能和出版商资料，同时引入更详细的AI搜索流量分析工具，帮助出版商适应搜索流量减少的挑战，这反映了AI搜索对传统搜索流量格局的影响，对元宝产品经理了解AI搜索生态变化和内容分发策略有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/chip-glut-help-ai-startups": {
+    "title_clean": "芯片过剩如何帮助AI初创企业",
+    "summary": "随着AI行业长期抱怨算力不足的情况正在缓解，服务器供应商开始面临芯片供应过剩的局面。这一趋势可能为AI初创企业提供更多获取计算资源的机会，降低运营成本，改变当前算力资源分配不均的市场格局。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups": {
+    "title_clean": "Amazon打击AI生成书籍：切断Stripe支付支持",
+    "summary": "Amazon开始整治平台上泛滥的AI生成内容，特别是自出版书籍，通过切断使用Stripe支付服务的初创公司收款渠道，限制AI垃圾内容的泛滥。这对内容审核机制和AI内容治理有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning": {
+    "title_clean": "Nvidia CEO被美国议员指控'故意忽视'国家安全问题",
+    "summary": "美国议员指控英伟达CEO黄仁勋对国家安全问题表现出'故意忽视'，并指出在某些情况下，高管的设备存在安全隐患。这一事件对AI芯片公司的合规管理和政府关系管理具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/MjlH3KmRl0AVgv12fpDNdQ": {
+    "title_clean": "AI训练速度提升7倍：AI自动重构网络架构技术",
+    "summary": "某公司研发出AI自动重构网络架构的技术，在不增加数据和参数的情况下，将AI训练速度提升近7倍。这项技术可能为AI模型训练效率带来突破，对产品经理评估AI能力提升和训练成本优化具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst": {
+    "title_clean": "AI收购公司Aries Global获5亿美元非稀释性融资",
+    "summary": "AI收购公司Aries Global从General Catalyst获得5亿美元非稀释性融资，该公司通过收购成熟软件企业并应用AI技术进行改造，计划利用新资金进行更大规模的收购交易。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/rakuten-credit-concerns-spill-over-to-card-arm-as-spreads-soar": {
+    "title_clean": "乐天集团信用卡业务受信贷担忧影响",
+    "summary": "乐天集团信贷担忧蔓延至其信用卡业务，导致机构债券利差扩大至历史新高。这反映了大型科技公司金融服务业务可能面临的系统性风险，对元宝产品经理评估金融类AI服务风险与合规性有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit": {
+    "title_clean": "ClearScore：AI信用产品申请助手",
+    "summary": "英国信用评分平台ClearScore正在测试AI助手，帮助用户查询、寻找并申请信用产品。这一举措展示了AI在金融服务场景中的应用，为元宝在金融领域的AI服务场景拓展提供了参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/india-eyes-early-2027-launch-of-workhorse-rocket-after-two-fails": {
+    "title_clean": "印度准备在两次失败后重启主力火箭发射",
+    "summary": "印度国家航天机构计划在明年初再次尝试发射其主力火箭，此举旨在经历两次连续失败后恢复市场信心。这对产品经理的参考价值在于了解航天领域如何处理失败后的品牌重建和用户信任恢复策略。",
+    "score": 35,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-01/canada-took-government-web-service-offline-after-ai-cyber-breach": {
+    "title_clean": "加拿大政府因AI网络攻击关闭公共服务网站",
+    "summary": "加拿大因遭遇AI辅助的网络攻击而关闭政府网站服务，并警告其他机构可能面临类似风险。这表明AI技术已被用于网络攻击，对政府数字安全构成新威胁，产品经理需关注AI安全防护能力建设。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math": {
+    "title_clean": "OpenAI限制AI用于密码学研究",
+    "summary": "OpenAI首席研究官要求研究人员停止使用公司AI解决可能破解密码的数学或算法问题，表明AI在密码学领域可能取得突破性进展，这对AI安全边界和伦理规范有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg": {
+    "title_clean": "苹果指控OpenAI窃取481项商业秘密",
+    "summary": "苹果公司指控OpenAI在人才挖角过程中窃取了至少481项商业秘密，特别指出OpenAI的硬件负责人在此次事件中扮演了关键角色。这反映了AI行业人才争夺的激烈程度及知识产权保护的重要性，对产品经理评估竞品策略和人才管理有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science": {
+    "title_clean": "Google与Molecule.one合作：AI驱动化学发现工具",
+    "summary": "Google与Molecule.one合作使用AI技术发现具有商业价值的化学反应，展示了自动化实验室在药物研发和材料科学领域的颠覆性潜力，为AI在专业科学发现中的应用提供了重要参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/allenai/olmicro": {
+    "title_clean": "Introducing Olmicro：小型高效混合开源模型",
+    "summary": "Olmicro是一款小型高效的混合AI模型，采用开源方式构建。这类轻量化模型对元宝产品经理有参考价值，可能启发在移动端或资源受限场景下的AI应用方案，以及开源生态合作机会。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development": {
+    "title_clean": "Anthropic推迟AI模型发布并呼吁政府监管",
+    "summary": "Anthropic CEO宣布推迟新AI模型发布，并呼吁美国政府有权暂时暂停先进AI模型开发。这反映了AI企业对技术快速发展的担忧，以及对监管框架的期待，对产品经理评估行业自律与监管趋势有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them": {
+    "title_clean": "Anthropic寻求药物数据，生物科技公司拒绝提供",
+    "summary": "Anthropic CEO Dario Amodei明确表示希望进军药物开发领域，但生物科技公司不愿分享其数据。这反映了AI公司在专业垂直领域拓展时面临的数据获取挑战，对元宝探索医疗健康服务场景和商业化策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-30/apple-debuts-product-red-homepod-mini-airpods-max-and-airtag": {
+    "title_clean": "Apple 推出 Product(RED) 版 HomePod Mini、AirPods Max 和 AirTag",
+    "summary": "Apple 发布红色版 HomePod mini、AirPods Max 和 AirTag 等产品，重启 Product(RED) 合作计划，该计划旨在为全球基金筹集资金。这对元宝产品经理的参考价值在于了解苹果如何通过限量版产品提升品牌影响力并支持公益事业，可作为产品营销策略的参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain": {
+    "title_clean": "企业AI支出意愿与实际投入差距分析",
+    "summary": "调研显示74%企业高管计划增加AI预算，但83%的企业实际投入不足一半，揭示企业AI投资意愿与实际行动之间的显著差距，为产品经理了解企业客户决策障碍和需求痛点提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/smart-biz-it-dots": {
+    "title_clean": "Smart Biz iT：中小企业数字化教练工具",
+    "summary": "Smart Biz iT开发了一个名为'dot'的数字化教练系统，帮助小型企业管理任务跟进、捕捉问题，支持团队服务客户。该产品专注于解决中小企业运营效率问题，对元宝在服务场景拓展和AI助手商业化方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/people-must-remain-in-control-of-the-future": {
+    "title_clean": "OpenAI提出共享AI安全标准提案",
+    "summary": "OpenAI提出共享AI安全标准的初步框架，旨在确保随着AI能力提升，人类仍能保持对AI系统的控制权。这一提案为行业制定安全规范提供了起点，对元宝产品经理在AI安全与可控性设计方面具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

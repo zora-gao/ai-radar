@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T07:27:18.654Z",
+  "generated_at": "2026-12-03T09:41:18.156Z",
   "sites": [
     {
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 391,
+      "duration_ms": 685,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "AI News",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 157,
+      "duration_ms": 137,
       "error": "socket hang up"
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "TechCrunch AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 124,
+      "duration_ms": 126,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "The Information",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 177,
+      "duration_ms": 162,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Bloomberg Tech",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 557,
+      "duration_ms": 424,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 108,
+      "duration_ms": 107,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "There's An AI For That",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 103,
+      "duration_ms": 116,
       "error": "Status code 403"
     },
     {
@@ -62,39 +62,39 @@
       "site_name": "YC Companies",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 161,
+      "duration_ms": 205,
       "error": null
     },
     {
       "site_id": "huggingface",
       "site_name": "Hugging Face Trending",
       "ok": true,
-      "item_count": 922,
-      "duration_ms": 214,
+      "item_count": 925,
+      "duration_ms": 122,
       "error": null
     },
     {
       "site_id": "crunchbase",
       "site_name": "Crunchbase",
-      "ok": true,
-      "item_count": 10,
-      "duration_ms": 102,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 104,
+      "error": "Status code 403"
     },
     {
       "site_id": "cbinsights",
       "site_name": "CB Insights",
       "ok": true,
       "item_count": 25,
-      "duration_ms": 151,
+      "duration_ms": 195,
       "error": null
     },
     {
       "site_id": "openai",
       "site_name": "OpenAI",
       "ok": true,
-      "item_count": 1434,
-      "duration_ms": 272,
+      "item_count": 1441,
+      "duration_ms": 173,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "Google AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 274,
+      "duration_ms": 231,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "Anthropic",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 217,
+      "duration_ms": 283,
       "error": "Status code 404"
     },
     {
@@ -118,7 +118,7 @@
       "site_name": "Meta",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1257,
+      "duration_ms": 1112,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "site_name": "Microsoft AI",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 135,
+      "duration_ms": 107,
       "error": null
     },
     {
@@ -134,7 +134,7 @@
       "site_name": "Apple Intelligence",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 267,
+      "duration_ms": 32,
       "error": null
     },
     {
@@ -142,21 +142,22 @@
       "site_name": "Perplexity",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 179,
+      "duration_ms": 130,
       "error": "Status code 404"
     }
   ],
-  "successful_sites": 14,
+  "successful_sites": 13,
   "failed_sites": [
     "ai-news",
     "theresanaiforthat",
+    "crunchbase",
     "anthropic",
     "perplexity"
   ],
   "zero_item_sites": [],
   "fetched_raw_items": 2573,
-  "items_before_topic_filter": 457,
-  "items_in_24h": 79,
+  "items_before_topic_filter": 426,
+  "items_in_24h": 70,
   "rss_opml": {
     "enabled": false,
     "path": null,

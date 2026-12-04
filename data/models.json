@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-04T07:47:11.353Z",
+  "generated_at": "2026-12-04T17:22:12.961Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b-20261203",
+      "created_at": "2026-12-04T02:21:08Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.06,
+      "price_out": 0.36,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "description_zh": null
+    },
     {
       "id": "minimax/minimax-m4",
       "name": "MiniMax M4",
@@ -1465,31 +1490,6 @@
       ],
       "price_in": 0.253,
       "price_out": 8.8,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "description_zh": "Kimi K3.1 Pro 是 Moonshot AI 的旗舰开放权重多模态推理模型，也是 Kimi K3 的后训练后继者，具有 1M 代币上下文窗口。它专为长视野编码、3D..."
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:batch",
-      "name": "Kimi K3.1 Pro (batch)",
-      "vendor": "Moonshot AI",
-      "vendor_slug": "moonshotai",
-      "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro-20261023",
-      "created_at": "2026-10-23T17:56:28Z",
-      "context_length": 1048576,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.372,
-      "price_out": 5.583,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

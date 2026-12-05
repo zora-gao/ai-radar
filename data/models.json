@@ -1,8 +1,35 @@
 {
-  "generated_at": "2026-12-05T01:15:49.678Z",
+  "generated_at": "2026-12-05T10:51:59.650Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "vendor": "Stealth",
+      "vendor_slug": "stealth",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "created_at": "2026-12-04T02:40:12Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0,
+      "price_out": 0,
+      "is_free": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "description_zh": null
+    },
     {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
@@ -1469,31 +1496,6 @@
       "supports_reasoning": true,
       "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
       "description_zh": "Particle-1 是来自 Particle AI 的令牌高效代理编码模型，在 DeepSeek V4.1 Flash 上进行了后训练。它适用于软件工程工作，例如终端工作流程、代码库更改和数据..."
-    },
-    {
-      "id": "openai/gpt-6.1-terra-pro",
-      "name": "GPT-6.1 Terra Pro",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-6.1-terra-pro-20261026",
-      "created_at": "2026-10-26T18:15:56Z",
-      "context_length": 1050000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1,
-      "price_out": 5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-6.1 Terra Pro is the same underlying model as GPT-6.1 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more...",
-      "description_zh": "GPT-6.1 Terra Pro 与 GPT-6.1 Terra 的底层模型相同，将 Reasoning.mode 设置为 pro，以便对复杂任务做出更高质量的响应。成本说明：专业模式花费更多......"
     }
   ]
 }

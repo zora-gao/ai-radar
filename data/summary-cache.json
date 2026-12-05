@@ -192943,5 +192943,241 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/personae-4": {
+    "title_clean": "Personae：多Claude账号并行管理工具",
+    "summary": "Personae是一款工具，允许用户同时运行多个Claude账号。对于元宝产品经理而言，这反映了用户对多账号管理需求的增长，可能启发元宝在多账号切换、身份管理或团队协作方面的功能设计。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/quantum-guard-for-mac": {
+    "title_clean": "Quantum Guard for Mac：Mac系统量子安全防护工具",
+    "summary": "Quantum Guard是一款针对Mac系统的安全工具，专门用于发现并修复后量子计算时代的安全漏洞。产品经理可关注其如何应对量子计算对传统加密算法的威胁，评估元宝是否需要集成类似防护功能或提供量子安全相关的用户教育内容。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/writer-mode": {
+    "title_clean": "Writer Mode：AI写作与研究工作空间",
+    "summary": "Writer Mode是一个专注于写作和研究的AI工作空间，提供平静易用的创作环境。该产品整合了AI辅助功能，帮助用户进行内容创作和资料研究，对元宝产品经理在AI写作工具领域的产品设计有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/naksa": {
+    "title_clean": "Naksa：自托管PDF签名与白板绘图工具",
+    "summary": "Naksa是一款可自托管的工具，提供PDF签名、白板和图表绘制功能。对于元宝产品经理而言，这代表了一个轻量级文档协作与签署场景的解决方案参考，特别是在注重数据隐私的自托管需求场景下。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/deskora-desktop-effects-for-mac": {
+    "title_clean": "Deskora：Mac桌面动态季节效果工具",
+    "summary": "Deskora是一款为Mac桌面提供动态季节效果的工具，能够在桌面上展示随季节变化的动画效果，为用户提供个性化的桌面体验。产品经理可参考此类轻量级桌面增强功能，探索元宝在桌面场景下的个性化交互可能性。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/little-guard": {
+    "title_clean": "Little Guard：Mac设备安全守护工具",
+    "summary": "Little Guard是一款Mac设备安全工具，可在有人触碰Mac设备时自动锁定系统，保护用户隐私和数据安全。对于关注AI助手设备端安全的产品经理，这提供了物理安全与AI助手结合的新思路。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/burrow-for-mac-2": {
+    "title_clean": "Burrow for Mac：文件管理与知识整合工具",
+    "summary": "Burrow for Mac 是一款将 Finder 与 Notion 功能结合的桌面工具，专注于用户本地文件的管理与知识整合，为用户提供类似 Notion 的组织体验但基于个人文件系统，对需要高效管理本地文档的产品经理有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ccdeck": {
+    "title_clean": "ccdeck：信用卡对比工具",
+    "summary": "ccdeck是一个信用卡对比工具，直接从信用卡提供商条款中获取信息，帮助用户比较不同信用卡的优惠条件和条款。这类工具可以作为元宝在金融服务场景下的参考，展示如何通过AI技术简化复杂金融产品的比较过程。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/excalideo": {
+    "title_clean": "Excalideo：AI与人类视频编辑工具",
+    "summary": "Excalideo是一款面向人类和AI代理的视频编辑工具，旨在简化视频创作流程，为AI助手和用户提供直观的视频编辑功能，可能对元宝拓展多媒体处理能力有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger": {
+    "title_clean": "MI6负责人呼吁建立AI危机热线应对'前所未有的危险'",
+    "summary": "英国军情六处负责人呼吁西方与中国建立AI危机热线，以应对人工智能快速发展带来的威胁。这一提议反映了国际社会对AI安全风险的担忧，对元宝产品经理了解AI治理与安全边界有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hannes-free-music-tools": {
+    "title_clean": "Hannes Free Music Tools：浏览器音乐创作工具集",
+    "summary": "Hannes Free Music Tools 是一款基于 Rust-WASM 技术的浏览器音乐创作工具集合，提供8种即时可用的音乐制作工具。产品经理可关注此类轻量级音乐创作工具如何通过浏览器即用模式降低用户创作门槛，为AI音乐生成类产品提供交互设计参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-brutal-week-shows-challenge-of-containing-huang-crisis": {
+    "title_clean": "Nvidia：芯片巨头面临多重危机挑战",
+    "summary": "Nvidia近期遭遇财务报告问题、董事会调查和国会不利证词等多重危机，反映出AI芯片行业巨头面临的监管与治理挑战，对AI硬件供应商风险管理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/Z1dYdgK6ZvsgIyy0qaGvaQ": {
+    "title_clean": "观宇芯算开源仿真平台AsterMind(星鉴)：AI芯片仿真工具",
+    "summary": "观宇芯算发布开源仿真平台AsterMind(星鉴)，专注于解决AI芯片仿真难题。该工具为AI芯片设计提供开源仿真解决方案，可能对元宝团队在AI硬件适配与性能优化方面提供技术参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom": {
+    "title_clean": "加密货币崩盘警示华尔街科技泡沫",
+    "summary": "华尔街科技交易面临新压力，投资者对人工智能经济性产生质疑，同时出现对证券安全的担忧。这提醒元宝产品经理需关注AI投资泡沫风险，警惕过度炒作导致的行业波动，确保产品商业化路径稳健可行。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/bitcoin-fell-50-000-cybersecurity-fears": {
+    "title_clean": "比特币因网络安全担忧跌破5万美元",
+    "summary": "比特币自2024年以来首次跌破5万美元，投资者担忧人工智能快速发展可能威胁区块链安全。这一市场波动反映了AI技术对传统加密货币安全性的潜在影响，值得产品经理关注AI与区块链交叉领域的安全挑战。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten": {
+    "title_clean": "本周十大融资事件：AI领域两笔30亿美元巨额融资领跑",
+    "summary": "本周融资市场活跃，AI初创企业获得多笔巨额投资，其中两笔高达30亿美元的融资尤为引人注目。这反映了资本市场对AI领域的持续看好，特别是具有商业化潜力的AI应用方向，对元宝产品经理判断AI行业投资趋势和商业化方向具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+    "title_clean": "Ash：面向边缘设备的物理AI模型",
+    "summary": "Ash是一款专为边缘设备设计的物理AI模型，专注于在本地设备上运行物理智能任务。这一产品对元宝产品经理有参考价值，因为它展示了AI模型向边缘计算发展的趋势，可能影响未来AI助手在资源受限设备上的部署方式和能力边界。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/pillsbury": {
+    "title_clean": "Pillsbury：法律知识AI辅助工具",
+    "summary": "Pillsby律所首席AI官介绍AI如何帮助律师利用律所过往案例知识，同时保持法律判断自主权。这对元宝产品经理有参考价值，展示了AI在专业服务领域辅助决策的应用场景。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet": {
+    "title_clean": "AI领域关键指标：GPU租赁价格保持稳定",
+    "summary": "AI领域密切关注的GPU租赁价格保持稳定，计算市场正在评估Nvidia的状态。这一指标对AI产品经理具有重要意义，反映了当前AI计算资源的市场供需状况和成本趋势，有助于评估AI服务扩展的可行性和成本结构。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
   }
 }

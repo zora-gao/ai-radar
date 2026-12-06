@@ -193818,5 +193818,151 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/hidetherest": {
+    "title_clean": "HideTheRest：Mac屏幕隐私遮挡工具",
+    "summary": "HideTheRest是一款Mac平台屏幕隐私保护工具，允许用户隐藏、模糊或遮挡屏幕的任意部分，适用于需要临时隐藏敏感信息的场景，为元宝产品经理提供屏幕隐私保护功能的参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/taonest": {
+    "title_clean": "Taonest：兴趣社交分享平台",
+    "summary": "Taonest是一个围绕用户兴趣分享日常时刻的社交平台，帮助用户基于共同兴趣建立连接并分享生活片段。产品经理可参考其兴趣社区运营模式，为元宝设计基于兴趣的社交互动功能，增强用户粘性。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/pandaprobe": {
+    "title_clean": "PandaProbe：AI Agent 错误检测工具",
+    "summary": "PandaProbe 是一款帮助 AI Agent 减少错误的产品，通过检测和纠正 Agent 执行任务过程中的错误，提高 AI 助手的可靠性和准确性。对于元宝产品经理而言，这反映了提升 AI Agent 可靠性的市场需求，可作为产品优化方向参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence": {
+    "title_clean": "Molmo 3：3D视觉语言模型",
+    "summary": "Molmo 3是OpenAI推出的4B/8B参数规模的视觉语言模型，具备3D空间定位能力，能够理解和处理三维视觉信息，为AI助手在空间感知和物体交互方面提供新能力，对产品经理设计多模态交互功能有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/heydock": {
+    "title_clean": "HeyDock：智能自适应Mac Dock工具",
+    "summary": "HeyDock是一款Mac系统Dock工具，能根据用户当前工作内容自动调整显示的应用程序，提供更智能的桌面管理体验。这种自适应界面设计对AI助手产品在界面智能化和上下文感知方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected": {
+    "title_clean": "中国警方调查发现超六成企业存在AI数据问题",
+    "summary": "中国警方对多家企业进行检查后发现，超过60%的公司在人工智能训练数据的来源、标注或使用方面存在问题，暴露了国内AI行业在合规方面的漏洞。这一发现对产品经理了解AI行业监管环境和企业数据合规风险具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/the-kluc": {
+    "title_clean": "the kluc：DJ音乐分析工具",
+    "summary": "the kluc是一款专为DJ设计的音乐分析工具，可在Mac和Windows离线运行，提供关键音调(BPM)和响度分析功能，帮助DJ更好地管理和混音音乐。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/buffett-anti-jensen": {
+    "title_clean": "Buffett Was the Anti-Jensen",
+    "summary": "本文探讨沃伦·巴菲特与投资理论专家迈克尔·詹森的投资理念差异，分析巴菲特如何挑战传统金融理论，对AI投资助手产品在投资决策逻辑上有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/5FOVDJJ_MpOaHUF3xH0NBw": {
+    "title_clean": "SemiAnalysis CEO看好AI却不投资AI",
+    "summary": "SemiAnalysis CEO分享了对AI技术的看好态度，但表示自己不会投资AI领域。这反映了行业专家对AI技术价值的认可与投资决策之间的差异，对产品经理理解行业专家心态和AI投资逻辑有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more": {
+    "title_clean": "苹果推出多年来的首个Product(RED)系列产品",
+    "summary": "苹果发布了多年来的首个Product(RED)特别版产品线，但部分消费者认为与之前的版本相比设计过于低调。这一产品更新对元宝产品经理的参考价值在于了解科技品牌如何通过限量版产品进行社会营销，以及用户对产品设计的期望变化。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls": {
+    "title_clean": "Nvidia推迟季度财报，承认内部控制存在重大缺陷",
+    "summary": "Nvidia第二次推迟提交第三季度财务报告，向证券监管机构承认其内部控制存在'重大缺陷'，同时公司独立审计委员会也介入调查。这反映了Nvidia内部管理可能存在问题，对评估其业务稳定性和财务透明度有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video": {
+    "title_clean": "芯片走私立法预期：Kilcrease",
+    "summary": "美国新美国安全中心高级研究员Emily Kilcrease表示中国试图获取敏感芯片技术并不令人意外，她预期将会有立法行动来打击芯片走私行为。这对元宝产品经理了解全球AI芯片供应链安全政策变化及潜在市场影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
   }
 }

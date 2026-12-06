@@ -193598,5 +193598,225 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/shotcount": {
+    "title_clean": "SHOTCOUNT：AI篮球投篮计数工具",
+    "summary": "SHOTCOUNT是一款AI工具，可通过手机实时计数篮球投篮次数。该产品专注于体育训练场景，为篮球爱好者提供精准的投篮数据统计，可能对元宝在体育垂直领域AI应用开发有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/backup-atlas": {
+    "title_clean": "Backup Atlas：Apple Time 菜单栏辅助工具",
+    "summary": "Backup Atlas 是一款为 Apple Time Machine 提供菜单栏支持的辅助工具，帮助用户更便捷地管理和监控备份状态。这款产品对元宝产品经理在备份管理、系统工具集成以及 macOS 用户体验优化方面具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ysvpqf_32ZqLT1wwDEzp_A": {
+    "title_clean": "OpenAI连发6篇论文，庞加莱猜想最后一块拼图补齐",
+    "summary": "OpenAI近期连续发布6篇论文，完成了庞加莱猜想的最后一块拼图。这一数学领域的重大突破可能对AI推理能力和复杂问题解决能力产生深远影响，为AI在数学研究等高难度领域的应用提供了新方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/u6vG5Xg0ZSCDA40-nH93iQ": {
+    "title_clean": "纯视觉模型能做文本推理吗？",
+    "summary": "探讨纯视觉模型是否具备文本推理能力，这对AI多模态交互和跨模态理解有重要参考价值，可能影响元宝在视觉-文本融合方向的产品策略。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/8Pb4h8tXO-VtP7JieL_c4Q": {
+    "title_clean": "NeurIPS 2026 Spotlight | 何恺明JiT之后，清华揭示：为什么预测原...",
+    "summary": "清华大学在NeurIPS 2026 Spotlight上发表论文，继何恺明JiT研究后，进一步揭示了预测原理。这项研究对AI模型理解预测机制具有重要参考价值，可能影响未来AI模型架构设计。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/IzoozIZIgUbD3BebHchPmw": {
+    "title_clean": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
+    "summary": "关于P=BQP数学难题的传言在网络上引发热议，OpenAI科学家迅速出面辟谣。这一事件反映了AI领域对基础数学问题的高度关注，以及科学传播中的信息准确性问题，对产品经理理解AI社区动态和科学传播有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/c5NF0jbVW5YYzWtaaV__1g": {
+    "title_clean": "DeepMind新论文：AI末日论反驳",
+    "summary": "DeepMind发布新论文，针对AI末日论提出反驳观点，强调AI并非外星生物，而是可理解、可控的技术。这对产品经理评估AI安全边界和公众沟通策略有参考价值，有助于平衡技术发展与风险管控。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls": {
+    "title_clean": "Nvidia推迟季度财报，承认内部控制存在重大缺陷",
+    "summary": "Nvidia第二次推迟提交第三季度财务报告，向证券监管机构承认内部控制存在重大缺陷，并提及独立审计委员会的调查。这对AI芯片行业监管和公司治理具有重要参考价值，可能影响投资者对AI硬件供应商的信心。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
+    "title_clean": "OpenAI与Anthropic：新发现的密码学漏洞'非直接威胁'",
+    "summary": "OpenAI与Anthropic发布联合声明，回应近期引发联邦安全机构关注的研究，称新发现的密码学漏洞并非直接威胁。这对AI产品经理了解模型安全风险和行业应对策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/dockdoor-pro": {
+    "title_clean": "DockDoor Pro：Mac多屏窗口预览工具",
+    "summary": "DockDoor Pro是一款Mac系统增强工具，支持在多个显示器上显示窗口预览功能，提升用户多任务处理效率。产品经理可参考其多屏交互设计思路，优化元宝在多设备场景下的界面布局与操作体验。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video": {
+    "title_clean": "Nvidia：法律风险增加致股价下滑",
+    "summary": "Nvidia因延迟提交季度财报面临法律风险，Bloomberg Intelligence技术研究主管指出这可能对投资者信心造成影响。对产品经理而言，这提示AI硬件供应商可能面临监管压力，影响供应链稳定性。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover": {
+    "title_clean": "华尔街拥抱比特币遭遇350亿美元亏损",
+    "summary": "华尔街机构在比特币投资中遭遇350亿美元亏损，显示加密货币市场波动性对传统金融机构的巨大风险。这一事件对元宝产品经理具有重要参考价值，提示在金融AI服务中需加强风险提示和资产配置建议功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review": {
+    "title_clean": "Nvidia：美国合规审查下重新评估台湾芯片出货",
+    "summary": "Nvidia表示正在重新评估部分在台湾的芯片出货，以确保符合美国法律要求，这家芯片制造商正面临对其最先进人工智能芯片如何被使用的严格审查。这一动态可能影响AI芯片供应链和全球AI产品开发节奏。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "title_clean": "OpenAI与Anthropic联合声明：支持量子抗密码标准",
+    "summary": "OpenAI与Anthropic共同报告了部分在线密码学存在的弱点，并支持NIST量子抗密码标准的快速采用，这些标准本身不受影响。这对AI产品经理关注安全基础设施和未来量子计算环境下的数据安全具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/7u7lS3ZbGSmwV4_jr0gn3Q": {
+    "title_clean": "尚未公开的密码学突破，让美国国家安全局紧急拉闸",
+    "summary": "美国国家安全局因一项尚未公开的密码学突破而紧急采取措施，这可能对现有加密系统构成重大威胁。这一事件对AI产品经理具有重要参考价值，尤其是关注数据安全、加密技术和国家安全相关应用的产品团队，需要评估其对AI系统安全架构的潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus": {
+    "title_clean": "数据中心债券短缺促使关注桥梁贷款",
+    "summary": "数据中心债券市场出现短缺，导致桥梁贷款成为关注焦点。这一现象可能影响AI基础设施投资和扩张策略，对元宝产品经理了解AI服务底层基础设施成本变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
+    "title_clean": "OpenAI限制独立评估者：实验室试点引发投诉",
+    "summary": "OpenAI正在限制独立评估者在其实验室的参与，这一试点项目已引发投诉。这一变化可能影响AI模型评估的独立性和透明度，对元宝产品经理评估第三方评估机制和模型质量把控有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/qwen4": {
+    "title_clean": "Welcome Qwen 4: 端侧前沿大模型",
+    "summary": "阿里巴巴发布Qwen 4大模型，强调端侧部署能力，将先进AI能力直接集成到设备端。这对元宝产品经理有重要参考价值，特别是在移动端AI性能优化和本地化部署策略方面。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

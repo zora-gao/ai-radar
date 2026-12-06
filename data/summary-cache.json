@@ -193964,5 +193964,104 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/spyfolio": {
+    "title_clean": "Spyfolio：SaaS竞品分析工具",
+    "summary": "Spyfolio是一款SaaS竞品分析工具，提供48小时邮件更新服务，帮助用户及时了解竞争对手动态。产品经理可参考其竞品监控机制和快速更新模式，优化元宝的竞品情报收集功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/2026-year-in-code": {
+    "title_clean": "2026 Year in Code：GitHub年度编程总结工具",
+    "summary": "这是一款基于GitHub数据的年度编程总结工具，能够为开发者展示其一年的编程活动、贡献和成就。产品经理可参考此类数据可视化功能，为元宝设计个人成就展示和用户成长追踪模块，增强用户粘性和成就感。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree": {
+    "title_clean": "OpenAI与Anthropic现金消耗差距扩大，华尔街对其财务前景分歧",
+    "summary": "OpenAI预计今年现金消耗将达450亿美元，明年400亿美元，与竞争对手Anthropic的差距将持续扩大。华尔街对Anthropic的财务前景存在分歧，这反映了AI大模型研发的高成本特性，对元宝产品经理评估AI产品商业化路径和可持续性具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement": {
+    "title_clean": "Apple 探讨 AI Agent 应用商店，研究 TechWoven 皮革替代技术",
+    "summary": "苹果公司正在探讨构建专门面向 AI Agent 的应用商店，同时研究 TechWoven 皮革替代技术。这一动向表明苹果正在布局 AI Agent 生态系统，对元宝产品经理了解科技巨头在 AI Agent 领域的战略布局具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
+    "title_clean": "Pangram CEO：AI检测工具不应被视为绝对可靠",
+    "summary": "Pangram CEO Max Spero公开表示，其AI检测工具不应被视为'绝对可靠'，承认AI检测存在局限性。这一表态对产品经理有重要参考价值，提示在开发AI检测功能时需谨慎宣传准确性，并考虑设计容错机制和用户教育。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage": {
+    "title_clean": "渣打银行遭遇大规模数字银行服务中断",
+    "summary": "渣打银行数字银行服务在周末出现大规模中断，影响亚洲和非洲地区的客户，据监管机构透露，该银行在实施某些系统后暂停了部分服务。这提醒金融科技服务提供商需重视系统稳定性和灾难恢复能力。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy": {
+    "title_clean": "AI普及引发隐私担忧：谷歌收购航空公司内部数据",
+    "summary": "谷歌通过法院批准，以1000万美元收购破产的Spirit航空公司内部数据，包括员工邮件和Microsoft Teams聊天记录。这一事件引发了对AI应用中隐私问题的担忧，对产品经理评估AI服务的数据收集边界和隐私保护策略具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-06/investors-look-beyond-ai-stocks-for-2027-video": {
+    "title_clean": "投资者寻求2027年AI股票以外的投资机会",
+    "summary": "Bloomberg节目讨论投资者如何分散投资，超越AI股票，包括债券等多元化投资策略。这对元宝产品经理了解AI行业投资趋势和市场预期有参考价值，有助于判断AI产品的长期商业前景和投资者关注点。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

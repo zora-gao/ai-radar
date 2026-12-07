@@ -194174,5 +194174,266 @@
       "AI助手"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/hippo-3": {
+    "title_clean": "HippO：AI编程助手移动应用",
+    "summary": "HippO是一款将工作站AI编程助手功能移动化的应用，让开发者能够在手机上使用AI辅助编程工具，突破了传统编程工具的设备限制，为移动场景下的编程需求提供了新解决方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/virtual-audio-cable": {
+    "title_clean": "Virtual Audio Cable：Windows应用音频录制路由工具",
+    "summary": "Virtual Audio Cable是一款Windows平台工具，允许用户在不同应用程序之间录制、路由和混合音频。对于元宝产品经理而言，这展示了音频处理技术在多应用交互场景中的应用价值，可能启发AI助手在音频处理和跨应用操作方面的功能设计。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/firstrun": {
+    "title_clean": "FirstRun：Claude账户免费AI入门审计服务",
+    "summary": "FirstRun提供免费的AI入门审计服务，帮助用户优化自己的Claude计划使用。该服务可帮助产品经理了解企业级AI助手的使用优化策略，对提升用户采用率和产品价值有参考意义。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/morrow-5": {
+    "title_clean": "Morrow：企业AI助手与员工统一平台",
+    "summary": "Morrow是一个企业级AI平台，旨在为员工和AI代理提供统一的智能大脑，整合企业内部知识与AI能力，提升协作效率。产品经理可关注其如何平衡人机协作与知识管理，这对构建企业级AI助手有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/numen-2": {
+    "title_clean": "numen：无应用前置的主动式AI助手",
+    "summary": "numen是一款无需安装应用即可使用的主动式AI助手，它能够预测用户需求并提供前置服务，这种无应用交互模式可能改变用户与AI助手的交互方式，对元宝的产品设计具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/alesia": {
+    "title_clean": "Alesia：设备端AI代理防火墙工具",
+    "summary": "Alesia是一款设备端AI防火墙产品，专为保护AI代理、数据和影子AI而设计。它解决了AI应用在本地设备运行时的安全防护问题，为产品经理提供了在AI服务安全部署方面的参考方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/refgrow": {
+    "title_clean": "Refgrow 3.0：用户内嵌式联盟营销工具",
+    "summary": "Refgrow 3.0推出内嵌式联盟营销功能，允许开发者在应用内将用户转化为推广者，通过用户分享带来新用户和收入增长，为AI产品提供了一种用户裂变和商业化变现的新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/stanchart-suffers-outage-lg-energy-hit-by-cyberattack-video": {
+    "title_clean": "LG能源遭遇网络攻击被迫停产，渣打银行也出现服务中断",
+    "summary": "LG能源遭遇网络攻击导致全球生产暂停，后恢复约一半产能；渣打银行也出现服务中断事件。这两起事件凸显了关键基础设施面临的网络安全风险，对AI助手在金融和制造业的安全监控、应急响应服务场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need": {
+    "title_clean": "SatVu：地球温度监测卫星服务",
+    "summary": "英国公司SatVu发布新型卫星，通过轨道测量地球物体温度变化，旨在利用伊朗战争带来的数据需求增长。该服务能为元宝产品经理提供卫星遥感数据应用场景参考，特别是在地缘政治事件中的实时监测价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/anthropic-ceo-says-any-ai-slowdown-must-include-china-video": {
+    "title_clean": "Anthropic CEO：全球AI放缓必须包括中国",
+    "summary": "Anthropic CEO Dario Amodei表示，人工智能行业不应单方面暂停发展，除非有可验证的全球放缓，且必须包括中国。这反映了AI企业对全球协作与竞争平衡的思考，对元宝产品经理了解行业政策与竞争格局有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-bid-ask-spread-is-four-times-wider-in-overnight-session": {
+    "title_clean": "Nvidia股票买卖价差在亚洲盘前交易中扩大四倍",
+    "summary": "Nvidia股票在华尔街新推出的亚洲盘前交易时段中，买卖价差扩大至平时的四倍。这一市场动态反映了投资者对Nvidia股票在非交易时段的流动性担忧，对产品经理了解AI芯片市场情绪和资本流动有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-s-23-hour-day-begins-tech-stocks-dominate-video": {
+    "title_clean": "华尔街推出23小时交易制度，科技股主导交易",
+    "summary": "华尔街在亚洲启动新的夜间交易时段，科技股成为最受关注的交易品种，这标志着全球最大资本市场对区域投资者开放时间的显著延长，为AI交易助手提供了新的服务场景和用户需求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/koc-to-acquire-guntner-in-1-8-billion-data-center-cooling-bet": {
+    "title_clean": "Koc收购Güntner：18亿美元数据中心冷却系统布局",
+    "summary": "土耳其Koc控股集团以18亿美元收购德国冷却系统制造商Güntner多数股权，强化在数据中心冷却领域的布局。这笔交易反映了数据中心基础设施需求增长，对AI算力中心建设有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/russia-tests-landing-system-for-long-delayed-crewed-spacecraft": {
+    "title_clean": "俄罗斯测试新一代载人飞船返回舱着陆系统",
+    "summary": "俄罗斯进行了新一代载人运输飞船返回舱的直升机空投测试，这是该项目近二十年开发进程中的重要进展。测试验证了返回舱的着陆系统可靠性，对航天器安全返回技术有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes": {
+    "title_clean": "数据中心担忧导致Neocloud AI算力支出预期下调40%",
+    "summary": "Neocloud作为向微软、Meta和Anthropic等科技巨头提供AI算力的数据中心，其支出预期被大幅下调40%。这一变化反映了AI基础设施投资面临的市场压力，对元宝产品经理评估AI服务成本与算力资源规划具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop": {
+    "title_clean": "LG能源因网络攻击暂停全球生产",
+    "summary": "韩国电池制造商LG能源解决方案有限公司在周末检测到网络攻击后，暂停了全球所有制造设施的生产，导致股价下跌。此事件凸显了关键基础设施面临的网络安全风险，对AI安全防护和工业自动化系统可靠性有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/iAZGflPS4U_gWt1jpbg82A": {
+    "title_clean": "纯汇编让RTX3090「裸机」跑起35B大模型",
+    "summary": "研究人员通过纯汇编代码实现RTX3090显卡直接运行35B大模型，无需Linux系统和CUDA支持。这一技术突破可能降低AI部署门槛，为元宝产品团队提供轻量化模型运行方案参考，特别是在资源受限环境下的AI服务部署。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work": {
+    "title_clean": "美国国家安全局考虑限制AI加密研究",
+    "summary": "据路透社报道，美国国家安全局正考虑对AI公司的加密研究实施广泛限制。这一政策动向可能影响AI安全工具的开发和部署，对元宝等AI产品在安全领域的应用策略具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
+    "title_clean": "Anything：AI应用构建工具关闭",
+    "summary": "估值1亿美元的AI应用构建工具Anything宣布关闭，成立仅一年。该公司建议用户迁移至竞争对手Replit，反映了AI开发工具市场的激烈竞争和初创企业面临的挑战。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says": {
+    "title_clean": "美国国家安全局考虑限制AI加密技术研究",
+    "summary": "据路透社报道，美国国家安全局正考虑对AI公司开展的AI加密技术研究实施广泛限制。这一政策动向可能影响AI安全产品开发方向，元宝产品经理需关注AI加密领域的合规风险与政策变化。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack": {
+    "title_clean": "南非Transnet因网络攻击宣布不可抗力",
+    "summary": "南非国有物流公司Transnet因恶意软件导致码头操作系统被隔离，宣布不可抗力。此事件凸显关键基础设施面临的网络安全威胁，对AI安全防护和应急响应系统有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

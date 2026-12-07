@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:31:22.053Z",
+  "generated_at": "2026-12-07T11:02:36.134Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -53,7 +53,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-      "description_zh": null
+      "description_zh": "Qwen4-35B-A3B是阿里巴巴Qwen团队的一个开放权重多模态模型，与Qwen4 Max基于相同的架构构建。它适用于编码、工具驱动的代理和长期运行的知识工作，并且..."
     },
     {
       "id": "minimax/minimax-m4",
@@ -124,7 +124,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
-      "description_zh": null
+      "description_zh": "Flint 1.1 是 Recursive 的开放权重专家混合模型，总共 39.8B 个活动参数，其中约有 2.5B 个活动参数，专为编码代理而构建。它改进了代理编码、多轮工具的使用，以及......"
     },
     {
       "id": "z-ai/glm-5.4",
@@ -172,7 +172,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
-      "description_zh": null
+      "description_zh": "Amazon Ergo 是一种开放权重代理推理模型，专为企业代理和软件开发工作而构建。它是一款总容量为1.1T、有源参数为55B的专家混合变压器。重量..."
     },
     {
       "id": "scaledown/toolcall:free",
@@ -222,7 +222,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-      "description_zh": null
+      "description_zh": "此型号始终重定向到 Gemini Hydrogen 系列中的最新型号。"
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -276,7 +276,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Gemini Neon family.",
-      "description_zh": null
+      "description_zh": "此型号始终重定向到 Gemini Neon 系列中的最新型号。"
     },
     {
       "id": "~moonshotai/kimi-pro-latest",
@@ -326,7 +326,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
-      "description_zh": null
+      "description_zh": "Step 5 是 StepFun 最新的代理工作旗舰模型，建立在稀疏专家混合 (MoE) 架构上，具有 27B 活动参数和 600B 总参数。与步骤 5 预览相比，它..."
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -374,7 +374,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
-      "description_zh": null
+      "description_zh": "Ling-3.2-air是inclusionAI的开放权重、原生多模态模型，旨在将计算效率与强大的推理、工作流程自动化和专业文档理解结合起来。它采用混合线性专家混合 (MoE) 架构..."
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -420,7 +420,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, offered at a lower rate in exchange for allowing Upstage to use interaction data to improve its...",
-      "description_zh": null
+      "description_zh": "Solar Pro 4 Contributor 与 Upstage 的 Solar Pro 4 型号相同，以较低的价格提供，以换取允许 Upstage 使用交互数据来改进其..."
     },
     {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -440,8 +440,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.25,
-      "price_out": 0.5,
+      "price_in": 0.5,
+      "price_out": 1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -878,8 +878,8 @@
       "description_zh": "Gemini 4 Hydrogen 是 Google Gemini 4 系列的高效主力模型，专为高吞吐量代理工作流程、编码和多模型路由而构建，成本和延迟比..."
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "ERNIE-5.5-Flash-Preview (free)",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "ERNIE-5.5-Flash-Preview",
       "vendor": "Baidu",
       "vendor_slug": "baidu",
       "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110",
@@ -892,9 +892,9 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0,
-      "price_out": 0,
-      "is_free": true,
+      "price_in": 0.28,
+      "price_out": 1.13,
+      "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
@@ -1101,7 +1101,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
-      "description_zh": null
+      "description_zh": "Claude Mythos 5.2 与 Claude Fable 5.2 相同，由 Anthropic 提供给通过其验证计划（例如网络验证计划）验证的组织，以实现防御性网络安全……"
     },
     {
       "id": "liquid/lfm-3-1.7b",
@@ -1422,7 +1422,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
-      "description_zh": null
+      "description_zh": "Claude Mythos 5 与 Claude Fable 5 模型相同，由 Anthropic 提供给通过其验证计划（例如网络验证计划）验证的组织，以实现防御性网络安全……"
     },
     {
       "id": "anthropic/claude-mythos-5.1",

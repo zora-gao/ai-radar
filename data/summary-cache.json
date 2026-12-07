@@ -194063,5 +194063,116 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/Ii0jg7HT7mTVLgDQNCLinw": {
+    "title_clean": "人手一个专属Agent，为何「三个和尚没水喝」？",
+    "summary": "探讨多人使用专属Agent时可能面临的协作困境与效率问题，分析Agent在团队环境中的实际应用挑战，为产品经理思考Agent的协作机制与场景设计提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/wFGE3DETGF5wd5cf0CFUvg": {
+    "title_clean": "GPT-6Astra：3D视觉任务测试领先模型",
+    "summary": "GPT-6Astra在16项3D视觉测试中赢得15项，展现出强大的三维视觉理解能力。这一结果对AI助手在空间感知、物体识别和场景理解方面的能力提升具有重要参考价值，可能影响未来多模态AI助手的发展方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/xIf4hMNHbZwm2j1M1sJvFQ": {
+    "title_clean": "央企开源大模型：全栈国产与训练直播新玩法",
+    "summary": "某央企推出全栈国产大模型，采用开源策略并公开训练过程，通过直播形式展示模型训练全过程。这种做法体现了央企在AI领域的创新尝试，对元宝产品经理在开源模型应用、透明化训练模式及企业级AI服务场景拓展方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/_9ixLhbHZTcdbDKylXTCaA": {
+    "title_clean": "NeurlPS 2026|在嘈杂中听清目标人声：Falcon的高效流式提取",
+    "summary": "NeurlPS 2026上展示的Falcon技术，能够在嘈杂环境中高效提取目标人声，采用流式处理方法提升语音识别准确性。这项技术对AI助手在复杂环境下的语音交互能力提升有重要参考价值，特别是在嘈杂场景下的语音分离与识别技术。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain": {
+    "title_clean": "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain",
+    "summary": "美国能源基础设施许可改革获得进展，大型科技公司成为推动这一改革的关键因素。尽管科技公司常被视为反派角色，但它们在促进AI基础设施建设方面发挥了重要作用，这可能影响AI数据中心和能源布局的战略规划。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/kioxia-shares-poised-to-advance-after-14-billion-buyback-plans": {
+    "title_clean": "Kioxia宣布140亿美元股票回购计划",
+    "summary": "日本存储芯片厂商Kioxia宣布将回购高达140亿美元股票，以抵消其潜在股权稀释影响。这一消息推动公司股价上涨12%，对元宝产品经理了解半导体行业资本运作和公司战略决策有参考价值。",
+    "score": 35,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens": {
+    "title_clean": "Nvidia CEO黄仁勋面临日益严重的丑闻质疑",
+    "summary": "Nvidia CEO黄仁勋两周前重返公司试图控制危机，但丑闻反而持续加深。作为AI芯片行业领导者，Nvidia的内部动荡可能影响AI硬件供应链和产品战略，对AI服务提供商的合作伙伴关系和成本结构有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video": {
+    "title_clean": "美国司法部称无证据显示黄仁勋及英伟达存在犯罪行为",
+    "summary": "美国司法部长托德·布兰奇在ABC节目中表示，司法部没有证据显示英伟达公司或其CEO黄仁勋存在任何犯罪行为。此消息澄清了此前对英伟达及黄仁勋可能存在不当行为的调查结果，对了解AI芯片行业监管环境及英伟达公司状况有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai": {
+    "title_clean": "Google 新 AI 模型助力其重返 AI 竞争舞台",
+    "summary": "Google 的新 Gemini 模型正获得企业采用，推动公司重新成为 Anthropic 和 OpenAI 在 AI 领域的竞争对手。这标志着 Google 在 AI 市场地位的复苏，对元宝产品经理了解大厂 AI 战略布局和竞争态势具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
   }
 }

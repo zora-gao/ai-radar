@@ -194820,5 +194820,459 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42": {
+    "title_clean": "Sparkle：通话智能分析工具",
+    "summary": "Sparkle是一款面向开发者的通话智能分析工具，能够实时分析通话内容并提供智能洞察，帮助产品经理了解AI在实时语音交互场景中的应用，可能为元宝的语音交互功能提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/loopback-inbox": {
+    "title_clean": "Loopback Inbox：AI代理统一收件箱工具",
+    "summary": "Loopback Inbox为用户运行的每个AI代理提供一个统一的收件箱，解决多代理管理混乱问题。产品经理可参考其集中化代理通信方案，优化元宝的多代理协作体验和消息管理功能。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/chord-26f2cf60-82ea-4d50-84eb-b9223cceef36": {
+    "title_clean": "Chord：多AI模型手机集成工具",
+    "summary": "Chord是一款手机应用，允许用户在一个界面中同时使用Codex、Claude和Antigravity等多个AI模型。这款产品为元宝产品经理提供了多模型集成和移动端AI服务整合的参考价值，展示了如何简化用户访问不同AI模型的流程。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/seekflo": {
+    "title_clean": "Seekflo：并行通话降本工具",
+    "summary": "Seekflo提供并行通话功能，允许用户同时进行多个通话以降低沟通成本，提高通话效率。对于元宝产品经理而言，这展示了AI在通信场景中的降本增效应用，可作为客服或通话类AI功能的参考方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/magicpatterns": {
+    "title_clean": "MagicOS：Claude设计替代工具",
+    "summary": "MagicOS是Magic Patterns推出的设计工具，作为Claude Design的替代方案。该产品面向设计领域，为用户提供设计相关的AI辅助功能，可作为产品经理评估AI在设计工具领域应用和竞品布局的参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/zo-computer": {
+    "title_clean": "Zo Cloud：自主软件基础设施平台",
+    "summary": "Zo Cloud提供自主软件基础设施服务，支持AI驱动的自动化软件开发与部署。该平台可能为元宝产品经理提供AI Agent在软件工程领域的应用参考，有助于探索自动化编程与自主执行能力的产品化路径。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aux-browser": {
+    "title_clean": "Aux Browser：面向用户与AI代理的浏览器",
+    "summary": "Aux Browser是一款专为用户和AI代理设计的浏览器产品，强调与AI代理的深度集成，可能提供增强的AI交互体验和自动化功能，对探索AI与浏览器结合的产品方向具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/kitsune-2": {
+    "title_clean": "Kitsune：Linux Tailscale GUI客户端",
+    "summary": "Kitsune是一款轻量级且界面美观的Linux图形界面客户端，专为Tailscale命令行工具设计，为Linux用户提供更便捷的网络连接管理体验。产品经理可参考其在简化复杂命令行工具交互方面的设计思路，以及如何将技术工具转化为用户友好的图形界面。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/issued": {
+    "title_clean": "Issued：客户支持工单管理工具",
+    "summary": "Issued是一款将客户支持功能集成到问题追踪系统中的工具，允许产品经理直接在项目管理平台处理客户支持请求，简化客服流程并提高响应效率，对元宝构建全渠道客服系统有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/postatron": {
+    "title_clean": "Postatron：AI社交媒体自动化管理工具",
+    "summary": "Postatron是一款AI代理工具，可帮助用户在8个社交媒体平台上自动管理内容发布与互动，减轻人工运营负担，提升社交媒体管理效率。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/resolvex": {
+    "title_clean": "ResolveX：工作记忆与跟进助手",
+    "summary": "ResolveX是一款工作记忆工具，帮助用户记录、记住并跟进工作任务，作为工作中的'第二大脑'。产品经理可参考其任务管理与知识组织方式，为元宝增加工作场景下的记忆与提醒功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/offiz": {
+    "title_clean": "Offiz：电脑端AI代理公司",
+    "summary": "Offiz是一家提供电脑端AI代理服务的公司，其产品能够在计算机上运行AI代理，为用户提供自动化任务处理和智能辅助功能。这类AI代理工具对元宝产品经理在本地化AI助手和自动化服务场景设计方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/jolt-4": {
+    "title_clean": "Jolt：Mac终端AI助手工具",
+    "summary": "Jolt是一款Mac终端工具，内置设备端AI功能，能够监控用户的代理程序。这款产品将AI能力直接集成到开发者日常使用的终端环境中，可能为AI在开发工具中的应用提供新思路，值得元宝产品经理关注AI与专业工具结合的场景可能性。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/makelead": {
+    "title_clean": "Makelead：AI销售代表会议预约工具",
+    "summary": "Makelead是一款AI销售代表工具，能够自动为用户预约会议。它解决了销售团队手动安排会议的痛点，通过AI自动化处理会议邀约和日程协调，可帮助销售团队提高工作效率，减少行政负担。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/miga": {
+    "title_clean": "Miga：社交媒体食谱转换工具",
+    "summary": "Miga是一款将TikTok和Instagram上的短视频食谱转换为可实际烹饪的详细食谱的工具，帮助用户从社交媒体内容获取实用的烹饪指导，解决了短视频食谱信息不完整的问题。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/prestream": {
+    "title_clean": "Prestream：Mac刘海屏面试答案工具",
+    "summary": "Prestream是一款在Mac刘海屏显示面试答案的本地化工具，100%本地运行保护隐私，为求职者提供面试时的实时答案参考，适合需要面试辅助的用户场景。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/andromeda-surgical": {
+    "title_clean": "Andromeda Surgical：iPad机器人手术训练应用",
+    "summary": "Andromeda Surgical推出一款iPad应用，用于机器人半自主手术训练。该应用结合iPad平台与机器人技术，为外科医生提供手术模拟训练环境，可能提升手术精准度和培训效率，对医疗AI应用场景有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/envkit": {
+    "title_clean": "EnvKit：跨平台本地开发环境工具",
+    "summary": "EnvKit是一款免费的开源工具，支持Windows、macOS和Linux三大操作系统，为开发者提供统一的本地开发环境配置方案，有助于简化开发环境搭建流程，提高开发效率。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/plooi": {
+    "title_clean": "Plooi：服务器管理与备份工具",
+    "summary": "Plooi提供SFTP、SSH、SQL连接以及同步和备份功能，帮助用户管理所有服务器。作为一款服务器管理工具，它简化了IT运维工作，对元宝产品经理了解企业级AI助手在服务器管理场景的应用价值有参考意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities": {
+    "title_clean": "Microsoft呼吁限制AI'最危险'能力",
+    "summary": "微软呼吁政府对前沿AI模型实施管控，包括禁止可能破坏加密技术的部署，反映了行业对AI安全风险的担忧，对产品经理评估AI安全合规方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-08/tesla-spacex-deal-could-still-happen-dan-ives-says-video": {
+    "title_clean": "特斯拉与SpaceX合并可能性仍存",
+    "summary": "Yorkville Ives & Co.高级董事总经理Dan Ives认为特斯拉与SpaceX在未来几个月内仍有25-30%的合并可能性。这一潜在合并对两家公司的战略方向和市场定位具有重要意义，值得AI产品经理关注科技巨头跨界整合趋势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-08/macron-fears-biased-ai-bots-may-influence-french-election": {
+    "title_clean": "法国总统担忧AI机器人可能影响法国选举",
+    "summary": "法国总统马克龙警告AI生成的虚假信息可能影响法国选举结果，呼吁选民警惕AI传播的不实内容。这反映了AI在政治领域的潜在风险，对元宝产品经理在内容审核和防误导机制设计上有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents": {
+    "title_clean": "平台推出新警报和教育资源帮助青少年和家长识别性勒索诈骗",
+    "summary": "平台新增警报系统和教育资源，旨在帮助青少年和家长识别并避免性勒索诈骗。这一举措反映了平台对用户安全保护的关注，特别是针对青少年群体的网络安全教育，对产品经理在设计和完善AI助手的安全防护功能方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/gopu": {
+    "title_clean": "Gopu：屏幕内容一键回复工具",
+    "summary": "Gopu是一款屏幕内容一键回复工具，用户只需轻按一个键，即可基于当前屏幕内容生成回复内容。该产品为AI助手在多模态交互和屏幕理解场景下的应用提供了新思路，对元宝产品经理在屏幕内容理解和快速回复功能设计方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video": {
+    "title_clean": "Nvidia律师证词反驳CEO黄仁勋关于内存故障的证词",
+    "summary": "Nvidia总法律顾问Tim Teter向立法者提供的宣誓证词与CEO黄仁勋一天前的回应存在明显冲突。黄仁勋曾表示'我不知道'或'我不记得'，而律师证词则提供了不同版本的事实陈述，这可能对Nvidia的公司治理和透明度产生影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-08/token-volume-is-problem-in-ai-trade-bofa-s-raedler-says-video": {
+    "title_clean": "摩根士丹利：AI交易中的代币量问题",
+    "summary": "摩根士丹利全球研究欧洲股票策略主管Sebastian Raedler讨论了当前市场状况和人工智能交易，指出AI交易中存在代币量问题，这可能影响AI投资策略和市场表现。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules": {
+    "title_clean": "Microsoft与亚马逊云服务受欧盟大型科技公司规则约束",
+    "summary": "微软Azure和亚马逊云服务被欧盟强制纳入大型科技公司严格监管范围，需遵守一系列监管规定。这对元宝产品经理了解国际云服务监管环境变化及合规要求有参考价值，特别是对考虑进入欧洲市场的AI服务提供商。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-weavegrid": {
+    "title_clean": "CEO访谈：WeaveGrid",
+    "summary": "WeaveGrid CEO接受CB Insights采访，分享公司对市场的看法、客户需求及核心产品定位。作为一家能源管理公司，其CEO阐述了产品在能源市场中的定位和价值主张，对了解能源科技领域的商业策略和产品方向有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/etf-iq-12-7-2026-video": {
+    "title_clean": "All-Night Trading Arrives, Active's Moment, Crypto Concerns：全球ETF市场动态与加密货币风险",
+    "summary": "Bloomberg ETF IQ节目聚焦全球交易所交易基金(ETF)行业数万亿美元市场的机遇、风险和当前趋势，探讨全天候交易机会、活跃投资策略以及加密货币相关担忧，为金融科技产品经理提供市场动态参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/spacex-tesla-call-merger-talks": {
+    "title_clean": "SpaceX与特斯拉终止合并谈判",
+    "summary": "SpaceX与特斯拉宣布终止合并谈判，双方在价格和其他条款上未能达成一致。这一终止可能影响两家公司在AI和航天领域的战略布局，对元宝产品经理了解科技巨头跨界合作与战略决策有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms": {
+    "title_clean": "SpaceX与特斯拉终止合并谈判",
+    "summary": "特斯拉与SpaceX终止了合并谈判，未能达成将马斯克两大公司合并为史上最大企业交易的协议。这对元宝产品经理了解科技巨头战略布局和商业决策有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/lg-suspends-global-battery-output-after-cyberattack-video": {
+    "title_clean": "LG能源解决方案：因网络攻击暂停全球电池生产",
+    "summary": "韩国电池制造商LG能源解决方案在周末检测到网络攻击后，暂停了全球所有制造设施的生产，导致其股价下跌。这一事件对AI产品经理的参考价值在于，它突显了关键基础设施面临的网络安全风险，可能影响AI系统在能源、制造等领域的应用安全性和可靠性。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ocakxJxIDCekyWGXiW6gGw": {
+    "title_clean": "谷歌用AI重新检验人类20年数学遗产",
+    "summary": "谷歌正利用AI技术系统性地检验过去20年发表的28000篇数学论文，旨在验证人类数学研究成果的准确性。这一项目展示了AI在学术验证领域的应用潜力，对元宝产品经理在AI知识验证和学术服务场景方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nvidias-worsening-weakness": {
+    "title_clean": "Nvidia's Worsening Weakness",
+    "summary": "Nvidia面临业务挑战，具体细节未在描述中提供。作为AI芯片领域的领导者，其业务状况变化可能对AI基础设施和产品开发策略有重要参考价值，值得产品经理关注。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/the-new-face-of-one-of-the-world-s-largest-sports-companies": {
+    "title_clean": "全球最大体育公司领导层更迭",
+    "summary": "全球最大体育公司之一的领导层发生重大变化，Mike Watts在 Casey Wasserman 工作25年后接管公司，计划利用蓬勃发展的体育产业业务机会。这对元宝产品经理了解体育行业AI服务场景和商业机会有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing": {
+    "title_clean": "SNL：黄仁勋国会听证会恶搞节目",
+    "summary": "《周六夜现场》恶搞英伟达CEO黄仁勋国会听证会，以幽默方式呈现科技领袖在政治场合的表现。这反映了AI行业领袖在政策制定中的影响力及公众对科技监管讨论的关注，对产品经理了解AI行业公共形象与政策环境有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster": {
+    "title_clean": "摩尔线程交付2万块GPU用于AI集群",
+    "summary": "摩尔线程科技宣布完成向单个AI计算集群交付2万块图形处理单元，这是该公司迄今为止最大的单批交付量。这一消息反映了国内AI硬件供应能力的提升，对元宝产品经理评估AI基础设施供应和成本变化有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

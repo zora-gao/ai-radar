@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:47:38.881Z",
+  "generated_at": "2026-12-08T13:29:44.192Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -193,6 +193,29 @@
       ],
       "price_in": 1,
       "price_out": 3,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "description_zh": "Amazon Ergo 是一种开放权重代理推理模型，专为企业代理和软件开发工作而构建。它是一款总容量为1.1T、有源参数为55B的专家混合变压器。重量..."
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "vendor": "Amazon",
+      "vendor_slug": "amazon",
+      "url": "https://openrouter.ai/amazon/ergo-1.0-20261201",
+      "created_at": "2026-12-01T17:50:13Z",
+      "context_length": 1048576,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.765,
+      "price_out": 2.385,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1471,31 +1494,6 @@
       "supports_reasoning": true,
       "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
       "description_zh": null
-    },
-    {
-      "id": "anthropic/claude-mythos-5",
-      "name": "Claude Mythos 5",
-      "vendor": "Anthropic",
-      "vendor_slug": "anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-mythos-5-20260609",
-      "created_at": "2026-10-29T15:20:54Z",
-      "context_length": 1000000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 10,
-      "price_out": 50,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
-      "description_zh": "Claude Mythos 5 与 Claude Fable 5 模型相同，由 Anthropic 提供给通过其验证计划（例如网络验证计划）验证的组织，以实现防御性网络安全……"
     }
   ]
 }

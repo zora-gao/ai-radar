@@ -194435,5 +194435,390 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/hook-demo": {
+    "title_clean": "Hook Demo：应用社交内容生成工具",
+    "summary": "Hook Demo是一款工具，能够从应用自身素材中提取并生成社交内容。产品经理可参考其如何将应用内容转化为社交传播素材，这对提升用户分享和社交传播有启发价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/dimble": {
+    "title_clean": "Dimble：macOS 菜单栏管理工具",
+    "summary": "Dimble 是一款针对 macOS 的菜单栏管理工具，提供不同于传统方案的菜单栏管理体验。对于元宝产品经理而言，这类系统级工具的设计思路和用户交互方式可能对开发桌面端 AI 助手的界面布局和功能集成有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/egomemo": {
+    "title_clean": "egomemo：Mac笔记应用",
+    "summary": "egomemo是一款Mac平台的笔记应用，主要特点是能够在使用过程中保持参考资料的可见性，帮助用户更高效地整理和查看笔记内容。对于元宝产品经理而言，这类注重信息组织和可见性的笔记应用设计思路，可借鉴到AI助手的信息展示和知识管理功能中。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/centaur-video": {
+    "title_clean": "Centaur Video：AI辅助视频生成工具",
+    "summary": "Centaur Video是一款AI视频生成工具，通过AI技术帮助用户创建更自然、更人性化的视频内容。该工具可能采用AI辅助的方式提升视频制作质量，为内容创作者提供新的视频生成解决方案，对元宝在多媒体内容生成方向的产品开发具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/openbase-by-afterfault": {
+    "title_clean": "OpenBase：AI代理浏览器基础设施",
+    "summary": "OpenBase是Afterfault推出的AI代理浏览器基础设施，为AI代理提供浏览器底层支持，可能涉及网页交互、数据抓取等功能，对元宝产品经理了解AI代理与浏览器结合的技术方案有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ante-3": {
+    "title_clean": "Ante：AI时代知识库工具",
+    "summary": "Ante是一款专为AI时代设计的知识库工具，旨在帮助用户管理和组织信息，为AI应用提供结构化知识支持。产品经理可关注其知识组织方式与AI结合的创新点，这对构建智能知识管理系统有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/verduni": {
+    "title_clean": "Verduni：语言学习与PDF翻译阅读器",
+    "summary": "Verduni是一款结合语言学习和翻译功能的阅读工具，支持PDF和电子书，用户可点击翻译内容。产品经理可参考其多语言学习场景与翻译交互设计，评估元宝在语言学习领域的功能扩展可能性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/featurebase": {
+    "title_clean": "Featurebase：客户反馈管理工具",
+    "summary": "Featurebase是一款整合所有客户反馈工具的平台，帮助产品经理集中收集、分析和管理用户反馈，为产品迭代提供数据支持，有助于提升用户体验和产品决策效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/motn-ai": {
+    "title_clean": "Motn：AI视频广告创作工具",
+    "summary": "Motn 2.0允许用户在Claude和ChatGPT中直接创建视频广告，并在画布上编辑。这款工具简化了视频广告制作流程，为AI助手用户提供了内容创作的新场景，对元宝的产品经理探索AI内容生成和商业化路径有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/xtensio": {
+    "title_clean": "Xtensio：AI内容创作与协作工具",
+    "summary": "Xtensio是一款支持Claude和ChatGPT的AI内容创作工具，可协助研究、撰写和设计内容，并提供团队编辑功能，旨在提高内容创作效率和客户满意度。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/cruise-2": {
+    "title_clean": "Cruise：开源软件工厂工具",
+    "summary": "Cruise是一个开源软件工厂工具，能够将任务从工单(ticket)转化为经过审查的代码拉取请求(PR)，帮助团队自动化代码审查流程，提高开发效率和代码质量。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/scvQVgBCjhTE1F6ZIioXoQ": {
+    "title_clean": "奥特曼最新访谈：在AI行业，想成功就别把自己搞疯",
+    "summary": "奥特曼在最新访谈中分享了AI行业成功的关键观点，强调从业者应避免过度工作压力，保持健康心态和可持续的工作方式，这对AI产品管理者平衡产品迭代与团队健康具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/Du39-oNbk_AF9DxfpnBiaQ": {
+    "title_clean": "国产安全大模型：漏洞发现与利用工具",
+    "summary": "国产安全大模型专注于跨越从发现到利用漏洞的技术鸿沟，为网络安全领域提供AI解决方案。该模型能够自动发现系统漏洞并进一步利用这些漏洞进行安全测试，对产品经理了解AI在垂直领域的应用场景和技术突破具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/YcRDc3cPeRs-Az80eQimPQ": {
+    "title_clean": "2026-2027前沿科技峰会：AI与未来关键命题探讨",
+    "summary": "该峰会公布了首批重磅嘉宾名单，将聚焦2026年前沿科技热议话题和2027年关键命题，为产品经理提供行业趋势洞察和未来发展方向参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/4JrN5Tx1rIGy2Tu8jIdy4Q": {
+    "title_clean": "LoomFormer：Transformer逐Token重织回路模型",
+    "summary": "LoomFormer是一种新型Transformer架构，能够逐token重织电路，优化模型计算效率。这一技术突破可能为AI模型轻量化部署提供新思路，对元宝产品经理在模型架构优化和性能提升方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets": {
+    "title_clean": "AI量子计算发现对全球机密构成威胁",
+    "summary": "AI模型与量子计算的发展加速了密码破解进程，从间谍机构到银行业都在紧急加强加密措施。这一趋势对AI安全产品经理具有重要参考价值，提示需关注量子计算对AI系统安全性的潜在影响，并提前布局抗量子加密技术。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/trump-administration-moves-to-boost-cyber-threat-reporting": {
+    "title_clean": "特朗普政府推动提升网络安全威胁报告机制",
+    "summary": "特朗普政府发布备忘录，鼓励美国企业更好地共享网络安全威胁信息，以应对日益增长的AI工具针对政府机构的威胁。此举可能影响AI安全防护和政府与企业间的信息共享机制，对元宝在安全场景下的AI应用有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips": {
+    "title_clean": "Nvidia：因担忧芯片走私问题阻止部分Super Micro交易",
+    "summary": "Nvidia因担忧其技术的潜在最终用户，阻止了与服务器提供商Super Micro Computer的多笔销售交易。这反映了AI芯片供应链安全风险增加，对元宝产品经理了解AI硬件供应链管理和合规风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/openai-says-canadian-school-shooter-used-grok-other-ai-chatbots": {
+    "title_clean": "OpenAI：加拿大校园枪击案嫌疑人使用Grok等AI聊天机器人",
+    "summary": "OpenAI披露，加拿大校园枪击案嫌疑人在作案前可能使用了包括Grok在内的多个AI聊天机器人，而不仅限于ChatGPT。这表明AI聊天工具可能被用于危险目的，引发对AI安全监管和内容审核的担忧。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/open-machine-ceo-reveals-2027-ai-predictions-video": {
+    "title_clean": "Open Machine CEO：2027年AI将转向通过工具获取代理能力",
+    "summary": "Open Machine CEO Allie Miller预测，AI使用将从构建代理转向通过现成工具如Muse、Duet和Dots获取代理能力。她认为2025年是这一转变的起点，这一趋势对AI产品经理理解未来发展方向具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may": {
+    "title_clean": "英国将对16岁以下儿童实施全球最严格社交媒体禁令",
+    "summary": "英国将于5月起禁止16岁以下儿童使用YouTube和Instagram等主流社交媒体服务，这标志着全球对社交媒体平台实施的最严格限制之一。这一政策变化可能影响青少年使用AI助手和社交类AI产品的场景，产品经理需关注合规要求和潜在市场调整。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/zday-etf-built-for-this-security-moment-hougan-video": {
+    "title_clean": "Bitwise 推出 AI 网络防御 ETF：ZDAY",
+    "summary": "Bitwise 资产管理公司推出 AI 网络防御 ETF (ZDAY)，专注于人工智能网络安全领域。该产品针对当前网络安全挑战，为投资者提供 AI 防御技术相关的投资机会，反映了 AI 在安全领域的应用趋势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/opinion-the-spacex-tesla-merger-never-made-sense-video": {
+    "title_clean": "SpaceX与特斯拉合并终止：马斯克多领域雄心受挫",
+    "summary": "SpaceX与特斯拉的合并谈判意外终止，这对特斯拉构成重大挑战。特斯拉的核心竞争力在于对马斯克及其从无人驾驶出租车到人形机器人的多领域雄心的信念，这一合并失败可能影响投资者信心和公司战略方向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents": {
+    "title_clean": "摩根大通：与AI公司合作整合信用卡支付功能",
+    "summary": "摩根大通正与多家领先AI公司洽谈，计划建立直接集成，允许AI代理代表客户使用其Chase卡进行支付。这一合作将使AI助手能够直接执行购物等交易操作，为金融服务与AI代理的融合提供重要参考。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research": {
+    "title_clean": "加州拟立法监管AI公司；NSA或限制密码学研究",
+    "summary": "加州立法机构将于新立法会议期间推出一系列针对AI公司的法案，同时NSA可能限制密码学研究。这反映了政府对AI监管的加强趋势，对元宝产品经理了解政策环境变化和合规要求具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals": {
+    "title_clean": "白宫填补AI与网络安全政策空缺",
+    "summary": "白宫在经历人事变动后，正积极填补AI与网络安全政策领域的领导空缺。此前，前白宫幕僚长苏西·怀尔斯是白宫AI事务的主要负责人，现在政府正寻求新的领导来推进AI政策制定。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/ny-times-co-buy-letterboxd-film-site-330-million": {
+    "title_clean": "纽约时报以3.3亿美元收购电影社交网站Letterboxd",
+    "summary": "纽约时报公司将以3.3亿美元现金收购电影爱好者社交网站Letterboxd，这是该出版商拓展内容生态的最新举措。Letterboxd是一个专注于电影评论和交流的新西兰社交平台，此次收购将增强纽约时报在电影内容领域的影响力。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch": {
+    "title_clean": "对冲基金投资法律AI初创公司Legora",
+    "summary": "亿万富翁比尔·阿克曼的对冲基金向瑞典法律AI初创公司Legora投资2000万美元，原因是该公司自己的法律团队已从美国竞争对手Harvey AI切换至Legora的软件。这表明法律AI工具在实际应用中获得了认可，对元宝在专业领域AI应用有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-07/horizons-middle-east-africa-12-7-2026-video": {
+    "title_clean": "中东政治动态：前国防部长艾森科特称有联盟计划推翻内塔尼亚胡，胡塞无人机袭击利雅得",
+    "summary": "中东地区政治局势紧张，前以色列国防部长艾森科特声称已组建联盟计划推翻现任总理内塔尼亚胡政权，同时胡塞武装无人机袭击沙特首都利雅得，显示地区冲突升级。对产品经理参考价值有限，主要关注地缘政治风险而非AI产品方向。",
+    "score": 25,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-07/wise-looks-to-crowded-middle-east-payments-market-for-growth": {
+    "title_clean": "Wise：中东多货币支付服务拓展",
+    "summary": "Wise集团在阿联酋推出多货币账户服务，计划扩大在中东地区的业务布局，以利用该地区大规模资金流动的市场机会。这一举措反映了跨境支付服务商向新兴市场扩张的战略方向。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban": {
+    "title_clean": "Meta遵守澳大利亚社交媒体禁令一年更新",
+    "summary": "Meta在澳大利亚社交媒体禁令实施一周年之际，分享了最新的账号删除数据及今年做出的改进措施。这反映了社交媒体平台在应对政府监管方面的合规进展，对元宝产品经理了解平台内容治理与监管合规策略有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

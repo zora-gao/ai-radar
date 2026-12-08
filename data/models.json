@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:02:36.134Z",
+  "generated_at": "2026-12-08T01:47:38.881Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -49,6 +49,31 @@
       ],
       "price_in": 0.06,
       "price_out": 0.36,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "description_zh": "Qwen4-35B-A3B是阿里巴巴Qwen团队的一个开放权重多模态模型，与Qwen4 Max基于相同的架构构建。它适用于编码、工具驱动的代理和长期运行的知识工作，并且..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen4 35B A3B (TEE)",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b-20261203",
+      "created_at": "2026-12-04T02:21:08Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.039,
+      "price_out": 0.29,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -344,8 +369,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.18,
+      "price_in": 0.12,
+      "price_out": 0.36,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -464,8 +489,32 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.24,
+      "price_in": 0.025,
+      "price_out": 0.099,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "description_zh": "Inkling 2 Mini 是 Thinking Machines Lab 的一款开放式多模式环形变压器，在 26.4B 总数 (MoE) 中具有 3.4B 有效参数。它的中间层运行三次并共享..."
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "name": "Inkling 2 Mini (TEE)",
+      "vendor": "Thinkingmachines",
+      "vendor_slug": "thinkingmachines",
+      "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini-20261120",
+      "created_at": "2026-11-21T02:19:45Z",
+      "context_length": 262144,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.025,
+      "price_out": 0.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -822,6 +871,30 @@
       "supports_reasoning": true,
       "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default....",
       "description_zh": "Qwen4 Max是阿里巴巴Qwen4系列的旗舰机型。它接受文本、图像和视频输入并返回文本，默认情况下启用 1M 令牌上下文窗口和推理......"
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "name": "Ling 3.2 Flash",
+      "vendor": "Inclusionai",
+      "vendor_slug": "inclusionai",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-flash-20261113",
+      "created_at": "2026-11-13T17:45:58Z",
+      "context_length": 262144,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.3,
+      "price_out": 0.9,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+      "description_zh": "Ling 3.2 Flash是inclusionAI的混合推理模型，它接受文本和图像输入，具有1M令牌上下文窗口，每个请求最多200张图像。思考可以..."
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -1423,79 +1496,6 @@
       "supports_reasoning": true,
       "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
       "description_zh": "Claude Mythos 5 与 Claude Fable 5 模型相同，由 Anthropic 提供给通过其验证计划（例如网络验证计划）验证的组织，以实现防御性网络安全……"
-    },
-    {
-      "id": "anthropic/claude-mythos-5.1",
-      "name": "Claude Mythos 5.1",
-      "vendor": "Anthropic",
-      "vendor_slug": "anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-mythos-5.1-20260901",
-      "created_at": "2026-10-29T15:20:52Z",
-      "context_length": 1000000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 10,
-      "price_out": 50,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
-      "description_zh": null
-    },
-    {
-      "id": "particle-ai/particle-1",
-      "name": "Particle-1",
-      "vendor": "Particle Ai",
-      "vendor_slug": "particle-ai",
-      "url": "https://openrouter.ai/particle-ai/particle-1-20261027",
-      "created_at": "2026-10-28T17:18:13Z",
-      "context_length": 1048576,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.07,
-      "price_out": 0.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "description_zh": "Particle-1 是来自 Particle AI 的令牌高效代理编码模型，在 DeepSeek V4.1 Flash 上进行了后训练。它适用于软件工程工作，例如终端工作流程、代码库更改和数据..."
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "name": "Particle-1 (free)",
-      "vendor": "Particle Ai",
-      "vendor_slug": "particle-ai",
-      "url": "https://openrouter.ai/particle-ai/particle-1-20261027",
-      "created_at": "2026-10-28T17:18:13Z",
-      "context_length": 1048576,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0,
-      "price_out": 0,
-      "is_free": true,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "description_zh": "Particle-1 是来自 Particle AI 的令牌高效代理编码模型，在 DeepSeek V4.1 Flash 上进行了后训练。它适用于软件工程工作，例如终端工作流程、代码库更改和数据..."
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T10:50:47.500Z",
+  "generated_at": "2026-12-08T01:03:30.325Z",
   "sites": [
     {
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 592,
+      "duration_ms": 1128,
       "error": null
     },
     {
@@ -14,15 +14,15 @@
       "site_name": "AI News",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 213,
-      "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+      "duration_ms": 121,
+      "error": "socket hang up"
     },
     {
       "site_id": "techcrunch-ai",
       "site_name": "TechCrunch AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 149,
+      "duration_ms": 117,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "The Information",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 206,
+      "duration_ms": 156,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "Bloomberg Tech",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 465,
+      "duration_ms": 613,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 166,
+      "duration_ms": 88,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "There's An AI For That",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 123,
+      "duration_ms": 121,
       "error": "Status code 403"
     },
     {
@@ -62,15 +62,15 @@
       "site_name": "YC Companies",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 475,
+      "duration_ms": 317,
       "error": null
     },
     {
       "site_id": "huggingface",
       "site_name": "Hugging Face Trending",
       "ok": true,
-      "item_count": 928,
-      "duration_ms": 148,
+      "item_count": 929,
+      "duration_ms": 261,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "Crunchbase",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 155,
+      "duration_ms": 130,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "CB Insights",
       "ok": true,
       "item_count": 25,
-      "duration_ms": 123,
+      "duration_ms": 43,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "OpenAI",
       "ok": true,
       "item_count": 1447,
-      "duration_ms": 170,
+      "duration_ms": 193,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "Google AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 268,
+      "duration_ms": 262,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "Anthropic",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 364,
+      "duration_ms": 232,
       "error": "Status code 404"
     },
     {
@@ -118,7 +118,7 @@
       "site_name": "Meta",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1145,
+      "duration_ms": 1173,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "site_name": "Microsoft AI",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 78,
+      "duration_ms": 81,
       "error": null
     },
     {
@@ -134,7 +134,7 @@
       "site_name": "Apple Intelligence",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 121,
+      "duration_ms": 84,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "site_name": "Perplexity",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 239,
+      "duration_ms": 216,
       "error": "Status code 404"
     }
   ],
@@ -154,9 +154,9 @@
     "perplexity"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 2592,
-  "items_before_topic_filter": 588,
-  "items_in_24h": 66,
+  "fetched_raw_items": 2593,
+  "items_before_topic_filter": 553,
+  "items_in_24h": 78,
   "rss_opml": {
     "enabled": false,
     "path": null,

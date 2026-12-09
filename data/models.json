@@ -1,15 +1,40 @@
 {
-  "generated_at": "2026-12-08T13:29:44.192Z",
+  "generated_at": "2026-12-09T01:18:29.122Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "vendor": "Stealth",
-      "vendor_slug": "stealth",
-      "url": "https://openrouter.ai/stealth/tinsel-alpha",
-      "created_at": "2026-12-04T02:40:12Z",
+      "id": "google/gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/google/gemini-nano-banana-3-20261208",
+      "created_at": "2026-12-08T17:02:46Z",
+      "context_length": 131072,
+      "modality": "text+image->text+image",
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "image",
+        "text"
+      ],
+      "price_in": 1.5,
+      "price_out": 7.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "description_zh": null
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Muse Ember 1.1 (free)",
+      "vendor": "Meta",
+      "vendor_slug": "meta",
+      "url": "https://openrouter.ai/meta/muse-ember-1.1-20261208",
+      "created_at": "2026-12-08T14:53:55Z",
       "context_length": 1048576,
       "modality": "text+image+file+audio+video->text",
       "input_modalities": [
@@ -27,7 +52,7 @@
       "is_free": true,
       "supports_tools": true,
       "supports_reasoning": true,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "description_zh": null
     },
     {
@@ -512,8 +537,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.025,
-      "price_out": 0.099,
+      "price_in": 0.06,
+      "price_out": 0.24,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -536,8 +561,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.025,
-      "price_out": 0.1,
+      "price_in": 0.024,
+      "price_out": 0.097,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1470,30 +1495,6 @@
       "supports_reasoning": true,
       "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds legal-domain mid-training and post-training with reinforcement...",
       "description_zh": "GLM-5.3-FlashX-Legal (GLM-Legal) 是 Z.ai 的 GLM-5.3-FlashX 的法律域变体，GLM-5.3-FlashX 是一种原生多模式模型，可接受文本、图像和视频输入并生成文本。它增加了法律领域的训练中期和训练后的强化......"
-    },
-    {
-      "id": "openai/gpt-5.6-cyber",
-      "name": "GPT-5.6 Cyber",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-5.6-cyber-20260807",
-      "created_at": "2026-10-29T15:20:56Z",
-      "context_length": 400000,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 12.5,
-      "price_out": 75,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
-      "description_zh": null
     }
   ]
 }

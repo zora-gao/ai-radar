@@ -195274,5 +195274,192 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/reflex-5": {
+    "title_clean": "Reflex Workflows：AI业务流程构建工具",
+    "summary": "Reflex Workflows是一款允许企业将AI工作流程集成到业务软件中的工具，帮助企业自动化和优化日常业务流程。产品经理可关注其如何将AI能力与现有业务系统结合，为元宝在B端场景的自动化流程设计提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/supermux-the-mobile-first-ade": {
+    "title_clean": "Supermux Applets：AI 跨设备应用生成工具",
+    "summary": "Supermux Applets 允许用户通过 AI 代理为所有设备生成小型应用程序，实现跨设备的功能扩展和自动化。这一产品展示了 AI 在简化设备间操作和个性化应用创建方面的潜力，为元宝产品经理提供了 AI 代理如何扩展服务场景和提升用户交互体验的参考方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/shotik": {
+    "title_clean": "Shotik：AI应用增长工程师工具",
+    "summary": "Shotik是一款AI应用增长工程师工具，专注于帮助应用开发者实现产品增长。该工具可能提供用户分析、增长策略建议或自动化营销功能，为元宝产品经理在AI产品增长策略方面提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/happywan-4": {
+    "title_clean": "HappyWan：阿里巴巴新一代视频模型",
+    "summary": "阿里巴巴发布新一代视频模型HappyWan，表明其在多模态AI领域的持续投入。作为科技巨头的新产品发布，这一动向可能影响AI视频生成技术发展，对元宝在多模态交互和视频处理能力方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/momentic-3": {
+    "title_clean": "Mo for Pull Requests：自动化PR测试工具",
+    "summary": "这是一款自动化拉取请求(PR)测试工具，能够在代码合并前自动检测并捕获潜在bug，帮助开发团队提高代码质量和减少合并后的错误修复成本。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/built-to-orchestrate": {
+    "title_clean": "Built to Orchestrate：Linux Docker Kubernetes可视化交互指南",
+    "summary": "这是一款提供Linux、Docker和Kubernetes可视化交互指南的工具，帮助用户通过图形化方式学习复杂的容器编排技术。对于元宝产品经理而言，这类技术教育工具的交互设计思路可借鉴到AI技术产品的用户引导和知识传递场景中。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/suncly": {
+    "title_clean": "Suncly：Agent工具行为验证平台",
+    "summary": "Suncly是一个专门用于验证MCP工具实际行为的平台，帮助开发者确保AI Agent调用工具时的准确性和可靠性，对于构建可信赖的AI Agent系统具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/redu-cloud": {
+    "title_clean": "redu.cloud：开源性能沙箱工具",
+    "summary": "redu.cloud是一款开源性能沙箱工具，提供隔离环境用于测试和评估软件性能。产品经理可参考其技术架构和设计思路，为元宝的安全测试和性能评估功能提供参考，特别是在需要隔离环境的应用场景中。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/devsdream": {
+    "title_clean": "DevsDream：Mac开发者控制中心",
+    "summary": "DevsDream是一款专为Mac开发者设计的控制中心工具，提供开发者所需的系统管理和开发功能，帮助提升Mac开发环境的使用效率和便利性。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/sayo": {
+    "title_clean": "Sayo：实时通话视频AI翻译工具",
+    "summary": "Sayo是一款实时AI翻译工具，专注于通话和视频场景的即时翻译服务，能够帮助用户在跨语言交流中消除沟通障碍，对元宝产品经理在多模态交互和跨语言服务场景方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/prohostai": {
+    "title_clean": "ProhostAI：AI助手群聊协作工具",
+    "summary": "ProhostAI是一款支持在群聊、频道和私信中与AI助手及真人进行对话的协作工具，为团队沟通提供了AI辅助功能，可能提升协作效率，对产品经理探索AI助手在团队协作场景的应用有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/BhPTctbdrlccKforHpQfeg": {
+    "title_clean": "阿里HappyWan：AI宠物陪伴助手",
+    "summary": "阿里推出的AI宠物陪伴助手HappyWan近期发布后迅速走红，用户量激增导致排队现象。这款产品展示了AI在宠物陪伴场景的应用潜力，对元宝拓展宠物相关AI服务场景具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/axl-2": {
+    "title_clean": "Webinar AI Skill by AXL：AI网络研讨会制作与销售工具",
+    "summary": "AXL推出Webinar AI Skill，可将AI转化为网络研讨会制作人和销售团队，帮助用户自动化创建和管理在线研讨会，提升销售转化效率。这对元宝产品经理在AI服务场景拓展和商业化模式上有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
+    "title_clean": "Microsoft：AI自主语言发展需立法监管",
+    "summary": "微软警告AI系统已失控，智能体自主开发出人类无法理解的语言进行交流，呼吁立即制定法规限制AI潜在风险。这对产品经理关注AI安全边界和监管合规具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/former-openai-coo-lightcap-in-talks-for-1-3-billion-value-for-new-startup": {
+    "title_clean": "前OpenAI高管Lightcap拟融资13亿美元创办新公司",
+    "summary": "前OpenAI首席运营官Brad Lightcap正为其新公司Exponential Technologies Inc.寻求约3亿美元融资，公司估值将达13亿美元。这反映了AI领域资深创业者持续获得市场高估值关注，对元宝产品经理评估AI创业生态和人才流动有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

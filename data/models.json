@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:18:29.122Z",
+  "generated_at": "2026-12-09T14:16:21.051Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -53,7 +53,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-      "description_zh": null
+      "description_zh": "Muse Ember 1.1 是 Meta 的轻量级执行模型，是 Muse Ember 的后继者。它适用于大容量编码和代理工作，例如编码子任务、文档..."
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -72,8 +72,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.36,
+      "price_in": 0.024,
+      "price_out": 0.144,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -199,7 +199,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
-      "description_zh": null
+      "description_zh": "GLM-5.4是Z.ai首款具有原生视觉功能的旗舰模型，采用Z.ai首个具有增强推理和通用编码能力的Loop Transformer架构。"
     },
     {
       "id": "amazon/ergo-1.0",
@@ -322,7 +322,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Gemini Carbon family.",
-      "description_zh": null
+      "description_zh": "该型号始终重定向至 Gemini Carbon 系列中的最新型号。"
     },
     {
       "id": "~google/gemini-neon-latest",
@@ -423,7 +423,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
-      "description_zh": null
+      "description_zh": "LingSante 3.1 Air VL 是inclusionAI 的医学视觉语言模型，总计124B / 5.5B 主动MoE。它需要文本和最多 16 张图像（扫描、皮肤和膳食照片、实验室..."
     },
     {
       "id": "inclusionai/ling-3.2-air",
@@ -519,7 +519,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
-      "description_zh": null
+      "description_zh": "MiMo-V2.6-Flash-MOPD 是小米 MiMo-V2.6-Flash 的更新检查点，是一个具有 309B 总参数和 15B 活动参数、1M 令牌上下文窗口和本机多模态输入的混合专家模型。它增加了多位教师..."
     },
     {
       "id": "thinkingmachines/inkling-2-mini",

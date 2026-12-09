@@ -195461,5 +195461,177 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/rowel": {
+    "title_clean": "Rowel：本地优先密钥管理工具",
+    "summary": "Rowel是一款本地优先的密钥管理工具，无需账户和服务器。它为用户提供了一种安全存储和管理密钥的方式，特别注重隐私保护和本地化处理，对需要处理敏感信息的产品经理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/fencer-intel": {
+    "title_clean": "Fencer Intel：依赖漏洞扫描工具",
+    "summary": "Fencer Intel是一款免费工具，帮助开发者检测项目依赖中的安全漏洞。对于元宝产品经理而言，这类安全工具的兴起反映了开发者对代码安全性的重视，可能启发AI助手在开发辅助场景中集成安全检测功能。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hestia": {
+    "title_clean": "Hestia：待办事项清单工具",
+    "summary": "Hestia是一款待办事项清单应用，强调简洁与容错性，支持用户和AI代理共同使用。该产品可能为AI代理任务管理场景提供参考，有助于理解如何设计更友好的任务交互界面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/zetdva": {
+    "title_clean": "Zetdva：iPhone心率监测工具",
+    "summary": "Zetdva是一款无需Apple Watch即可在iPhone锁屏界面显示心率区间的应用，解决了用户依赖额外硬件进行健康监测的痛点，为元宝在健康服务场景下的多设备交互提供了参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": {
+    "title_clean": "Nvidia芯片转售问题：高管从媒体而非内部渠道获知",
+    "summary": "Nvidia高管通过《纽约时报》报道而非内部渠道获悉Megaspeed公司的芯片转售问题，暴露了公司在供应链管理上的信息滞后风险，对AI硬件厂商的内部信息管控和供应链安全有警示意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers": {
+    "title_clean": "OpenAI向早期网络安全测试者提供数百万美元信用额度",
+    "summary": "OpenAI向早期网络安全测试者提供数百万美元信用额度，此举旨在加强AI系统的安全性。微软近期也加入呼吁放缓AI发展速度的行列，强调安全考量。这对元宝产品经理有参考价值，表明AI公司正重视安全测试与合规，可能影响产品安全策略与资源分配。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india": {
+    "title_clean": "WhatsApp与印度证券交易委员会合作推出诈骗警报",
+    "summary": "WhatsApp与印度证券交易委员会(SEBI)加强合作，共同打击金融诈骗，重点提升投资者意识，帮助用户识别和防范投资骗局。这一合作反映了WhatsApp在金融安全领域的责任担当，也为元宝在安全防护和用户教育方面提供了参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/microsoft-calls-laws-limit-dangerous-ai": {
+    "title_clean": "Microsoft呼吁立法限制'危险'AI技术",
+    "summary": "微软呼吁制定新法律限制AI开发者创建和销售技术，包括限制AI破解加密等'危险'能力。这反映了科技巨头对AI安全风险的重视，对元宝产品经理了解行业监管趋势和AI安全边界有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak": {
+    "title_clean": "美银分析师：市场开始感知AI投资周期已达峰值",
+    "summary": "美银欧洲股票策略主管Sebastian Raedler表示，市场开始意识到AI资本支出周期的峰值可能比预期更早到来。这一信号对AI产品经理具有重要参考价值，可能预示着AI投资热潮将趋于理性，企业将更关注实际应用和ROI。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents": {
+    "title_clean": "Inco AI：AI推理加速工具",
+    "summary": "Inco AI是一家成立六个月的初创公司，刚完成4500万美元融资，通过AI代理技术加速其他AI模型的推理过程，降低运行成本。尽管其所需芯片昂贵，但研究成果免费开放，这对元宝产品经理了解AI性能优化和商业化路径有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-torus": {
+    "title_clean": "Executive Interview: Torus",
+    "summary": "Torus通讯主管DJ Anderson接受CB Insights采访，分享了公司对市场的看法、客户需求以及核心产品定位。作为一家企业级安全解决方案提供商，Torus致力于解决企业在数字化转型过程中的身份认证和访问控制问题，为企业提供安全可靠的身份管理服务。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets": {
+    "title_clean": "Anthropic合作推动Tecan成为AI药物研发领域领先企业",
+    "summary": "瑞士实验室设备制造商Tecan通过与Anthropic合作，转型成为欧洲表现最佳股票之一。这展示了AI在药物研发领域的商业价值，以及大型AI公司与传统行业结合带来的市场机会，对元宝探索AI在专业服务场景的应用具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/india-s-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike": {
+    "title_clean": "印度央行加息后蓝筹股表现或加速回升",
+    "summary": "印度央行大幅加息后，大型蓝筹股可能延续近期强势表现，投资者正转向财务状况稳健、更具抗风险能力的企业。这一市场动向对元宝产品经理评估新兴市场投资策略和用户资产配置需求有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp": {
+    "title_clean": "WhatsApp推出诈骗警报功能",
+    "summary": "WhatsApp新增Scam Alert功能，可在检测到可疑诈骗消息时向用户发出警告，为用户提供额外的安全保护层。这一功能直接关系到用户安全体验，对元宝产品经理在安全防护和风险提示方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

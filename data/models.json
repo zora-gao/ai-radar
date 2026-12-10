@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:16:21.051Z",
+  "generated_at": "2026-12-10T06:08:01.040Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -26,7 +26,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
-      "description_zh": null
+      "description_zh": "Nano Banana 3（Gemini Nano Banana 3）是Google的图像生成和编辑模型，继承了Nano Banana 2.1。它接受文本和图像输入并返回带有可选文本的图像......"
     },
     {
       "id": "meta/muse-ember-1.1:free",
@@ -128,7 +128,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-      "description_zh": null
+      "description_zh": "MiniMax M4是MiniMax旗下旗舰级开放权重多模态推理模型，活跃参数66B/总参数2.74T。它适合要求苛刻的代理工作负载，包括复杂的软件工程、长期..."
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -151,7 +151,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Flint family.",
-      "description_zh": null
+      "description_zh": "该型号始终重定向到 Flint 系列中的最新型号。"
     },
     {
       "id": "recursive/flint-v1.1:free",
@@ -268,7 +268,7 @@
       "supports_tools": true,
       "supports_reasoning": false,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
-      "description_zh": null
+      "description_zh": "Toolcall 是来自 ScaleDown 的约束解码模型 (CDM)。 ScaleDown Toolcall 仅限于您提供的工具，因此它永远不会生成文本或内容：它只返回工具..."
     },
     {
       "id": "~google/gemini-hydrogen-latest",
@@ -374,7 +374,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Kimi Pro family.",
-      "description_zh": null
+      "description_zh": "此型号始终重定向到 Kimi Pro 系列中的最新型号。"
     },
     {
       "id": "stepfun/step-5",
@@ -470,7 +470,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
-      "description_zh": null
+      "description_zh": "Solar Mini 4.5 是 Upstage 的紧凑语言模型，建立在专有的专家混合架构之上，具有 34B 总参数和 3B 活动参数以及 524K 上下文窗口。这是一个步骤..."
     },
     {
       "id": "upstage/solar-pro-4-contributor",
@@ -927,7 +927,7 @@
       "vendor_slug": "inclusionai",
       "url": "https://openrouter.ai/inclusionai/ling-3.2-flash-20261113",
       "created_at": "2026-11-13T17:45:58Z",
-      "context_length": 262144,
+      "context_length": 1048576,
       "modality": "text+image->text",
       "input_modalities": [
         "text",

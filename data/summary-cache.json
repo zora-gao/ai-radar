@@ -195633,5 +195633,455 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/foreverlink": {
+    "title_clean": "ForeverLink：魔兽世界MCP工具",
+    "summary": "ForeverLink是一款为魔兽世界角色设计的MCP工具，可能用于连接游戏内外数据或自动化角色管理。对元宝产品经理的参考价值在于了解游戏场景下的AI Agent应用和MCP生态扩展可能性。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/gramec": {
+    "title_clean": "Gramec：专辑播放工具",
+    "summary": "Gramec是一款专注于完整专辑播放的工具，旨在让用户以传统方式聆听整张专辑，符合那些喜欢完整音乐体验的用户需求，对元宝在音乐场景服务方面有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/powerlifter-tech": {
+    "title_clean": "powerlifter.tech：力量举运动员结果追踪平台",
+    "summary": "powerlifter.tech是一个专为力量举运动员设计的平台，帮助用户记录比赛成绩、个人最佳成绩(PR)和相关链接。该产品为力量举爱好者提供了成绩追踪和社交功能，可作为垂直领域健身类AI应用的参考案例。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/airass": {
+    "title_clean": "AirAss：AirPods通话中AI语音助手",
+    "summary": "AirAss是一款在AirPods中运行的AI助手，可在通话过程中实时提供语音提示和答案，帮助用户在通话中获取信息并做出回应，提升沟通效率。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/typist-3": {
+    "title_clean": "Typist：语音输入印地英语工具",
+    "summary": "Typist是一款语音输入工具，能够以用户习惯的方式输入印地英语(Hinglish)，解决语音输入与用户表达习惯不匹配的问题，对多语言语音输入场景的产品设计有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/exaflop-by-luminal": {
+    "title_clean": "Exaflop by Luminal：AI代码检查代理工具",
+    "summary": "Exaflop是Luminal推出的AI代码检查工具，可部署多个代理协同检查代码质量。产品经理可关注其多代理协作模式在代码审查场景的应用，以及如何通过AI代理提升开发效率与代码质量。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/growdesk": {
+    "title_clean": "GrowDesk：ChatGPT商业分析工具",
+    "summary": "GrowDesk是一款商业分析工具，通过ChatGPT分析用户业务并提供改进建议。产品经理可参考其如何将AI分析能力应用于商业场景，以及如何将ChatGPT转化为垂直领域解决方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/callhome-by-casco": {
+    "title_clean": "Callhome by Casco：Webhook测试工具",
+    "summary": "Callhome by Casco是一款专为AI编程助手设计的工具，允许用户在不离开编码环境的情况下测试webhook功能。这解决了开发者在测试API回调时需要频繁切换上下文的痛点，对于元宝产品经理了解AI助手与开发工具的集成场景具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hivemon": {
+    "title_clean": "hivemon：终端代理进程监控工具",
+    "summary": "hivemon是一款终端代理进程监控工具，能够帮助用户监控和管理终端中的代理进程。对于元宝产品经理而言，这提供了AI Agent在系统级操作场景的应用参考，特别是在自动化任务管理和系统资源监控方面的技术实现思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/lockwave": {
+    "title_clean": "Lockwave：3D地球实时收听工具",
+    "summary": "Lockwave是一款交互式3D地球应用，用户可通过旋转地球并点击不同位置来收听当地实时广播电台。这款产品为元宝产品经理提供了多模态交互场景的参考价值，特别是在地理信息与音频内容结合的创新应用方面。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/yarkr": {
+    "title_clean": "Yarkr：AI技能与代理配置库",
+    "summary": "Yarkr是一个AI技能与代理配置平台，收录了超过46万种技能、代理和MCP配置，为AI助手提供丰富的扩展资源。产品经理可参考其资源整合模式，评估元宝如何构建类似的技能生态或配置市场。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/statsraven": {
+    "title_clean": "StatsRaven：可对话的自托管分析工具",
+    "summary": "StatsRaven是一款可对话的自托管分析工具，用户可以通过自然语言与数据分析进行交互。这款产品为元宝产品经理提供了AI在数据分析领域的新应用思路，展示了如何将对话式AI与数据分析结合，可能启发元宝在数据可视化与智能分析方向的功能拓展。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/coemic": {
+    "title_clean": "coemic：语音漫画互动阅读平台",
+    "summary": "coemic是一个创新的语音漫画平台，用户可以通过观看、收听、阅读和翻页的方式体验漫画内容。这种多模态交互方式为漫画阅读提供了全新体验，对元宝产品经理在多模态内容交互和AI服务场景拓展方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/motionmallow": {
+    "title_clean": "Motionmallow：AI自动视频编辑工具",
+    "summary": "Motionmallow是一款AI自动视频编辑工具，能够自动完成视频编辑工作，为用户提供便捷的视频处理解决方案。这类工具对元宝产品经理在AI自动化内容创作领域具有参考价值，可启发AI助手在多媒体处理场景的应用方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/simpane": {
+    "title_clean": "simpane：终端内iOS模拟器与Android模拟器工具",
+    "summary": "simpane是一款在终端内运行的iOS模拟器和Android模拟器工具，允许开发者在命令行环境中直接测试和调试移动应用，无需切换到图形界面，提高开发效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/shotmaxxing": {
+    "title_clean": "Shotmaxxing：AI代理演示屏幕录制工具",
+    "summary": "Shotmaxxing是一款专为AI代理设计的屏幕录制工具，能够帮助AI代理录制演示视频。这款产品解决了AI代理在展示功能或操作流程时的可视化需求，为产品经理提供了AI代理演示和用户引导的新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bothy": {
+    "title_clean": "Bothy：隐私浏览器与邮箱保护工具",
+    "summary": "Bothy是一款隐私浏览器，能够隐藏用户的真实邮箱地址，提供匿名浏览体验。对于关注用户隐私保护和数据安全的产品经理来说，这款产品提供了在浏览器层面保护用户隐私的解决方案，值得参考其隐私保护机制和用户隐私需求满足方式。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nekomi": {
+    "title_clean": "Nekomi：多语言AI字幕生成工具",
+    "summary": "Nekomi是一款支持多语言AI字幕生成的工具，可在网页、Premiere和Resolve等平台上使用，帮助用户快速为视频添加多语言字幕，提升内容的国际化传播效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/kidwarden": {
+    "title_clean": "KidWarden：儿童危险短信监控工具",
+    "summary": "KidWarden是一款家长监控工具，能够在不直接窥视孩子手机的情况下检测并拦截危险短信内容，帮助家长保护儿童免受不良信息侵害，为AI助手在家庭安全场景的应用提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/democrats-plan-new-committee-to-focus-on-ai-industry-guardrails": {
+    "title_clean": "民主党计划成立AI行业监管委员会",
+    "summary": "美国国会民主党计划成立一个特别联合委员会，专注于人工智能行业的监管框架。此举反映了AI技术快速发展引发的社会担忧，包括对普通民众和科技公司的潜在影响，对元宝产品经理了解AI政策监管趋势有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic": {
+    "title_clean": "GPU云服务商Nscale暂停为Anthropic建设数据中心",
+    "summary": "AI云服务提供商Nscale因融资问题暂停了为Anthropic在西弗吉尼亚州建设数据中心的工作。这一暂停反映了AI基础设施领域融资环境趋紧，对元宝产品经理评估AI算力供应链风险和合作伙伴稳定性有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
+    "title_clean": "Nvidia：发布多项业务问题警告",
+    "summary": "Nvidia在10-Q文件中披露了多项业务问题警告，包括出口合规、中国销售困境以及neocloud业务挑战。这些信息对AI硬件供应商和依赖Nvidia技术的AI产品经理具有重要参考价值，反映了当前AI硬件市场面临的挑战和风险。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nvidias-delayed-quarterly-filing-adds-risk-disclosures-leaves-financials-unchanged": {
+    "title_clean": "Nvidia推迟季度财报增加风险披露，财务数据未变",
+    "summary": "Nvidia在多次推迟后终于提交了10月季度财报，增加了风险披露内容，但财务数据保持不变。这一事件反映了公司内部动荡对投资者信心的影响，对AI硬件供应商风险评估具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth": {
+    "title_clean": "Broadcom：芯片业务超预期增长",
+    "summary": "Broadcom公布第四季度财报，营收达354亿美元，几乎翻倍，净利润增长85%至157亿美元，业绩超出市场预期。这对AI芯片供应商的业绩表现提供了重要参考，反映了AI基础设施市场的强劲需求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican": {
+    "title_clean": "参议员霍利提出数据中心暂停法案，共和党首例",
+    "summary": "共和党参议员霍利提出数据中心暂停法案，这是共和党首次提出此类立法。中期选举证明数据中心在选民中不受欢迎，共和党议员可能面临更大的选民压力。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
+    "title_clean": "World Mechanics：AI机器人神经网络解析工具",
+    "summary": "World Mechanics获得3000万美元融资，致力于深入解析神经网络，研究生成式AI如何理解物理世界。这项技术可帮助AI机器人更好地理解环境，对元宝产品经理在AI物理世界理解能力开发方面有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/export-control-bill-restrict-chinese-remote-access-u-s-based-compute": {
+    "title_clean": "美国国会提案限制中国企业远程访问美国计算资源",
+    "summary": "美国国会国防法案新增条款，拟大幅限制或禁止中国企业远程访问美国计算资源，包括基于美国数据中心的服务。这一政策变化可能影响AI企业获取算力渠道，元宝产品经理需评估对国际业务和算力获取策略的影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+    "title_clean": "在联想工作站上24小时构建小型语言模型应用",
+    "summary": "该文章介绍了如何在联想ThinkStation PGX工作站上利用NVIDIA GB10显卡，在24小时内构建小型语言模型应用。这对产品经理评估边缘计算设备运行AI模型的性能和开发周期有参考价值，有助于规划轻量化AI功能部署方案。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us": {
+    "title_clean": "ChatGPT：苹果美国区免费下载榜第一",
+    "summary": "ChatGPT再次成为美国区苹果手机免费下载榜第一名，超越Google Gemini、TikTok等热门应用。这一数据反映了ChatGPT在移动端的持续用户吸引力，对AI助手产品的市场表现和用户接受度具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
+    "title_clean": "Hercules：AI企业定制应用开发工具",
+    "summary": "Hercules获4100万美元融资，由General Catalyst和a16z支持，旨在帮助企业用AI生成的定制应用替代现成软件。这对元宝产品经理有参考价值，展示了AI在企业应用开发领域的商业化方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nscale-calls-anyscale-acquisition": {
+    "title_clean": "Nscale收购Anyscale计划终止：AI垂直整合战略受挫",
+    "summary": "英国云服务公司Nscale宣布终止收购AI软件公司Anyscale的计划，这对Nscale打造垂直整合AI计算平台的战略构成重大打击。这一事件反映了AI基础设施领域整合趋势的不确定性，对产品经理评估AI服务垂直整合策略和合作伙伴关系有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
+    "title_clean": "AgentPhone：AI代理电话号码服务",
+    "summary": "AgentPhone是一家YC支持的初创公司，获得450万美元融资，允许AI代理自行注册电话号码并跨多个消息平台进行通信。这项服务解决了AI代理在通信方面的基础设施需求，为AI代理提供了独立的通信身份。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/star-brain-surgeon-takes-musks-neuralink-andreessen-horowitz-money": {
+    "title_clean": "Star Brain Surgeon Takes on Musk's Neuralink With Andreessen Horowitz Money：顶尖脑外科医生获a16z支持挑战Neuralink",
+    "summary": "加州大学旧金山分校脑外科专家Eddie Chang获得Andreessen Horowitz投资，与马斯克的Neuralink形成竞争。Chang在癫痫治疗领域有前沿研究，此举表明脑机接口领域正吸引更多顶尖人才和资本进入，对AI助手和AI Agent的硬件交互方向有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": {
+    "title_clean": "Amazon推出AI代理行为控制工具",
+    "summary": "AWS在拉斯维加斯客户会议上预览了一款产品，旨在防止AI代理在执行长时间任务（如重新预订航班）时偏离预设脚本。这表明亚马逊正与OpenAI、Anthropic等公司在AI代理安全控制方面形成差异化策略，对元宝产品经理在AI代理行为约束和任务执行稳定性方面有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data": {
+    "title_clean": "2026年AI基础、机器人与航空航天领域投资增长超一倍",
+    "summary": "2026年基础AI、机器人和航空航天领域成为风险投资 standout 行业，这些领域的融资额增长超过一倍，其中基础AI领域增长甚至超过两倍。这反映了资本对AI基础设施和前沿技术的持续关注，对元宝产品经理判断AI行业投资趋势和重点发展方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie": {
+    "title_clean": "AI改变投资逻辑：VC应自建、合作还是并购",
+    "summary": "探讨AI技术变革背景下，风险投资机构如何应对投资策略调整，包括帮助创始人探索新选项，以及评估自建AI能力、合作或并购等不同路径的价值与可行性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

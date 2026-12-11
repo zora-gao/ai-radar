@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:35:07.712Z",
+  "generated_at": "2026-12-11T18:04:07.398Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -927,7 +927,7 @@
       "vendor_slug": "inclusionai",
       "url": "https://openrouter.ai/inclusionai/ling-3.2-flash-20261113",
       "created_at": "2026-11-13T17:45:58Z",
-      "context_length": 1048576,
+      "context_length": 262144,
       "modality": "text+image->text",
       "input_modalities": [
         "text",

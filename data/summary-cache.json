@@ -196534,5 +196534,769 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/pane-3": {
+    "title_clean": "Pane：Mac数据可视化动态壁纸工具",
+    "summary": "Pane是一款Mac应用，将用户数据转化为抽象艺术风格的动态壁纸，实时展示数据变化。产品经理可参考其数据可视化与个性化展示方式，探索元宝在数据呈现与用户个性化体验上的创新可能。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/proton-2": {
+    "title_clean": "Lumo Code：终端私有AI编程工具",
+    "summary": "Lumo Code是一款为终端环境设计的私有AI编程工具，提供在本地终端中的AI编程辅助功能。产品经理可关注其如何在终端场景中实现私有化AI编程支持，这可能与元宝在开发工具场景的AI能力拓展相关。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/texthyper": {
+    "title_clean": "Texthyper：开源稍后阅读应用",
+    "summary": "Texthyper是一款开源的稍后阅读应用，围绕高亮功能构建，帮助用户保存和管理网页内容。产品经理可参考其专注高亮功能的简洁设计思路，为元宝的阅读收藏功能提供参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/frugl-3": {
+    "title_clean": "frugl：本地微调1B大模型工具",
+    "summary": "frugl是一款允许用户在本地设备上微调10亿参数大模型的工具，无需依赖云端GPU资源。这为元宝产品经理提供了降低AI模型部署成本、实现本地化轻量级模型训练的技术参考，有助于探索边缘计算场景下的AI应用可能性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/qwen4-max-preview": {
+    "title_clean": "Qwen-SVG：统一视觉语言音频生成工具",
+    "summary": "Qwen-SVG是一款通过代码实现视觉、语言和音频统一生成的AI工具，能够跨模态生成内容，为多模态AI产品开发提供技术参考，对元宝在多模态交互能力拓展方面具有启发价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/behavly-2": {
+    "title_clean": "Behavly：SaaS 行为分析与生命周期邮件工具",
+    "summary": "Behavly 是一款面向 SaaS 产品的分析工具，提供用户行为分析和生命周期邮件功能，帮助 SaaS 企业理解用户行为并自动化营销沟通，对元宝产品经理了解 SaaS 用户分析和自动化营销场景有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/opennetmeter": {
+    "title_clean": "OpenNetMeter：网络流量监控工具",
+    "summary": "OpenNetMeter是一款网络流量监控工具，帮助用户精确识别哪些应用程序消耗了最多的数据流量。对于元宝产品经理而言，这类工具展示了用户对资源监控的需求，可能启发在AI助手中加入网络使用分析功能，帮助用户优化数字资源使用。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/touchbar-layers": {
+    "title_clean": "TouchBar Layers：Claude和Codex使用量实时监控工具",
+    "summary": "TouchBar Layers是一款实时监控Claude和Codex使用量的工具，通过Mac电脑的Touch Bar直观展示API调用限制情况，帮助开发者及时了解AI模型使用状态，避免超出配额限制。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/skywall-2": {
+    "title_clean": "SKYWALL：数字限制设置工具",
+    "summary": "SKYWALL是一款数字限制管理工具，允许用户设置何时何地解除数字限制，帮助用户管理数字设备使用时间和场景，可能对元宝产品经理在数字健康和自律功能设计方面有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/programmable-tooltip-for-mac": {
+    "title_clean": "Programmable Tooltip for Mac：Mac文本选择自定义操作工具",
+    "summary": "这款Mac工具允许用户选择文本后立即运行自定义操作，通过可编程提示框实现文本处理自动化，为AI助手在文本处理场景下的功能扩展提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/encore-3": {
+    "title_clean": "Encore：AI Agent云部署工具",
+    "summary": "Encore是一款让AI Agent能够在用户自己的云环境中直接部署到生产环境的工具，解决了AI应用从开发到上线的最后一公里问题，对元宝产品经理在AI Agent商业化部署方面有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/claude-explore": {
+    "title_clean": "Claude Explore：AI创作内容发现与分享平台",
+    "summary": "Claude Explore是一个让用户发现、混搭和分享他人使用Claude创作的内容的平台。这反映了AI创作生态的扩展，为产品经理提供了关于用户生成内容(UGC)分享和社区建设的参考价值，可能启发元宝在AI创作内容发现与社交功能上的产品方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nico-2": {
+    "title_clean": "Nico：AI桌面助手",
+    "summary": "Nico是一款AI桌面助手，支持屏幕共享和自由对话功能。产品经理可关注其交互设计和服务场景，为元宝的桌面端AI助手功能提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/plivo": {
+    "title_clean": "Koyal TTS by Plivo：多语言语音合成工具",
+    "summary": "Koyal TTS是Plivo推出的语音合成服务，支持14种以上语言，响应时间低于200毫秒，专为语音助手设计。该产品对元宝产品经理有参考价值，特别是在多语言语音交互和低延迟响应方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/career-visibility-report-by-trove": {
+    "title_clean": "Career Visibility Report by Trove：AI个人职业形象分析工具",
+    "summary": "Trove推出免费服务，帮助用户了解AI如何描述和展示其职业形象。该工具通过分析AI对个人的公开信息展示，为用户提供职业形象洞察，有助于个人品牌管理和在线声誉维护。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/e-roe-website-check-up": {
+    "title_clean": "E-ROE：网页发布前HTML检查工具",
+    "summary": "E-ROE提供网页发布前的七项HTML检查功能，帮助用户确保网页质量。对于元宝产品经理而言，这类工具展示了AI在内容质量检查领域的应用场景，可作为AI助手辅助用户创作和发布内容的参考方向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/invenio": {
+    "title_clean": "Invenio：Mac端离线AI图像视频搜索工具",
+    "summary": "Invenio是一款专为Mac设备设计的离线AI搜索工具，能够对视频、照片和面部进行本地化智能搜索，无需联网即可快速查找媒体内容，为用户提供隐私保护的高效媒体管理方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI搜索",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/sarastus": {
+    "title_clean": "Sarastus：时差调整健康管理工具",
+    "summary": "Sarastus是一款帮助用户通过调整光照、饮食和睡眠时间来缓解时差症状的应用。它通过科学的时间管理方法，为经常跨时区出差的用户提供个性化的时差调整方案，对元宝产品经理在健康管理类AI服务场景设计上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/sky-by-skylark": {
+    "title_clean": "Sky by SKYLARK：AI豪华酒店旅行管家",
+    "summary": "Sky by SKYLARK是一款专注于豪华酒店领域的AI旅行管家服务，为用户提供高端酒店预订、旅行规划等个性化服务。作为垂直领域的AI旅行助手，它展示了AI在高端服务场景的应用潜力，对元宝拓展垂直领域服务场景具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/launchbar-6": {
+    "title_clean": "Little Snitch 7：Mac网络监控与应用防火墙",
+    "summary": "Little Snitch 7是Mac平台上的顶级网络监控与应用防火墙工具，帮助用户监控和控制应用程序的网络活动，保护隐私和安全。对于元宝产品经理而言，这提供了AI助手在网络安全与隐私保护方面的参考案例，特别是在处理用户数据传输和权限管理方面的设计思路。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/remix-9": {
+    "title_clean": "Remix 2.0：AI应用开发全流程自动化工具",
+    "summary": "Remix 2.0是一款AI应用开发工具，能够通过智能代理自动完成从创意构思、研究、测试到产品发布的全流程，帮助开发者加速应用开发周期，提高效率。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hronika": {
+    "title_clean": "Hronika：AI代理版本控制工具",
+    "summary": "Hronika是一款专为AI代理设计的版本控制工具，帮助开发者管理和追踪AI代理的迭代变化。对于元宝产品经理而言，这反映了AI代理开发过程中的版本管理需求，可能启发产品在代理能力迭代、版本回滚和团队协作方面的功能设计。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/blokay": {
+    "title_clean": "Blokay：AI数据库安全访问工具",
+    "summary": "Blokay是一款允许AI安全访问生产数据库的工具，通过设置防护措施确保数据安全。对于元宝产品经理而言，这代表了AI系统与数据库交互的安全解决方案，可能启发产品在数据访问安全机制方面的设计思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/mailmanager": {
+    "title_clean": "MailManager：AI邮件自动归档工具",
+    "summary": "MailManager是一款AI工具，能够自动对Gmail或Outlook中的新旧邮件进行分类归档，帮助用户高效管理收件箱，减少邮件堆积，提升邮件处理效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/helprange": {
+    "title_clean": "HelpRange：AI数据室问答工具",
+    "summary": "HelpRange是一款允许买家在数据室中向AI提问的工具，旨在提升尽职调查过程中的信息获取效率。产品经理可关注其如何将AI应用于专业服务场景，以及如何优化用户在敏感信息获取中的交互体验。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/concourse-2": {
+    "title_clean": "Concourse：AI财务代理构建工具",
+    "summary": "Concourse是一款允许用户基于自有数据构建主动式财务AI代理的平台。该工具专注于金融服务场景，能够帮助用户创建能够主动执行财务任务的AI助手，对元宝产品经理在AI Agent服务场景和商业化方向上有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-video": {
+    "title_clean": "Netflix 赢得2030和2034年FIFA世界杯转播权，击败Fox",
+    "summary": "Netflix击败Fox和亚马逊等竞争对手，成功获得2030和2034年FIFA男子世界杯的媒体转播权。这一竞标胜利表明流媒体平台正在积极争夺顶级体育赛事内容，可能影响元宝在体育内容推荐和多媒体服务场景的产品策略。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
+    "title_clean": "Karman Industries：数据中心冷却解决方案",
+    "summary": "Karman Industries在转型专注于数据中心冷却后，成功获得3.2亿美元B轮融资。该公司受SpaceX启发开发热泵技术，为数据中心提供高效冷却解决方案，反映了AI算力增长带来的基础设施需求变化。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
+    "title_clean": "英伟达CEO黄仁勋在国会听证会上遭遇严厉质询",
+    "summary": "英伟达CEO黄仁勋在国会听证会上面临议员对其公司行为的严厉质疑，被质询是否涉及'犯罪活动'或'严重疏忽'。这一事件反映了AI芯片行业面临的监管压力，对元宝产品经理了解AI硬件厂商的监管风险和公关挑战有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind": {
+    "title_clean": "开源AI快速崛起，安全防护措施严重滞后",
+    "summary": "美国企业越来越多采用开源AI模型，但开发这些模型的公司缺乏有效手段防止黑客和其他对手将其用于网络攻击或其他恶意用途，这对AI安全治理提出了严峻挑战。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-shares-close-to-wiping-bounce-from-huang-s-return-video": {
+    "title_clean": "Nvidia股价接近抹平黄仁勋回归带来的反弹",
+    "summary": "汇丰科技硬件与半导体研究全球主管Frank Lee分析影响英伟达股价的因素，以及新的芯片控制规定如何可能影响公司收入。这对产品经理了解AI硬件供应链政策风险和市场情绪变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027": {
+    "title_clean": "Crunchbase预测：金融科技投资锐减后，2027年投资者将转向AI领域",
+    "summary": "Crunchbase数据显示，全球金融科技投资第三季度同比下降21%，交易数量减少近31%。展望2027年，风险投资者认为AI有潜力降低金融服务成本，这可能成为投资新方向，对元宝产品经理了解AI在金融领域的应用机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-fable-security": {
+    "title_clean": "CEO访谈：Fable Security",
+    "summary": "Fable Security联合创始人兼CEO Nicole Jiang-Gibson接受CB Insights采访，分享了公司对市场的看法、客户需求以及公司战略。作为一家安全领域企业，其观点对理解企业级安全产品市场趋势和客户痛点有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-mindgard": {
+    "title_clean": "Executive Interview: Mindgard：AI模型安全保险服务",
+    "summary": "Mindgard创始人兼首席科学家Peter Garraghan接受CB Insights采访，分享其市场观点、客户需求及公司业务。案例显示一家保险经纪公司已部署9个AI模型生产环境，暗示AI模型安全保险服务需求增长。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/4BtFduza2rpL2-rMhnn5Rg": {
+    "title_clean": "Motion Mamba 2.0：人形机器人实时指令处理系统",
+    "summary": "北大等团队开源Motion Mamba 2.0，让人形机器人能够边行走边实时接收并执行指令，提升了人机交互的自然性和实时性，为AI助手在物理世界的应用提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis": {
+    "title_clean": "Nvidia转向租赁AI芯片模式，缓解区域云服务商信贷危机",
+    "summary": "Nvidia计划改变商业模式，向区域云服务商租赁AI服务器芯片而非直接销售，这一转变将影响其客户群体。此举可能缓解区域云服务商面临的信贷危机，同时改变AI芯片市场的交易模式，对元宝产品经理评估AI基础设施合作模式有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/short-sellers-recircle-byd-as-profit-woes-show-no-end-in-sight": {
+    "title_clean": "比亚迪面临销售困境，空头押注创六个月新高",
+    "summary": "比亚迪作为中国电动汽车领导者，面临国内销售下滑和海外扩张困难的双重挑战，空头押注量升至六个月高点，反映出市场对其盈利能力的担忧持续加剧。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/hf-s3ream": {
+    "title_clean": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "summary": "该服务提供从Amazon S3到Hugging Face存储桶的PB级流式数据复制功能，解决了大规模AI模型和数据集迁移的挑战。对产品经理而言，这反映了AI基础设施服务整合趋势，可能影响元宝的数据存储策略和跨平台协作能力。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-10/diplo-music-s-funnel-of-distribution-is-small-right-now-video": {
+    "title_clean": "Diplo：音乐行业分销渠道狭窄问题",
+    "summary": "格莱美获奖艺术家Diplo与前Downtown Music CEO Andrew Bergman共同推出Bison Music，讨论当前音乐行业分销渠道过于狭窄的问题，这对元宝产品经理了解内容分发和平台生态构建有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/woolworths-hack-erases-2-3-billion-in-value-as-crisis-drags-on": {
+    "title_clean": "Woolworths：澳洲超市巨头因网络攻击致市值蒸发23亿美元",
+    "summary": "Woolworths集团因网络攻击导致线上购物服务连续第四天中断，投资者因此抛售股票，使这家澳洲超市巨头市值蒸发23亿美元。事件凸显大型零售商面临网络安全风险对业务连续性和市场价值的重大影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-10/fmr-intel-clo-on-what-boards-can-learn-from-nvidia-video": {
+    "title_clean": "前英特尔法务官谈董事会可从NVIDIA学到的经验",
+    "summary": "前英特尔首席法律官April Miller Boyce分享，NVIDIA面临10-Q文件延迟提交后的国会质询，董事会可从中学习如何应对监管挑战和信息披露风险，这对AI芯片企业治理有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/several-fintech-crypto-firms-hit-bank-payment-disruptions": {
+    "title_clean": "加密友好银行遭遇支付中断，多家金融科技公司受影响",
+    "summary": "Customers Bank作为服务加密货币交易所、托管机构和稳定币公司的关键银行，因安全事件导致支付处理暂时中断，影响了多家金融科技和加密货币公司。这提示产品经理需关注金融科技领域的支付稳定性风险，以及AI助手在金融服务中的应急响应能力。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger": {
+    "title_clean": "AI初创企业提前获得更大规模融资",
+    "summary": "报道AI初创企业正提前获得更大规模的融资，从芯片开发商到AI软件公司都在参与这一趋势。这对元宝产品经理了解AI行业资本动向和竞争格局变化有参考价值，可能预示着市场对AI技术应用的信心增强。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center": {
+    "title_clean": "Blackstone支持的Rowan计划发行12.5亿美元数据中心资产支持证券",
+    "summary": "数据中心开发商Rowan Digital Infrastructure Pty计划最早在第一季度发行约12.5亿美元的资产支持证券，用于资助马里兰州校园的开发建设。这反映了数据中心基础设施领域的融资趋势和大型投资机构的持续关注。",
+    "score": 35,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling": {
+    "title_clean": "Nvidia：拟调整商业模式以限制芯片走私",
+    "summary": "Nvidia CEO黄仁勋宣布将加强对芯片客户和用户的管控，限制芯片走私至中国，包括实施重大商业模式调整。此举反映了AI芯片地缘政治风险加剧，对元宝等AI产品供应链安全有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
+    "title_clean": "Gemini in Chrome：自动应用保存的AI技能",
+    "summary": "Chrome浏览器中的Gemini功能现已支持自动应用保存的AI技能，用户可与Gemini聊天创建技能，并在指令中添加参考文件。这一更新提升了AI在浏览器中的自动化能力，为产品经理提供了AI助手与浏览器深度整合的新思路。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/feds-urge-companies-patch-critical-flaw-windows-software": {
+    "title_clean": "美国政府敦促企业修补Windows软件关键漏洞",
+    "summary": "美国政府紧急呼吁企业立即修补Windows软件中新发现的安全漏洞，并指出网络犯罪分子正在积极利用此漏洞进行攻击。这提醒产品经理关注AI系统安全性和漏洞管理，确保产品在关键基础设施中的安全性。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway": {
+    "title_clean": "企业可轻松切换AI模型，但仍选择Anthropic",
+    "summary": "Block和Visa等企业表示，得益于软件工具，现在比以往更容易在AI模型间切换以支持白领工作。然而，这种灵活性似乎并未影响Anthropic的市场选择，表明其产品可能具有独特优势。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place": {
+    "title_clean": "Sunflower：AI 邮件整理助手",
+    "summary": "Sunflower 获420万美元种子轮融资，其AI邮件应用可个性化收件箱、减少杂乱，并帮助用户以自己的语气回复邮件。这款产品针对邮件过载问题，为AI助手在办公场景的应用提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls": {
+    "title_clean": "微软CEO支持与自家Agent Controls竞争的初创公司",
+    "summary": "微软CEO纳德拉投资支持一家与微软自身Agent Controls产品竞争的初创公司，这表明微软在AI Agent领域可能采取开放策略，允许市场多方竞争，对元宝产品经理在AI Agent市场竞争策略和产品定位上有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/congress-moves-cut-chinese-access-u-s-based-ai-compute": {
+    "title_clean": "美国国会拟立法限制中国获取美国AI算力",
+    "summary": "美国国会正考虑通过新联邦法律，阻止中国AI公司购买美国AI算力。据估计，全球超过四分之三的AI计算能力位于美国。这一政策变化可能影响中国AI企业的研发能力和全球AI产业格局，对元宝产品经理评估国际供应链风险和算力战略有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+    "title_clean": "Conduct：AI企业代码现代化工具",
+    "summary": "Conduct由Palantir前员工创立，专注于AI驱动的企业软件现代化，估值在不到六个月内增长4.5倍，达到1.35亿美元。该产品针对现有AI编码工具在企业级应用中的不足，为大型企业提供代码现代化解决方案，对元宝产品经理了解企业级AI工具市场趋势和商业化路径有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-third-hemisphere": {
+    "title_clean": "Executive Interview: Third Hemisphere",
+    "summary": "Third Hemisphere执行主席Jeremy Liddle接受CB Insights采访，分享了他们对市场看法、客户需求认知以及公司战略。访谈探讨了当前市场变化最快的领域及原因，为AI产品经理提供了行业视角和客户需求洞察。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-the-renal-traveller": {
+    "title_clean": "Executive Interview: The Renal Traveller",
+    "summary": "The Renal Traveller 团队创始人分享了对市场、客户需求的看法及公司发展策略。作为专注于肾病患者旅行服务的平台，其市场洞察对元宝在垂直领域AI服务场景拓展具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/K-6APnF_XBcAZmhuzN5IUg": {
+    "title_clean": "FotorAgent：AI代码生成MG动画工具",
+    "summary": "FotorAgent是一款AI驱动的工具，通过代码生成视频的方式革新MG动画创作流程，为动画制作提供自动化解决方案，可帮助产品经理探索AI在创意内容生成领域的应用场景。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/AAHpE7-KPonDrZsdcDTYpA": {
+    "title_clean": "RoboEscape：大模型长程机器人操控基准",
+    "summary": "RoboEscape是一个新的机器人智能体基准测试，专注于评估大语言模型在长程任务中操控机器人的能力。这一基准对元宝产品经理具有重要参考价值，因为它展示了AI在物理世界执行复杂任务的前沿进展，为开发AI助手在现实场景中的应用提供了技术方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-10/chief-future-officer-nasdaq-sarah-youngwood-video": {
+    "title_clean": "Nasdaq CFO Sarah Youngwood：企业战略与未来挑战",
+    "summary": "纳斯达克CFO Sarah Youngwood探讨首席财务官如何塑造企业战略并应对未来挑战，为企业高管提供战略规划参考，对元宝产品经理了解企业级AI应用场景有启发价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/australia-s-corporate-giants-make-juicy-targets-for-hackers": {
+    "title_clean": "澳大利亚大型企业成黑客攻击目标",
+    "summary": "澳大利亚大型企业如Woolworths集团掌握大量用户个人数据，成为黑客攻击的高价值目标。这提醒产品经理在AI服务中需高度重视用户数据安全，特别是处理敏感信息时的防护措施。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/color-speech": {
+    "title_clean": "Accelerating Color：基于开放模型的色彩生成工具",
+    "summary": "Accelerating Color是一款基于开放模型的色彩生成工具，目前处于beta开发阶段。该工具利用开放模型技术加速色彩设计与生成过程，为设计师和开发者提供新的色彩解决方案，对元宝在多模态AI工具开发方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips": {
+    "title_clean": "中国高管因走私英伟达芯片被美起诉，此前经营内衣生意",
+    "summary": "一名中国高管被美国指控走私英伟达芯片到中国，该高管此前经营家族内衣生意，后转向人工智能领域。此事件反映了中美科技竞争背景下，高端芯片贸易管制对AI产业链的影响，以及企业业务转型趋势。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/evaleval-eu-ai-office": {
+    "title_clean": "欧盟AI办公室有害操纵评估报告标准化",
+    "summary": "欧盟AI办公室发布有害操纵评估报告的标准化框架，旨在提高AI系统透明度和问责制。这一举措对元宝产品经理具有重要参考价值，特别是在合规性设计和风险评估方面，有助于产品在欧盟市场的合规布局。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

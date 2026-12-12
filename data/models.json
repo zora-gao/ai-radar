@@ -1,8 +1,60 @@
 {
-  "generated_at": "2026-12-11T18:04:07.398Z",
+  "generated_at": "2026-12-12T09:20:56.561Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra-20261211",
+      "created_at": "2026-12-11T13:42:30Z",
+      "context_length": 1050000,
+      "modality": "text+image+file+audio->text",
+      "input_modalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 8,
+      "price_out": 40,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "description_zh": null
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "name": "GPT-6.3 Astra (batch)",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra-20261211",
+      "created_at": "2026-12-11T13:42:30Z",
+      "context_length": 1050000,
+      "modality": "text+image+file+audio->text",
+      "input_modalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 4,
+      "price_out": 20,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "description_zh": "GPT-6.3 Astra 是 OpenAI GPT-6.3 系列中的旗舰型号，专为最艰苦的工作而打造。它适用于代理编码、前端和物理工程以及专业工作，..."
+    },
     {
       "id": "google/gemini-nano-banana-3",
       "name": "Nano Banana 3",
@@ -1114,8 +1166,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.15,
-      "price_out": 0.5,
+      "price_in": 0.3,
+      "price_out": 1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1447,54 +1499,6 @@
       "supports_reasoning": true,
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "description_zh": "Hy4 的正式版本比 Hy4 Preview 进行了全面而实质性的改进，在广泛的长期、现实世界生产力中的代理能力和性能方面取得了特别强劲的进步......"
-    },
-    {
-      "id": "motif-technologies/motif-3",
-      "name": "Motif 3",
-      "vendor": "Motif Technologies",
-      "vendor_slug": "motif-technologies",
-      "url": "https://openrouter.ai/motif-technologies/motif-3",
-      "created_at": "2026-11-02T21:35:34Z",
-      "context_length": 262144,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.3,
-      "price_out": 1.2,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Motif 3 is a Mixture-of-Experts language model from Motif Technologies, with 314B total and 13.2B active parameters. It is a general-purpose multilingual model for English and Korean, particularly strong at...",
-      "description_zh": "Motif 3 是 Motif Technologies 的 Mixture-of-Experts 语言模型，共有 314B 个总参数和 13.2B 个活动参数。它是英语和韩语的通用多语言模型，特别擅长..."
-    },
-    {
-      "id": "z-ai/glm-5.3-flashx-legal",
-      "name": "GLM 5.3 FlashX Legal",
-      "vendor": "Zhipu AI",
-      "vendor_slug": "z-ai",
-      "url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal-20261102",
-      "created_at": "2026-11-02T13:29:14Z",
-      "context_length": 1048576,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.37,
-      "price_out": 1.25,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds legal-domain mid-training and post-training with reinforcement...",
-      "description_zh": "GLM-5.3-FlashX-Legal (GLM-Legal) 是 Z.ai 的 GLM-5.3-FlashX 的法律域变体，GLM-5.3-FlashX 是一种原生多模式模型，可接受文本、图像和视频输入并生成文本。它增加了法律领域的训练中期和训练后的强化......"
     }
   ]
 }

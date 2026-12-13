@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T01:43:16.207Z",
+  "generated_at": "2026-12-13T15:20:07.109Z",
   "sites": [
     {
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 587,
+      "duration_ms": 195,
       "error": null
     },
     {
@@ -14,15 +14,15 @@
       "site_name": "AI News",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 102,
-      "error": "socket hang up"
+      "duration_ms": 137,
+      "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
     },
     {
       "site_id": "techcrunch-ai",
       "site_name": "TechCrunch AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 116,
+      "duration_ms": 121,
       "error": null
     },
     {
@@ -30,15 +30,15 @@
       "site_name": "The Information",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 155,
+      "duration_ms": 185,
       "error": null
     },
     {
       "site_id": "bloomberg-tech",
       "site_name": "Bloomberg Tech",
       "ok": true,
-      "item_count": 9,
-      "duration_ms": 500,
+      "item_count": 8,
+      "duration_ms": 638,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 71,
+      "duration_ms": 116,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "There's An AI For That",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 104,
+      "duration_ms": 148,
       "error": "Status code 403"
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "YC Companies",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 184,
+      "duration_ms": 148,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "Hugging Face Trending",
       "ok": true,
       "item_count": 937,
-      "duration_ms": 126,
+      "duration_ms": 319,
       "error": null
     },
     {
@@ -86,7 +86,7 @@
       "site_name": "CB Insights",
       "ok": true,
       "item_count": 25,
-      "duration_ms": 128,
+      "duration_ms": 190,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "site_name": "OpenAI",
       "ok": true,
       "item_count": 1459,
-      "duration_ms": 158,
+      "duration_ms": 136,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "site_name": "Google AI",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 222,
+      "duration_ms": 208,
       "error": null
     },
     {
@@ -110,7 +110,7 @@
       "site_name": "Anthropic",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 258,
+      "duration_ms": 307,
       "error": "Status code 404"
     },
     {
@@ -118,23 +118,23 @@
       "site_name": "Meta",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 1140,
+      "duration_ms": 1240,
       "error": null
     },
     {
       "site_id": "microsoft-ai",
       "site_name": "Microsoft AI",
-      "ok": true,
-      "item_count": 10,
-      "duration_ms": 64,
-      "error": null
+      "ok": false,
+      "item_count": 0,
+      "duration_ms": 385,
+      "error": "Too many redirects"
     },
     {
       "site_id": "apple-ml",
       "site_name": "Apple Intelligence",
       "ok": true,
       "item_count": 10,
-      "duration_ms": 130,
+      "duration_ms": 96,
       "error": null
     },
     {
@@ -142,21 +142,22 @@
       "site_name": "Perplexity",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 196,
+      "duration_ms": 327,
       "error": "Status code 404"
     }
   ],
-  "successful_sites": 14,
+  "successful_sites": 13,
   "failed_sites": [
     "ai-news",
     "theresanaiforthat",
     "anthropic",
+    "microsoft-ai",
     "perplexity"
   ],
   "zero_item_sites": [],
-  "fetched_raw_items": 2602,
-  "items_before_topic_filter": 599,
-  "items_in_24h": 29,
+  "fetched_raw_items": 2591,
+  "items_before_topic_filter": 603,
+  "items_in_24h": 19,
   "rss_opml": {
     "enabled": false,
     "path": null,

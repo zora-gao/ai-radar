@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:20:56.561Z",
+  "generated_at": "2026-12-13T02:13:05.476Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -27,7 +27,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
-      "description_zh": null
+      "description_zh": "GPT-6.3 Astra 是 OpenAI GPT-6.3 系列中的旗舰型号，专为最艰苦的工作而打造。它适用于代理编码、前端和物理工程以及专业工作，..."
     },
     {
       "id": "openai/gpt-6.3-astra:batch",
@@ -149,8 +149,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.039,
-      "price_out": 0.29,
+      "price_in": 0.029,
+      "price_out": 0.175,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -291,8 +291,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.765,
-      "price_out": 2.385,
+      "price_in": 0.638,
+      "price_out": 1.988,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

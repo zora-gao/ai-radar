@@ -197965,5 +197965,654 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/roma-2": {
+    "title_clean": "Roma：AI任务清单管理工具",
+    "summary": "Roma是一款专为AI代理设计的任务清单管理工具，帮助用户组织和跟踪AI代理的待办事项。该产品解决了AI代理任务管理混乱的问题，为元宝产品经理提供了AI代理任务管理场景的参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ink-9": {
+    "title_clean": "Ink：AI文本去冗余工具",
+    "summary": "Ink是一款文本处理工具，能够去除AI生成内容中的冗余信息，同时保留文本的事实和核心含义。对于产品经理而言，这有助于解决AI内容冗长、重点不突出的问题，优化AI输出质量。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/nitrobase-2": {
+    "title_clean": "Nitrobase：自托管 Supabase 与 n8n 平台",
+    "summary": "Nitrobase 提供在用户自己的 VPS 上自托管 Supabase 数据库、n8n 工作流引擎及应用程序的解决方案，帮助开发者实现数据与流程的本地化控制，对关注数据自主权和私有化部署的产品经理有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/vouch-4": {
+    "title_clean": "Signal：客户访谈案例研究工具",
+    "summary": "Signal是一款将单个客户访谈转化为完整案例研究营销活动的工具，帮助产品经理高效收集和利用客户反馈，提升营销内容质量和转化率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/screenride-for-tesla": {
+    "title_clean": "ScreenRide for Tesla：特斯拉屏幕扩展与镜像工具",
+    "summary": "ScreenRide for Tesla是一款将特斯拉触摸屏转变为Mac显示器和iPhone镜像的应用，允许用户在车载屏幕上使用Mac应用或镜像iPhone内容，为车载多屏交互场景提供新思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/i8jx3puAwBytCIeaYVM9Kw": {
+    "title_clean": "00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践",
+    "summary": "00后学生团队自主研发大模型并参与市场竞争，展示了AI人才培养的新模式。这一实践对元宝产品经理具有参考价值，反映了年轻一代在AI领域的创新能力和潜力，为人才培育和产品创新提供了新思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/amnify": {
+    "title_clean": "Amnify：AI安全漏洞修复工具",
+    "summary": "Amnify是一款AI安全工具，能够自动发现代码中的安全漏洞并直接通过PR（Pull Request）进行修复，帮助开发团队提高代码安全性并减少手动修复的工作量。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/vPpA-RUvBAvhU4FaiDiUGw": {
+    "title_clean": "AI扫描百万论文，揪出500篇数据造假",
+    "summary": "AI系统通过分析百万篇学术论文，发现其中500篇存在数据造假问题，包括顶级期刊《自然》杂志。这项技术为学术出版提供了新的质量控制手段，对AI内容审核和真实性验证有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ZNpXTKbETcAhrtiw67w2gw": {
+    "title_clean": "PoolBot：分层大小脑架构人形机器人",
+    "summary": "北大唐浩团队提出PoolBot，采用分层大小脑架构结合残差强化学习技术，针对人形机器人开发。这一研究为AI机器人的控制与学习能力提供了新思路，对元宝产品经理在AI助手与Agent能力拓展方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/5k6B1vtuELwMsdtP31m1IA": {
+    "title_clean": "北大DAGroup提出具身新范式：速度和成功率超越GPT-6Astra",
+    "summary": "北京大学DAGroup研究团队提出了一种新型具身AI范式，在速度和成功率两方面均超越了GPT-6Astra模型。这一突破性进展对AI助手和AI Agent领域具有重要参考价值，可能为多模态交互和自动执行能力带来新的技术路径。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor": {
+    "title_clean": "Google暂停与数据标注公司Mercor的合作",
+    "summary": "Google可能已暂停与数据标注创业公司Mercor的合作，此消息与中国市场对Mercor的指控无关。这对元宝产品经理了解科技巨头与数据服务供应商的合作动态及潜在风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/qg80yq_SaP0dnSYPsoehGA": {
+    "title_clean": "智源、北大联合发布首个基于扩散语言的实时视觉交互研究",
+    "summary": "智源研究院与北京大学联合发布了首个基于扩散语言的实时视觉交互研究，探索实时视觉交互的新方向。这项研究可能为AI多模态交互提供新的技术路径，对元宝产品在视觉理解与实时交互方面的功能开发具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown": {
+    "title_clean": "OpenAI收入增长显著放缓",
+    "summary": "据报道，OpenAI在11月份未能达成大部分收入目标，显示出其业务增长可能面临挑战。这对元宝产品经理评估AI大模型商业化路径和用户付费意愿具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video": {
+    "title_clean": "Nvidia：芯片业务模式面临重大变革",
+    "summary": "Nvidia计划保留芯片所有权，这可能对其商业模式产生重大影响。这一变化可能影响AI硬件供应链和AI服务提供商的采购策略，对元宝的产品经理了解AI基础设施提供商的战略调整有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell": {
+    "title_clean": "英文名：AI行业高管动态",
+    "summary": "这篇资讯报道了AI行业高管的最新动态，包括Jensen的修正、Elon的暂停以及一位高管的告别。这些高管动向可能反映AI行业战略方向的变化，对产品经理了解行业领导层决策和未来趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ywoJpAhfA-pL-6dxd86c8A": {
+    "title_clean": "商汤：大肥鱼3D动画生成工具",
+    "summary": "商汤推出新产品，能够将静态图像转化为生动的3D动画，使'大肥鱼'等角色动起来。这项技术展示了AI在3D内容生成领域的应用潜力，对元宝产品经理在AI多模态交互和内容生成功能开发方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund": {
+    "title_clean": "Iconiq：投资机构筹集56.6亿美元旗舰风投基金",
+    "summary": "Iconiq资产管理规模超千亿美元，已筹集56.6亿美元用于下一支旗舰风投基金。这表明大型资本持续看好AI领域投资机会，对元宝产品经理了解行业资本动向和潜在投资方向有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations": {
+    "title_clean": "华为Ascend AI芯片出货量超百万，超出预期",
+    "summary": "华为2026年Ascend AI计算产品出货量突破100万台，超出公司预期，并预计未来几年将继续增长。这一数据表明华为在AI硬件领域取得显著进展，对元宝产品经理评估AI芯片供应格局和算力服务市场具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects": {
+    "title_clean": "德州电网调查：数据中心电力项目投资达1670亿美元",
+    "summary": "德州电网调查显示，为数据中心布局电力供应，已识别出至少1670亿美元的计划现场发电项目。这反映了数据中心对电力基础设施的巨大需求，对元宝产品经理评估AI服务部署的能源成本和选址策略具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": {
+    "title_clean": "Anthropic进入纳斯达克100指数，CoreWeave退出指数调整",
+    "summary": "Anthropic等五家公司将在纳斯达克100指数年度调整中纳入该指数，而CoreWeave则退出。这一变动反映了Anthropic作为AI公司在资本市场地位的提升，对元宝产品经理了解AI行业头部企业的市场认可度和资本动向有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-11/christie-s-ceo-brennan-on-8-5b-haul-in-2026-video": {
+    "title_clean": "Christie's CEO谈2026年85亿美元销售额",
+    "summary": "佳士得CEO布伦南接受彭博社专访，讨论这家拥有160年历史的拍卖行在2026年创下的85亿美元销售纪录，以及拍卖行业如何适应市场变化。这反映了高端艺术品市场的强劲表现和传统行业的数字化转型趋势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-11/kbra-ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-video": {
+    "title_clean": "AI热潮将推动未来三年1.9万亿美元债务融资",
+    "summary": "根据Kroll Bond Rating Agency报告，全球为人工智能热潮进行的借贷融资预计在未来三年将达到1.9万亿美元，主要用于AI相关基础设施建设。这一数据反映了AI产业大规模资本投入趋势，对元宝产品经理了解AI行业资金流向和基础设施建设规模具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers": {
+    "title_clean": "德州数据中心建设热潮：三分之二项目尚无客户",
+    "summary": "德州电网运营商数据显示，寻求接入电力供应的数据中心项目中，三分之二尚未确定客户，反映出AI基础设施扩张速度的不确定性，对评估数据中心需求与AI服务发展节奏有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-11/ai-selloff-creating-a-buying-opportunity-reinhard-says-video": {
+    "title_clean": "Voya投资管理：AI市场抛售创造买入机会",
+    "summary": "Voya投资管理首席投资官Barbara Reinhard表示，标普500指数估值对投资者有利，市场忽视了人工智能的积极因素。这反映了机构对AI长期价值的看好，为产品经理提供了市场信号参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/nvidias-big-shift-means": {
+    "title_clean": "Nvidia战略转变：停止向区域云服务商销售芯片",
+    "summary": "Nvidia CEO黄仁勋宣布公司将停止向区域云服务商销售芯片，转而专注于大型云服务提供商。这一战略转变可能影响AI基础设施市场格局，对元宝产品经理了解AI芯片供应链和云服务合作模式有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony": {
+    "title_clean": "美国议员要求英伟达CEO黄仁勋下台",
+    "summary": "美国众议院情报委员会成员对英伟达CEO黄仁勋在闭门听证会上的表现提出严厉批评，要求其辞职。此事件反映了AI芯片行业面临的政治压力和监管挑战，对元宝产品经理了解AI基础设施供应商的政治风险和行业监管环境有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir": {
+    "title_clean": "Thinking Machines Lab与Palantir达成AI合作",
+    "summary": "Palantir与前OpenAI首席技术官Mira Murati联合创立的AI初创公司Thinking Machines Lab建立合作关系，这一合作将吸引不愿等待AI技术成熟的大型企业，为企业级AI应用提供新选择。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick": {
+    "title_clean": "Principal金融集团遭遇网络攻击导致401(k)系统瘫痪",
+    "summary": "Principal金融集团遭遇安全事件导致系统下线，影响包括美国运通在内的多家公司员工无法访问401(k)退休账户。这一事件凸显了金融科技服务中网络安全的重要性，对AI助手在金融安全监控和应急响应场景的应用具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/rbnz-urges-people-to-consider-second-bank-account-on-cyber-risks": {
+    "title_clean": "新西兰央行敦促用户考虑开设第二银行账户以应对网络风险",
+    "summary": "新西兰央行建议银行客户考虑与第二家金融机构建立关系，以防范网络攻击等潜在服务中断风险。这反映了金融机构对网络安全威胁的重视，对元宝产品经理在金融安全与账户管理功能设计上有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-10/sebastian-mallaby-on-ai-development-safety-concerns-video": {
+    "title_clean": "Sebastian Mallaby：AI发展与安全担忧讨论",
+    "summary": "《无限机器》作者Sebastian Mallaby讨论TIME将Anthropic CEO Dario Amodei评为年度人物及其呼吁放缓AI发展的观点，同时提及Google等公司的类似担忧，为产品经理提供AI安全与监管趋势的行业视角。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/china-s-strategy-in-the-race-for-ai-chip-supremacy": {
+    "title_clean": "中国AI芯片战略：应对美国出口限制的三种替代方案",
+    "summary": "Bloomberg纪录片解析中国在AI芯片领域应对美国出口限制的三种替代策略，展示中国如何突破技术封锁，对元宝产品经理了解全球AI供应链变化和地缘政治影响下的技术替代方案有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
+    "title_clean": "黄仁勋计划阻止Nvidia芯片 diverted",
+    "summary": "Nvidia CEO黄仁勋本月第三次在国会作证，提出阻止芯片 diverted 的计划。这反映了AI芯片供应链安全与合规问题，对元宝产品经理了解AI硬件供应限制及合规要求有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/nvidia-rivals-competitor-analysis": {
+    "title_clean": "Nvidia的竞争对手投资近半数被投初创公司",
+    "summary": "Nvidia在2026年投资的118家初创公司中，有53家(45%)同时获得了其竞争对手的投资。这反映了AI芯片领域竞争格局的复杂化，各巨头通过交叉投资布局未来技术生态，对元宝产品经理理解AI行业资本动向和竞争策略具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
+    "title_clean": "Instinct：AI助手通过Google Messages扩展RCS支持",
+    "summary": "Instinct AI助手通过与Google合作，扩展至Google Messages平台，支持RCS消息服务，用户无需下载新应用即可与其交互。这展示了AI助手通过主流通讯渠道触达用户的新路径，对元宝产品经理在多平台集成和用户触达策略上有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms": {
+    "title_clean": "Muse：AI助手集成Adobe与HubSpot等商业平台",
+    "summary": "Muse扩展了其商业平台集成能力，新增支持Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk等企业级服务，此前已集成Shopify和Slack等应用。这一扩展增强了Muse作为AI助手在企业工作流中的实用性，为产品经理提供了AI助手跨平台整合的参考案例。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/honoring-human-rights-defenders": {
+    "title_clean": "OpenAI：为人权捍卫者提供AI安全资源",
+    "summary": "在人权日之际，OpenAI为使用AI的人权捍卫者提供账户安全、数据管理和问题报告等资源，旨在帮助保护人权工作者在使用AI技术时的安全与隐私。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
+    "title_clean": "Nscale暂停为Anthropic建设数据中心，受Nvidia成本削减影响",
+    "summary": "Nscale宣布暂停为Anthropic建设的数据中心项目，原因是受到Nvidia成本削减政策的影响。这反映了AI基础设施领域可能面临的投资收紧趋势，对元宝产品经理评估AI服务提供商的供应链稳定性和成本结构有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/ma/public-company-startup-acquisitions-2026-spacex-cursor-nvda-hugging-face-data": {
+    "title_clean": "上市公司创纪录收购初创企业",
+    "summary": "根据Crunchbase数据，今年上市公司投入创纪录的资金收购初创企业，这一趋势可能影响AI领域的并购动态，为元宝产品经理提供行业整合与潜在合作机会的市场信号。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/qvac/transcribepsy2": {
+    "title_clean": "QVAC TranscribePsy2：多语言语音识别工具",
+    "summary": "QVAC TranscribePsy2是一款多语言语音识别工具，提供从手机到GPU的跨平台支持，强调更高的识别准确性。该产品对元宝产品经理有参考价值，特别是在多语言语音识别技术发展和跨平台语音处理能力方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-archaius": {
+    "title_clean": "Executive Interview: Archaius",
+    "summary": "Archaius首席财务官Walker White接受CB Insights采访，分享公司对市场变化、客户需求的看法，以及公司战略方向。作为一家AI领域企业，其高管观点对了解行业趋势和商业策略有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-inlyte-energy": {
+    "title_clean": "CEO访谈：Inlyte Energy能源公司市场策略",
+    "summary": "Inlyte Energy CEO Antonio Baclig接受CB Insights访谈，分享公司对能源市场的看法、客户需求分析及产品部署情况。该访谈为能源行业产品经理提供了市场洞察和客户需求参考价值。",
+    "score": 35,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations": {
+    "title_clean": "AI投资前景：OpenAI与Anthropic高估值背后的脆弱性",
+    "summary": "尽管AI能力持续提升，但大量资金投入能否获得回报仍存疑虑。文章探讨了当前AI投资估值与实际商业价值之间的差距，对元宝产品经理评估AI商业化路径和投资回报具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/tbsTrjN5rhHrzIyeZXiM6w": {
+    "title_clean": "Claude：AI天文学发现工具",
+    "summary": "Claude在不到5小时内发现了一颗新的候选矮行星，展示了AI在科学发现领域的快速分析能力。这一案例表明AI助手不仅能处理日常任务，还能在专业科研领域发挥重要作用，为元宝产品拓展专业应用场景提供了参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
+    "title_clean": "Nothing：AI可穿戴设备挑战者",
+    "summary": "Nothing创始人Carl Pei表示公司目前尚未成为AI原生企业，计划在AI可穿戴设备领域成为挑战者，并希望加快AI转型步伐。这对元宝产品经理了解科技巨头在AI硬件领域的战略布局有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic": {
+    "title_clean": "Nscale暂停Anthropic数据中心项目：AI基础设施面临资金短缺",
+    "summary": "Nscale公司因资金紧张暂停了为Anthropic在西弗吉尼亚州建设的关键数据中心项目，这反映了AI基础设施领域面临的资金挑战。对产品经理而言，这提示AI服务提供商在扩展基础设施时可能面临资金限制，影响服务能力和市场扩张速度。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-09/the-close-12-9-2026-video": {
+    "title_clean": "美联储加息：Warsh暗示2027年可能进一步加息",
+    "summary": "美联储宣布加息，Warsh暗示2027年可能进一步加息。这一金融政策变化可能影响AI产品在金融服务领域的应用场景和商业化策略，产品经理需关注利率变动对AI助手在金融咨询、投资建议等场景的影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+    "title_clean": "Google AI Ultra：支持Gemini 4的编程助手服务扩展",
+    "summary": "Google宣布将AI Ultra计划扩展至多个编程助手工具，包括Amp、fx、Hermes Agent等，允许用户在Gemini 4模型上使用这些服务。这一扩展表明Google正在加强其AI编程生态，为开发者提供更强大的AI辅助编程能力，对元宝的产品经理在AI助手服务扩展和商业化策略上有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/nextdc-in-talks-with-potential-suitors-as-goodman-raises-stake": {
+    "title_clean": "Nextdc：澳大利亚数据中心运营商面临潜在收购",
+    "summary": "Nextdc Ltd.表示正接受潜在收购方的接洽，此前Goodman Group和Digital Realty Trust已将其持股增至19.9%。这反映了数据中心行业的整合趋势，对元宝产品经理评估AI基础设施服务提供商的资本动态和行业格局变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/chip-designer-cerebras-teases-aws-partnership-expansion": {
+    "title_clean": "Cerebras与AWS扩大AI芯片合作",
+    "summary": "AI芯片设计公司Cerebras正在扩大与亚马逊云服务(AWS)的商业合作协议，AWS将租用搭载Cerebras芯片的服务器为其云客户提供AI计算服务。这一合作扩展反映了AI基础设施领域的竞争格局，对元宝产品经理了解AI算力供应链和云服务提供商的AI芯片策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline": {
+    "title_clean": "Nvidia警告：因台湾芯片运输面临重大罚款",
+    "summary": "Nvidia在延迟提交的监管文件中警告，因向台湾某未具名客户运输芯片可能违反美国政府规定，公司面临重大罚款风险。这一事件对产品经理了解AI硬件供应链风险及地缘政治对AI产业的影响有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms": {
+    "title_clean": "ReelTalk：Instagram算法问答视频系列",
+    "summary": "Instagram推出ReelTalk视频播客系列，主持人Jimmy Rees向Instagram产品副总裁Tessa Lyons提问关于算法的问题，探讨影响Instagram算法的因素。这为产品经理提供了了解社交平台算法决策过程的直接渠道，有助于理解内容分发机制和用户行为影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads": {
+    "title_clean": "Broadcom：AI芯片市场抢占Nvidia份额",
+    "summary": "Broadcom公司预测其AI计算业务收入将大幅增长，主要得益于在AI芯片市场取得客户成功并从Nvidia手中获得市场份额。这对元宝产品经理了解AI芯片市场竞争格局和供应链变化有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart": {
+    "title_clean": "量子计算初创企业融资创历史新高",
+    "summary": "根据Crunchbase数据，今年投资者向种子轮到成长阶段的量子计算初创企业投入了超过65亿美元，较此前2022年创下的纪录增长超过60%。这一趋势表明量子计算领域正获得大量资本支持，可能预示着技术突破和商业化进程加速，对元宝产品经理评估前沿科技投资方向和长期技术布局有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:50:45.052Z",
+  "generated_at": "2026-12-14T06:31:02.551Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -420,7 +420,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.253,
+      "price_in": 0.23,
       "price_out": 8.1,
       "is_free": false,
       "supports_tools": true,
@@ -589,8 +589,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.24,
+      "price_in": 0.075,
+      "price_out": 0.3,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

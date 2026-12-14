@@ -199333,5 +199333,337 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/littlepost": {
+    "title_clean": "LittlePost：语音转实体明信片邮寄服务",
+    "summary": "LittlePost是一款通过语音指令将手机内容转化为实体明信片并邮寄的服务，用户可通过语音对话创建个性化明信片，解决了数字内容实体化的需求，为AI助手在实体物品生成与邮寄场景的应用提供了参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/free-ai-mastering": {
+    "title_clean": "Free AI Mastering：浏览器内AI音频母带处理工具",
+    "summary": "这是一款可在浏览器内直接运行的AI音频母带处理工具，无需上传音频文件即可完成母带制作，为音乐创作者提供便捷的音频后期处理方案，对元宝在音频处理场景的AI应用有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/localbrief": {
+    "title_clean": "LocalBrief：离线AI会议记录与编辑工具",
+    "summary": "LocalBrief是一款专为iPhone和Mac设计的离线AI会议记录工具，支持100%离线工作，提供会议记录和编辑功能。这款产品对元宝产品经理有参考价值，因为它展示了AI在会议场景下的本地化应用，可能启发元宝在离线环境下的AI功能设计。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/rN8Zyb-7x00DudkOVMw3qw": {
+    "title_clean": "AgenticRobotics：自主行动机器人技术综述",
+    "summary": "AgenticRobotics发布综述文章，系统拆解了机器人自主行动的四大核心要素，探讨了从被动执行指令到主动决策的技术演进路径，为AI助手在物理世界的应用提供了重要参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/TyOmiZN7Fav14bJrn0qtxA": {
+    "title_clean": "OpenAI：AI创造人类难以理解的数学理论",
+    "summary": "OpenAI发布新研究，展示AI系统已能创造人类难以理解的数学理论，标志着AI在抽象推理领域取得突破性进展。这一发现对AI助手和Agent产品的认知能力边界拓展具有重要参考价值，可能推动未来AI在复杂问题解决和知识发现方面的应用。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-14/india-s-black-box-announces-500-million-us-data-center-deal": {
+    "title_clean": "印度Black Box公司宣布5亿美元美国数据中心交易",
+    "summary": "印度Black Box公司宣布与一家未具名全球公司达成价值超过5亿美元的大规模美国数据中心基础设施项目合同，这是该公司历史上最大的交易。这反映了全球数据中心基础设施需求的增长，对元宝产品经理了解AI基础设施投资趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx": {
+    "title_clean": "Is AI Having Its Dot-Com Moment？：AI行业泡沫与投资价值分析",
+    "summary": "Argonaut Capital创始人Barry Norris质疑投资者对AI行业的评估方向，认为不应仅关注技术需求，而应审视AI公司的实际价值与商业模式。该分析对元宝产品经理评估AI行业投资环境与商业可持续性具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/oracle-micron-deck-week": {
+    "title_clean": "Oracle与Micron本周财报发布",
+    "summary": "科技巨头Oracle与存储芯片制造商Micron本周将发布财报，Ellison通过Skydance收购华纳兄弟的举措引发关注。这些财报可能反映AI基础设施投资趋势，对元宝产品经理评估企业级AI服务市场环境有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-13/comcast-weighs-changing-name-of-its-peacock-streaming-service": {
+    "title_clean": "Comcast考虑更名其流媒体服务Peacock",
+    "summary": "康卡斯特(Comcast)计划明年将其娱乐业务分拆，并正在讨论如何为其流媒体服务Peacock更名。这一战略调整可能影响其品牌定位和市场竞争力，对产品经理了解媒体巨头业务布局和品牌策略变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says": {
+    "title_clean": "三星考虑向Rebellions投资2.26亿美元",
+    "summary": "三星电子正考虑向韩国芯片设计公司Rebellions投资约2.26亿美元，这笔投资将强化三星在AI芯片领域的布局，对元宝产品经理了解AI硬件投资趋势和芯片与AI服务结合的商业机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot": {
+    "title_clean": "Zoox联合创始人新项目：变形配送机器人",
+    "summary": "Hyprlabs由Zoox联合创始人Tim Kentley-Klay创立，推出可变形的配送机器人，承诺采用消除客户配送费的业务模式。该项目展示了物流配送领域的新技术尝试，对元宝在服务场景拓展和商业化模式上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states": {
+    "title_clean": "马里兰州宣布紧急状态应对针对失业保险系统的网络攻击",
+    "summary": "马里兰州州长签署紧急状态声明，该州及其他多个州的失业保险系统遭受网络攻击。这表明政府关键基础设施面临网络安全威胁，对AI助手在安全监控、风险预警和应急响应方面的应用场景有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model": {
+    "title_clean": "OpenAI推出GPT-6.3 Astra模型，旨在解决用户反馈问题",
+    "summary": "OpenAI在旗舰模型最新版本评价平平后不到一个月，推出GPT-6.3 Astra新模型。CEO Sam Altman表示，该模型针对用户提出的关键投诉进行了改进，显示OpenAI正努力挽回市场信心。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca": {
+    "title_clean": "本周十大融资轮次：AI、航天和国防科技领跑",
+    "summary": "本周初创企业投资活跃，多个融资轮次达数亿美元规模，贝佐斯的公司获得100亿美元融资。AI、航天和国防科技领域获得大额投资，显示这些领域资本热度持续上升，对元宝产品经理了解AI行业资本流向和热点领域有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-aventi-health": {
+    "title_clean": "Executive Interview: Aventi Health",
+    "summary": "Aventi Health技术总监接受CB Insights采访，分享公司对市场、客户需求的看法以及当前市场变化最快的领域。作为医疗健康领域的AI公司，其观点对元宝产品经理了解垂直行业AI应用场景和客户需求变化有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/YHGAYUKcCScKweBXgAx8lg": {
+    "title_clean": "邱锡鹏团队27B模型：实现Astra级通用具身能力，支持端侧部署",
+    "summary": "邱锡鹏团队研发的27B模型成功实现Astra级通用具身能力，并支持端侧部署。这一突破对AI助手产品在物理世界交互能力方面具有重要参考价值，为轻量化部署提供了新思路。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/toronto-lawmakers-vote-to-ban-certain-data-centers-for-a-year": {
+    "title_clean": "多伦多立法者投票暂时禁止部分数据中心建设",
+    "summary": "多伦多立法者投票暂时禁止部分数据中心建设一年，这是北美最大城市之一采取的措施，反映了全球政治对数据基础设施的监管趋势。这一政策可能影响AI服务提供商的布局决策和成本结构，对元宝的产品经理评估全球AI服务部署风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "title_clean": "Mozilla使用GPT-6 Cyber发现146个Firefox漏洞",
+    "summary": "Mozilla利用GPT-6 Cyber在约三周内发现了146个Firefox漏洞，浏览器工程师会对这些发现进行评估和修复，确保问题在到达用户前得到解决。这展示了AI在软件安全测试中的应用价值，对元宝产品经理评估AI辅助代码审查和漏洞检测功能有参考意义。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/rryRVxxVP-_AZDOT6-fOsg": {
+    "title_clean": "Meta重做「豆瓣同城」",
+    "summary": "Meta重新打造豆瓣同城功能，试图在社交平台中整合本地化服务。这一举措可能影响AI助手在本地生活服务场景的布局，值得产品经理关注社交平台与本地服务结合的趋势。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-08/ai-demand-to-drive-double-digit-asia-bond-sale-growth-banks-say": {
+    "title_clean": "AI需求将推动亚太地区债券销售两位数增长",
+    "summary": "银行预测，AI计算能力需求的激增将推动亚太地区发行商明年全球债券销售实现两位数增长，尽管借款人需应对美国芯片规则收紧和波动市场等挑战。这对元宝产品经理了解AI产业融资趋势和区域市场机会有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/eWL5Plks1gkFenGyeA4Hiw": {
+    "title_clean": "55位研究者联合发布通用物理智能研究",
+    "summary": "JimFan、宋舒然、Pieter Abbeel等55位研究者联合发布通用物理智能研究，这可能对AI助手理解物理世界、执行物理任务的能力发展提供重要参考，有助于元宝产品团队探索物理交互场景与Agent能力边界。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": {
+    "title_clean": "Concept：AI Agent协作能力训练平台",
+    "summary": "Concept获得1800万美元融资，专注于训练AI助手成为优秀的协作伙伴，使其能够理解企业使命、目标及角色定位，为AI Agent在团队协作场景中的应用提供新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-08/we-work-with-issuers-fairmint-ceo-delanoue-video": {
+    "title_clean": "Fairmint CEO：与发行方合作的代币化证券平台",
+    "summary": "Fairmint联合创始人兼CEO Joris Delanoue在彭博社节目中介绍了公司即将推出的代币化证券平台，该平台将与发行方合作，提供新型证券发行和交易服务，对了解区块链在金融领域的应用有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": {
+    "title_clean": "英伟达取代安然公司成为标普500成分股",
+    "summary": "英伟达取代安然公司成为标普500指数成分股，这一巧合引发了对两家公司商业模式的对比。对产品经理而言，这反映了AI芯片行业在资本市场的重要性提升，以及科技企业与传统行业更替的市场信号。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
+    "title_clean": "Anthropic禁止使用Claude研究广泛使用的加密漏洞",
+    "summary": "Anthropic引入防护措施，阻止用户使用Claude研究破解广泛使用的加密算法的方法。这反映了AI公司在安全与伦理方面的考量，对产品经理设计AI助手的安全边界和内容过滤机制有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemini": {
+    "title_clean": "如何使用 Google Gemini 优化产品路线图",
+    "summary": "本文探讨了如何利用 Google Gemini AI 助手来优化产品路线图的制定过程，帮助产品经理更好地规划产品发展方向和未来目标。这对元宝产品经理在 AI 辅助产品规划方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/investor-interview-nventures-on-dossiers": {
+    "title_clean": "nVentries：投资机构谈Dossiers产品市场策略",
+    "summary": "nVentries管理合伙人Chalinda Abeykoon接受CB Insights采访，分享了他们对市场、客户需求以及投资组合公司Dossiers的看法，重点阐述了nVentries领投Dossiers Pre轮的原因。对产品经理了解AI服务投资动向和市场判断有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

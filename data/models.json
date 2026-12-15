@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-14T06:31:02.551Z",
+  "generated_at": "2026-12-15T01:38:50.281Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "vendor": "DeepSeek",
+      "vendor_slug": "deepseek",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-20261214",
+      "created_at": "2026-12-14T12:23:00Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.1,
+      "price_out": 0.4,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "description_zh": null
+    },
     {
       "id": "openai/gpt-6.3-astra",
       "name": "GPT-6.3 Astra",
@@ -420,7 +444,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.23,
+      "price_in": 0.21,
       "price_out": 8.1,
       "is_free": false,
       "supports_tools": true,
@@ -1475,30 +1499,6 @@
       "supports_reasoning": true,
       "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
       "description_zh": "ricursiveAI 的 Ripple-65B-Preview，带有原生工具调用的 65B 模型，服务于 BF16。"
-    },
-    {
-      "id": "tencent/hy4",
-      "name": "Hy4",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "url": "https://openrouter.ai/tencent/hy4-20261104",
-      "created_at": "2026-11-04T04:20:31Z",
-      "context_length": 1048576,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.417,
-      "price_out": 1.251,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
-      "description_zh": "Hy4 的正式版本比 Hy4 Preview 进行了全面而实质性的改进，在广泛的长期、现实世界生产力中的代理能力和性能方面取得了特别强劲的进步......"
     }
   ]
 }

@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-15T01:38:50.281Z",
+  "generated_at": "2026-12-15T21:14:39.834Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "juice/juice-1",
+      "name": "Juice 1",
+      "vendor": "Juice",
+      "vendor_slug": "juice",
+      "url": "https://openrouter.ai/juice/juice-1-20261215",
+      "created_at": "2026-12-15T21:00:14Z",
+      "context_length": 32000,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 4,
+      "price_out": 22,
+      "is_free": false,
+      "supports_tools": false,
+      "supports_reasoning": false,
+      "description": "Juice 1 is a design model from Juice. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+      "description_zh": null
+    },
+    {
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next-20260826",
+      "created_at": "2026-12-15T20:32:31Z",
+      "context_length": 262144,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.15,
+      "price_out": 0.5,
+      "is_free": false,
+      "supports_tools": false,
+      "supports_reasoning": true,
+      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+      "description_zh": null
+    },
+    {
+      "id": "scaledown/toolcall-fast:free",
+      "name": "Toolcall Fast (free)",
+      "vendor": "Scaledown",
+      "vendor_slug": "scaledown",
+      "url": "https://openrouter.ai/scaledown/toolcall-fast-20261215",
+      "created_at": "2026-12-15T17:48:18Z",
+      "context_length": 100000,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0,
+      "price_out": 0,
+      "is_free": true,
+      "supports_tools": true,
+      "supports_reasoning": false,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "description_zh": null
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
@@ -19,10 +91,34 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.1,
-      "price_out": 0.4,
+      "price_in": 0.15,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "description_zh": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek V4.1 Flash 1214 (batch)",
+      "vendor": "DeepSeek",
+      "vendor_slug": "deepseek",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-20261214",
+      "created_at": "2026-12-14T12:23:00Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.05,
+      "price_out": 0.2,
+      "is_free": false,
+      "supports_tools": false,
       "supports_reasoning": true,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "description_zh": null
@@ -1394,111 +1490,6 @@
       "supports_reasoning": true,
       "description": "Mi:dm K 3.0 Pro is a Mixture-of-Experts reasoning model from KT, with 120B total and 12B active parameters. It uses a hybrid architecture that mixes Mamba, MoE and attention layers.",
       "description_zh": "Mi:dm K 3.0 Pro是KT的Mixture-of-Experts推理模型，共有120B个总参数和12B个活动参数。它采用混合 Mamba、MoE 和注意力层的混合架构。"
-    },
-    {
-      "id": "openrouter/auto",
-      "name": "Auto Router",
-      "vendor": "OpenRouter",
-      "vendor_slug": "openrouter",
-      "url": "https://openrouter.ai/openrouter/auto",
-      "created_at": "2026-11-05T13:38:09Z",
-      "context_length": 2000000,
-      "modality": "text+image+file+audio+video->text+image",
-      "input_modalities": [
-        "text",
-        "image",
-        "audio",
-        "file",
-        "video"
-      ],
-      "output_modalities": [
-        "text",
-        "image"
-      ],
-      "price_in": null,
-      "price_out": null,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
-      "description_zh": "Auto 是 OpenRouter 的旗舰型号路由器，专为通用用途而设计。它适应每个请求，选择成本最优的模型并调整推理工作。它平衡了任务难度、基准结果、实时价格……"
-    },
-    {
-      "id": "openrouter/auto-code",
-      "name": "Auto Code",
-      "vendor": "OpenRouter",
-      "vendor_slug": "openrouter",
-      "url": "https://openrouter.ai/openrouter/auto-code",
-      "created_at": "2026-11-05T13:12:01Z",
-      "context_length": 2000000,
-      "modality": "text+image+file+audio+video->text+image",
-      "input_modalities": [
-        "text",
-        "image",
-        "audio",
-        "file",
-        "video"
-      ],
-      "output_modalities": [
-        "text",
-        "image"
-      ],
-      "price_in": null,
-      "price_out": null,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the Auto Router, with every request treated as part of an...",
-      "description_zh": "Auto Code 是 OpenRouter 的路由器，专为编码代理和工具而构建。它使用与自动路由器相同的路由引擎，每个请求都被视为......"
-    },
-    {
-      "id": "google/gemini-omni-1.1-flash",
-      "name": "Gemini Omni 1.1 Flash",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-omni-1.1-flash-20260911",
-      "created_at": "2026-11-04T20:54:28Z",
-      "context_length": 131072,
-      "modality": "text+image+video->text+video",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text",
-        "video"
-      ],
-      "price_in": 1.5,
-      "price_out": 9,
-      "is_free": false,
-      "supports_tools": false,
-      "supports_reasoning": true,
-      "description": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-video, image-to-video, first and...",
-      "description_zh": "Gemini Omni 1.1 Flash 是 Google 原生的多模式视频生成和编辑模型，是 Gemini Omni Flash Preview 的普遍可用的继任者。它适用于文本到视频、图像到视频、第一和..."
-    },
-    {
-      "id": "ricursiveai/ripple-65b-preview",
-      "name": "Ripple 65B Preview",
-      "vendor": "Ricursiveai",
-      "vendor_slug": "ricursiveai",
-      "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview-20261104",
-      "created_at": "2026-11-04T19:03:10Z",
-      "context_length": 131072,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.2,
-      "price_out": 0.6,
-      "is_free": false,
-      "supports_tools": false,
-      "supports_reasoning": true,
-      "description": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-      "description_zh": "ricursiveAI 的 Ripple-65B-Preview，带有原生工具调用的 65B 模型，服务于 BF16。"
     }
   ]
 }

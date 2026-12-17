@@ -199946,13 +199946,13 @@
   },
   "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users": {
     "title_clean": "OpenAI推出语音控制工具Skydive",
-    "summary": "OpenAI发布名为Skydive的新功能，允许用户仅通过语音控制计算机界面。该工具面向Pro和Premium用户，旨在提供一种全新的交互方式，可能为AI助手的多模态交互能力提供参考价值。",
+    "summary": "OpenAI发布名为Skydive的新功能，允许用户仅通过语音控制计算机界面。这项技术被定位为一种新的客户交互方式，目前仅向Pro和Premium用户提供，展示了AI语音交互在控制界面方面的应用进展。",
     "score": 85,
     "priority": "P0",
     "type": "product",
     "channels": [
-      "多模态",
       "AI助手",
+      "多模态",
       "服务场景"
     ],
     "v": 4
@@ -202776,6 +202776,346 @@
     "channels": [
       "AI助手",
       "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/burnham-set-to-announce-10-year-plan-for-uk-video": {
+    "title_clean": "Burnham：英国10年国家发展规划",
+    "summary": "英国首相安迪·伯纳姆即将公布一项涵盖英国国家生活多个方面的10年计划，包括投票改革、英国与欧盟关系以及人工智能政策等内容。该规划可能对英国科技政策制定和AI发展方向产生重要影响，值得元宝产品经理关注英国AI政策环境变化。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-hyro": {
+    "title_clean": "Executive Interview: Hyro",
+    "summary": "Hyro联合创始人兼COO Rom Cohen接受CB Insights采访，分享公司对市场看法、客户需求及公司战略。重点讨论了客户来电中问题解决的比例，为AI客服领域提供市场洞察。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-digioh": {
+    "title_clean": "Executive Interview: Digioh",
+    "summary": "Digioh首席营销官Blake Imperl接受CB Insights采访，分享公司对市场趋势、客户需求的看法，以及行业变化最快的领域。这对元宝产品经理了解营销自动化工具的市场动态和客户需求变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-mindgard-2": {
+    "title_clean": "Executive Interview: Mindgard：AI模型安全保险服务",
+    "summary": "Mindgard创始人兼首席科学官Peter Garraghan接受CB Insights采访，分享他对市场、客户需求及公司发展的看法。文中提到一家保险经纪公司已在生产环境中部署了九个AI模型，反映了AI模型安全服务的市场需求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-owlting": {
+    "title_clean": "CEO Interview: Owlting创始人谈市场洞察与客户需求",
+    "summary": "Owlting创始人兼CEO Darren Wang接受CB Insights采访，分享了他对市场的看法、客户需求的理解以及公司发展情况。访谈中特别提到了OwlPay Harbo的客户签约情况，为理解该公司的业务方向和产品策略提供了有价值的信息。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-straiker": {
+    "title_clean": "Straiker CEO访谈：企业级AI服务市场洞察",
+    "summary": "Straiker联合创始人兼CEO Ankit Shah接受CB Insights采访，分享公司对市场、客户需求的看法，并透露已获得六位数和七位数的企业级合作项目。这对元宝产品经理了解企业级AI服务市场趋势和客户需求有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-help-terawulf-pay-interest-data-center-related-bonds": {
+    "title_clean": "Anthropic协助TeraWulf支付数据中心债券利息",
+    "summary": "数据中心运营商TeraWulf融资52.5亿美元建设数据中心园区，而租用该园区的Anthropic将协助支付部分债券利息，这反映了AI公司为保障算力供应而采取的新型融资合作模式。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/CxW2bf2M1FqjcaqeixXvrw": {
+    "title_clean": "UCLA将AI生成的7万行黎曼猜想证明压缩为人类可读形式",
+    "summary": "UCLA研究人员将AI生成的7万行黎曼猜想Lean证明压缩为人类可读的数学形式，实现了AI证明与人类理解的桥梁，这对AI辅助数学研究和知识转化具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video": {
+    "title_clean": "美国商务部长卢特尼克参议院听证会聚焦中国芯片政策",
+    "summary": "美国商务部长卢特尼克将在参议院银行委员会作证，议员们将调查黄仁勋-英伟达丑闻、美国对华半导体销售及出口管制执行情况。此听证会可能影响美国对华芯片政策走向，对元宝产品经理了解AI芯片供应链政策风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai": {
+    "title_clean": "州检察长称无需新法规即可限制前沿AI",
+    "summary": "美国四州检察长援引长期存在的过失、公共 nuisance 等现有法律来阻止可能危险的前沿AI开发，而非等待立法机构通过新法规。这表明监管机构正利用现有法律框架应对AI风险，对产品经理了解监管趋势和合规挑战有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory": {
+    "title_clean": "Apple投资85亿美元购买美国美光内存产品",
+    "summary": "苹果宣布与美光达成协议，将投资约85亿美元购买在弗吉尼亚州马纳萨斯的工厂生产的内存产品，这些内存将用于苹果自研的5G调制解调器芯片。这反映了苹果加强供应链本土化战略，对AI硬件供应链有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/goldman-to-top-us-equity-sale-ranks-video": {
+    "title_clean": "高盛将主导美国股权销售市场：AI驱动资本扩张",
+    "summary": "高盛预计将在2026年主导美国股权资本市场业务，为人工智能热潮提供资金支持。这反映了AI产业对资本市场的巨大需求，以及金融机构如何调整业务策略以适应AI投资热潮，对元宝产品经理了解AI产业资本动向和商业化路径有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
+    "title_clean": "Google将允许学校在搜索中关闭AI功能，达成10亿美元FTC和解协议",
+    "summary": "Google此前曾表示AI与搜索功能深度集成，无法单独禁用AI而不影响搜索功能。现在在10亿美元FTC和解协议下，Google将允许学校在搜索中关闭AI功能，这对AI产品在教育和搜索场景中的部署策略有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise": {
+    "title_clean": "Ramp：企业财务与AI工具平台获30亿美元融资",
+    "summary": "Ramp完成30亿美元融资，估值达780亿美元，这是其今年第三次融资。该资金将用于扩展其企业财务操作平台及不断增长的AI工具套件，显示AI在企业财务领域的应用价值获得市场高度认可。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week": {
+    "title_clean": "Lutnick的AI监管面临国会审查",
+    "summary": "美国商务部长Lutnick在OpenAI准备发布GPT-6.2模型时提出监管担忧，引发国会本周审查。此事反映AI监管政策动向，对元宝产品经理了解AI产品合规环境与政策风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center": {
+    "title_clean": "Meta联合多国执法机构打击缅甸诈骗中心",
+    "summary": "Meta与多家科技公司、泰国皇家警察和FBI等合作伙伴合作，在全球范围内打击犯罪诈骗中心，切断了其网络连接。这一行动展示了科技公司在打击跨国网络犯罪方面的协作模式，对元宝产品经理了解平台安全防护和合规合作有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/3AiBMYJpVrLBNghJd3faXQ": {
+    "title_clean": "2027跟着AI一起进化：院士学者产业先锋共话AI发展",
+    "summary": "院士、前沿学者与产业先锋共同探讨AI发展趋势，聚焦2027年AI进化方向。此活动汇聚行业顶尖智慧，为元宝产品经理提供AI发展前瞻性视角，有助于把握行业趋势与产品创新方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features": {
+    "title_clean": "Muse：新增图像与视频创作功能",
+    "summary": "Muse平台推出基于Muse Video 2和Muse Image 2的新功能，提供更丰富的图像和视频创作方式。这反映了AI内容创作工具向多模态发展的趋势，对元宝在多媒体内容生成能力拓展上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/tsmc-picks-texas-new-22-6-billion-u-s-chip-plant": {
+    "title_clean": "台积电选择德克萨斯州新建226亿美元芯片厂",
+    "summary": "台积电选择德克萨斯州布拉索斯县新建226亿美元芯片制造厂，这是其在美国的重大投资扩张，反映了半导体供应链区域化趋势，对AI硬件供应链布局有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily": {
+    "title_clean": "Muse：品牌连接平台",
+    "summary": "Muse平台已进入印度市场，通过连接器与网站体验帮助用户连接到日常使用的品牌。该产品为品牌与消费者之间建立了新的互动渠道，对元宝在服务场景拓展和商业化模式探索具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp": {
+    "title_clean": "Meta：在印度推出Muse应用，终止WhatsApp上的Instinct项目",
+    "summary": "Meta在印度市场推出Muse应用，初期仅支持iOS平台。此举表明Meta正在调整其AI产品战略，终止了在WhatsApp上的Instinct项目，转而专注于新的AI助手产品布局，对产品经理了解Meta的AI战略调整有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/de-extinction-firm-colossal-s-bid-to-revive-giant-nz-bird-rests-on-maori-support": {
+    "title_clean": "De-Extinction Firm Colossal：复活新西兰巨型恐鸟项目依赖毛利族支持",
+    "summary": "生物复活公司Colossal Biosciences计划复活新西兰已灭绝的巨型恐鸟，但该项目成功与否取决于毛利部落的支持。这一案例展示了AI技术在生物复活领域的应用，同时也提示产品经理在开发涉及文化遗产和原住民权益的技术项目时需考虑伦理与文化因素。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy": {
+    "title_clean": "Meta：'Scam se Bacho' 防诈骗音乐宣传项目",
+    "summary": "Meta与Yuvaa和歌手Adnan Sami合作，推出'Scam se Bacho'防诈骗音乐宣传项目，通过音乐形式提高用户对诈骗的认知和防范意识。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand": {
+    "title_clean": "Oracle云收入翻倍但交付问题持续",
+    "summary": "Oracle季度云销售额翻倍，主要受AI工作负载需求推动，这向持怀疑态度的投资者传递了积极信号，但关于其数据库业务未来的担忧依然存在。对产品经理而言，这反映了企业级AI服务市场的强劲增长和客户对可靠交付的重视。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/china-removes-asmls-german-supplier-export-control-list": {
+    "title_clean": "中国移除ASML德国供应商出口管制名单",
+    "summary": "中国商务部将荷兰光刻机制造商ASML的德国供应商移出出口管制名单，此举发生在中高层领导人会谈之后。这一政策变化可能影响全球半导体供应链，对AI硬件制造和AI芯片供应格局产生潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+    "title_clean": "OpenAI：超级智能时代保持人类理解的研究方向",
+    "summary": "OpenAI阐述了其保持AI研究在人类指导下的计划，并明确表示不会追求完全递归自我改进。这反映了顶级AI机构对安全边界的思考，对元宝产品经理理解行业安全标准与AI发展路径有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership": {
+    "title_clean": "黄氏芯片控制：Nvidia成为全球AI守门人",
+    "summary": "Nvidia通过芯片防走私和技术控制措施，正逐步成为全球人工智能领域的守门人。这一战略可能重塑AI芯片市场格局，对元宝等AI产品在算力获取和成本控制方面产生重要影响，值得产品经理关注其市场垄断风险和应对策略。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态",
+      "服务场景"
     ],
     "v": 4
   }

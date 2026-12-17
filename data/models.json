@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:32:33.735Z",
+  "generated_at": "2026-12-17T08:00:59.039Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -51,31 +51,6 @@
       "supports_reasoning": false,
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
       "description_zh": "Juice 1是MagicPath的设计模型。给定描述页面的提示，以及可选的最多四个参考图像（例如屏幕截图或徽标），它会返回一个完整的..."
-    },
-    {
-      "id": "qwen/qwen3.8-flash-next",
-      "name": "Qwen3.8 Flash Next",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next-20260826",
-      "created_at": "2026-12-15T20:32:31Z",
-      "context_length": 262144,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.15,
-      "price_out": 0.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-      "description_zh": "Qwen3.8-Flash-Next 是阿里巴巴 Qwen 团队的开放权重多模态推理模型，托管的 Qwen3.8 Flash 就是基于该模型构建的。它接受文本、图像和视频输入，并具有本机..."
     },
     {
       "id": "scaledown/toolcall-fast:free",
@@ -269,8 +244,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.024,
-      "price_out": 0.144,
+      "price_in": 0.02,
+      "price_out": 0.15,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -565,7 +540,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.21,
+      "price_in": 0.207,
       "price_out": 8.1,
       "is_free": false,
       "supports_tools": true,
@@ -1492,6 +1467,29 @@
       "supports_reasoning": true,
       "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native...",
       "description_zh": "Gemini Omni 1.2 Flash 是 Google 原生的多模式视频生成和编辑模型，是 Gemini Omni 1.1 Flash 的继任者。它使用本机生成长达 15 秒的剪辑..."
+    },
+    {
+      "id": "kt/midm-k-3.0-pro",
+      "name": "Mi:dm K 3.0 Pro",
+      "vendor": "Kt",
+      "vendor_slug": "kt",
+      "url": "https://openrouter.ai/kt/midm-k-3.0-pro",
+      "created_at": "2026-11-05T16:55:01Z",
+      "context_length": 261795,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.2,
+      "price_out": 0.8,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Mi:dm K 3.0 Pro is a Mixture-of-Experts reasoning model from KT, with 120B total and 12B active parameters. It uses a hybrid architecture that mixes Mamba, MoE and attention layers.",
+      "description_zh": "Mi:dm K 3.0 Pro是KT的Mixture-of-Experts推理模型，共有120B个总参数和12B个活动参数。它采用混合 Mamba、MoE 和注意力层的混合架构。"
     }
   ]
 }

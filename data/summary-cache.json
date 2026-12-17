@@ -202370,5 +202370,413 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/proxyrouter": {
+    "title_clean": "ProxyRouter：Mac应用独立代理工具",
+    "summary": "ProxyRouter为Mac应用提供独立代理功能，无需域名列表或TUN设置。这款工具解决了传统代理配置的复杂性，允许每个应用使用独立代理设置，对元宝产品经理在代理服务场景和用户需求方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/kea-by-heard-labs": {
+    "title_clean": "Kea by Heard Labs：AI任务执行助手",
+    "summary": "Kea是一款AI助手产品，专注于帮助用户完成任务，被称为'能完成事情的AI队友'。该产品可能具备任务执行、自动操作等功能，对元宝产品经理在AI助手功能设计和任务自动化方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/loosn": {
+    "title_clean": "Loosn：AI物理治疗工具",
+    "summary": "Loosn提供13分钟的AI物理治疗服务，由专业物理治疗师支持。这款产品通过AI技术为用户提供便捷的物理治疗解决方案，可能对元宝在健康服务场景拓展和AI应用落地有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/viewtower-ai": {
+    "title_clean": "viewtower.ai：AI Agent 团队技能管理工具",
+    "summary": "viewtower.ai 是一款团队协作工具，专注于管理和同步 AI Agent 的技能集，帮助团队在不同 Agent 间共享和协调能力，提升 AI Agent 团队协作效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/OhpYS2CcgtwXgqdsOg493g": {
+    "title_clean": "EvoReasoner：基于PCA几何的AI推理模型",
+    "summary": "EvoReasoner是一种新型AI推理模型，利用PCA几何方法分析隐状态，实现自我诊断和优化。该技术可能为AI系统提供更高效的问题识别和解决能力，对提升AI助手推理准确性和自我修复能力有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/n-oyCp-GoPZgMo02_5MsIQ": {
+    "title_clean": "AI助手也有30天试用期？它能「转正」吗？",
+    "summary": "探讨AI助手产品采用试用期模式的可行性与用户转化策略，分析试用期对用户留存和付费转化的影响，为元宝产品经理提供用户生命周期管理的参考思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show": {
+    "title_clean": "Google积极推动Gemini AI向儿童推广，内部员工担忧安全措施不足",
+    "summary": "Google内部文件显示，公司正积极推动Gemini AI聊天机器人向儿童群体推广，部分员工对此表示担忧，认为公司可能忽视必要的安全保障措施，担心提出安全建议会遭到上级反对。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing": {
+    "title_clean": "Anthropic股价飙升与OpenAI上市时机",
+    "summary": "Anthropic股价在过去三周上涨60%至131.40美元，同时OpenAI正考虑上市时机。这对AI行业格局和竞争态势有重要参考价值，产品经理可关注头部AI公司的资本动态与战略调整。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video": {
+    "title_clean": "美国商务部长卢特尼克为英伟达芯片政策辩护",
+    "summary": "美国商务部长卢特尼克在国会听证会前采取强硬立场，为英伟达先进芯片的出口政策辩护，并批评相关批评者。此事件涉及AI芯片出口管制政策，对元宝产品经理了解AI硬件供应链政策变化及潜在影响有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
+    "title_clean": "前AI研究员指控OpenAI和Anthropic为保持竞争力降低安全标准",
+    "summary": "前OpenAI和Anthropic研究人员提交的宣誓声明质疑商业压力、员工财务激励和激烈竞争是否削弱了这些公司的安全能力。这对产品经理评估AI公司安全与商业平衡策略、潜在风险及行业监管趋势具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/the-close-12-16-2026-video": {
+    "title_clean": "芯片股引领市场反弹，投资者重新转向科技股",
+    "summary": "芯片股引领市场反弹，投资者重新转向科技股。摩根士丹利投资管理嘉宾分析市场动态，显示科技板块特别是芯片行业正获得投资者青睐，这对AI硬件基础设施和算力相关产品方向具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/minimax-s-new-model-sparks-valuation-rethink-with-130-rally": {
+    "title_clean": "MiniMax股价大涨130%，引发估值重估",
+    "summary": "中国AI实验室MiniMax自11月以来股价上涨130%，市场重新评估其估值。这一增长源于市场对其低成本驱动创新策略的信心，以及其在美国限制措施下的韧性表现，对产品经理了解中国AI企业市场表现和竞争格局有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom": {
+    "title_clean": "SpaceX与博通合作开发AI芯片，挑战英伟达",
+    "summary": "SpaceX正与博通合作开发人工智能芯片，预计2028年中开始生产，由台积电代工。这一合作表明科技巨头正在寻求AI芯片领域的多元化供应，可能对AI硬件供应链和竞争格局产生影响。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/china-leans-on-novel-chip-designs-to-outsmart-us-tech-curbs": {
+    "title_clean": "中国采用新型芯片设计突破美国技术限制",
+    "summary": "中国正通过创新芯片设计绕过美国技术限制，英伟达CEO黄仁勋此前曾表示，阻止中国接触尖端技术只会促使中国企业在技术上取得更大突破。这一动态对元宝产品经理了解全球技术竞争格局和AI硬件供应链变化具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/databricks-valued-236-billion-passes-8-billion-revenue-pace": {
+    "title_clean": "Databricks估值达236亿美元，年营收突破80亿美元",
+    "summary": "Databricks完成40亿美元融资，估值达236亿美元，其数据存储、组织与分析软件业务年营收已突破80亿美元。作为企业级AI数据平台，其高估值和营收增长反映了AI基础设施市场的强劲需求，对元宝产品经理评估AI服务商业化路径和企业级市场机会有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/how-much-should-ai-be-used-in-schools-video": {
+    "title_clean": "AI在学校教育中的应用平衡探讨",
+    "summary": "Flint AI学习平台CEO Sohan Chaudhry讨论了在学校教育中使用AI的必要性，强调需要平衡屏幕时间与学习效果。这反映了AI教育工具在实际应用中面临的关键挑战，对元宝产品经理了解AI在教育场景的落地考量有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/woolworths-boss-says-weeks-needed-to-restore-online-services": {
+    "title_clean": "Woolworths：超市在线服务恢复需数周",
+    "summary": "澳大利亚Woolworths集团CEO表示，其在线服务完全恢复需要数周时间，并警告未来几天将持续出现产品短缺。这反映了大型零售商在数字化转型过程中面临的系统稳定性挑战，对AI助手在电商和供应链管理中的应用场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video": {
+    "title_clean": "AI驱动的交易推动华尔街接近5万亿美元年度纪录",
+    "summary": "Bloomberg报道，2026年华尔街并购交易额接近5万亿美元的历史纪录，这一增长主要由AI驱动的交易推动。这反映了AI技术在金融领域的深度应用，对元宝产品经理了解AI在商业决策和交易场景中的应用价值有重要参考意义。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/doj-says-legacy-system-was-impacted-in-cybersecurity-incident": {
+    "title_clean": "美国司法部称网络安全事件影响遗留系统",
+    "summary": "美国司法部近期遭遇网络安全事件，其遗留系统受到影响，但未造成重大服务中断。这提醒产品经理关注AI系统在处理敏感数据时的安全防护措施，特别是对遗留系统的安全加固。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-15/circle-announces-post-quantum-security-measures-video": {
+    "title_clean": "Circle 推出量子安全措施",
+    "summary": "Circle 宣布推出量子安全措施，旨在加强加密货币市场的安全性。这一举措反映了加密金融领域对量子计算潜在威胁的前瞻性应对，对元宝产品经理了解金融科技安全演进方向具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents": {
+    "title_clean": "新型网络攻击专门针对AI编程助手",
+    "summary": "一种新型网络攻击通过修改目标配置文件来攻击AI编程助手，这些配置文件在AI代理每次会话开始时都会被读取。这种攻击方式可能影响AI代码生成工具的安全性和可靠性，产品经理需关注AI助手的安全防护机制。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/tiktok-security-executive-grilled-skeptical-congressional-committee": {
+    "title_clean": "TikTok安全高管接受国会质询",
+    "summary": "TikTok美国首席安全官Will Farrell在国会听证会上为TikTok美国业务的独立性辩护，该业务是今年1月成立的合资企业，负责处理这款流行应用的数据安全运营。此次质询涉及数据安全与政治监管，对关注数据安全和国际业务的产品经理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work": {
+    "title_clean": "Anthropic CEO加大AI生物学研究投入",
+    "summary": "Anthropic CEO Dario Amodei正深度参与公司AI模型在生物学研究领域的应用开发，致力于提升AI模型对生物研究的实用性。这表明Anthropic正在探索AI在专业科学领域的应用拓展，对元宝产品经理了解AI技术跨界应用方向具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/enterprise-ai-in-2027": {
+    "title_clean": "企业AI使用加速，公司间差距扩大",
+    "summary": "2026年企业AI使用量翻倍多，AI Agent在各行业普及。前沿企业AI应用实践及2027年智能企业准备策略，反映AI能力分化趋势，对产品经理把握企业级AI市场格局有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
+    "title_clean": "Freebuff：免费AI工具广告变现模式",
+    "summary": "Freebuff是一家获得YC支持的创业公司，通过广告模式为免费AI工具提供资金支持，目前已拥有100万用户，年营收达750万美元。这种商业模式为元宝提供了免费AI工具可持续发展的参考路径。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "title_clean": "OpenAI与NORAD合作推出节日互动活动：NORAD Tracks Santa",
+    "summary": "OpenAI与美国北方司令部合作推出节日互动活动，用户可以在节日工坊中装扮精灵、设计玩具或改编经典节日故事，为节日增添互动体验。这对产品经理参考AI在节日场景下的创意应用和用户互动设计有启发价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027": {
+    "title_clean": "Crunchbase预测：2027年前沿AI实验室与高效AI竞赛将吸引风投资金",
+    "summary": "Crunchbase预测，专注于AI基础设施和物理AI的前沿实验室与初创企业将在2027年成为风投资金的热门目标。这些领域在2026年的融资额至少翻了一番，显示出强劲的增长势头，对AI产品经理把握投资方向和技术发展重点具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules": {
+    "title_clean": "微软总裁呼吁国会加快AI法规制定",
+    "summary": "微软总裁布拉德·史密斯呼吁新任国会加快人工智能监管步伐，认为需要法律护栏来保护美国公众。这反映了大型科技公司对AI监管的积极态度，对元宝产品经理了解行业政策趋势和合规方向具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/QDtzV6LL0MecYdPHPqUK2A": {
+    "title_clean": "中国团队拿下SIGGRAPH Asia大奖，首度公开视频生成技术",
+    "summary": "中国团队在SIGGRAPH Asia大会上获奖，首次公开其视频生成技术，与Runway形成直接竞争。这一技术突破表明中国在AI视频生成领域取得重要进展，为元宝产品团队提供了竞品分析和技术参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says": {
+    "title_clean": "OpenAI未达产品收入目标，企业产品销售目标差距达42%",
+    "summary": "据华尔街日报报道，OpenAI在第四季度多个关键业务板块未达收入目标，其中企业产品销售目标差距达42%。这一信息对产品经理评估AI企业市场表现、商业化策略及用户付费意愿具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-13/wisetech-s-white-says-plan-in-place-but-he-s-not-retiring-soon": {
+    "title_clean": "WiseTech创始人表示已有继任计划但短期内不会退休",
+    "summary": "WiseTech Global创始人Richard White确认公司已有继任计划，但他本人短期内没有退休打算。这一信息对产品经理了解企业创始人与公司治理稳定性有参考价值，特别是在评估长期业务连续性方面。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
+    "title_clean": "Google工程师因AI开发鲁莽速度辞职",
+    "summary": "Google资深工程师Jeff Klingner在任职14年后公开辞职，抗议公司改变AI武器立场及AI开发鲁莽速度。这反映了AI行业内部对发展速度和安全性的担忧，对产品经理评估AI发展节奏与伦理边界有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies": {
+    "title_clean": "美国宣布量子技术出口限制",
+    "summary": "美国商务部发布新规，对量子计算相关的四类技术实施出口管制，包括大规模氦制冷技术等，要求相关技术出口需获得许可。这一政策变化可能影响全球量子计算产业链布局，对AI硬件发展有潜在影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
   }
 }

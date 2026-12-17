@@ -1,8 +1,56 @@
 {
-  "generated_at": "2026-12-17T15:03:00.801Z",
+  "generated_at": "2026-12-17T20:26:12.969Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "vendor": "Mistral AI",
+      "vendor_slug": "mistralai",
+      "url": "https://openrouter.ai/mistralai/mistral-5-flash-20261217",
+      "created_at": "2026-12-17T15:51:29Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.105,
+      "price_out": 0.3,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+      "description_zh": null
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "vendor": "Mistral AI",
+      "vendor_slug": "mistralai",
+      "url": "https://openrouter.ai/mistralai/mistral-5-nano-20261217",
+      "created_at": "2026-12-17T15:51:29Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.053,
+      "price_out": 0.15,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+      "description_zh": null
+    },
     {
       "id": "google/lyria-4",
       "name": "Lyria 4",
@@ -284,7 +332,7 @@
       "vendor_slug": "minimax",
       "url": "https://openrouter.ai/minimax/minimax-m4-20261203",
       "created_at": "2026-12-03T15:24:49Z",
-      "context_length": 1000000,
+      "context_length": 1048576,
       "modality": "text+image+video->text",
       "input_modalities": [
         "text",
@@ -1441,55 +1489,6 @@
       "supports_reasoning": true,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
       "description_zh": "紧凑的 1.7B 参数文本模型，具有 256K 令牌上下文，针对代理、工具调用和结构化输出进行了后训练。它先推理再回答。提示和输出可以保留和使用......"
-    },
-    {
-      "id": "google/gemini-omni-1.2-flash",
-      "name": "Gemini Omni 1.2 Flash",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-omni-1.2-flash-20261105",
-      "created_at": "2026-11-05T17:16:01Z",
-      "context_length": 131072,
-      "modality": "text+image+video->text+video",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text",
-        "video"
-      ],
-      "price_in": 1.5,
-      "price_out": 9,
-      "is_free": false,
-      "supports_tools": false,
-      "supports_reasoning": true,
-      "description": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native...",
-      "description_zh": "Gemini Omni 1.2 Flash 是 Google 原生的多模式视频生成和编辑模型，是 Gemini Omni 1.1 Flash 的继任者。它使用本机生成长达 15 秒的剪辑..."
-    },
-    {
-      "id": "kt/midm-k-3.0-pro",
-      "name": "Mi:dm K 3.0 Pro",
-      "vendor": "Kt",
-      "vendor_slug": "kt",
-      "url": "https://openrouter.ai/kt/midm-k-3.0-pro",
-      "created_at": "2026-11-05T16:55:01Z",
-      "context_length": 261795,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.2,
-      "price_out": 0.8,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Mi:dm K 3.0 Pro is a Mixture-of-Experts reasoning model from KT, with 120B total and 12B active parameters. It uses a hybrid architecture that mixes Mamba, MoE and attention layers.",
-      "description_zh": "Mi:dm K 3.0 Pro是KT的Mixture-of-Experts推理模型，共有120B个总参数和12B个活动参数。它采用混合 Mamba、MoE 和注意力层的混合架构。"
     }
   ]
 }

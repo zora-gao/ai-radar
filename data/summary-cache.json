@@ -203118,5 +203118,841 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/metergraph": {
+    "title_clean": "Metergraph：基于生产数据的开源模型微调工具",
+    "summary": "Metergraph提供了一种基于生产数据微调开源模型的方法，使AI产品能够根据实际使用场景优化模型性能，这对元宝产品经理评估模型定制化能力和提升服务质量具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hermes-4": {
+    "title_clean": "Hermes Mobile：AI Agent 移动应用",
+    "summary": "Hermes Agent 官方推出 iOS 和 Android 移动应用，将 AI Agent 能力扩展至移动端。这对元宝产品经理有参考价值，展示了 AI Agent 在移动设备上的应用场景和用户体验设计方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/google-maps-driving-simulator": {
+    "title_clean": "Google Maps Driving Simulator：浏览器全球驾驶模拟工具",
+    "summary": "Google推出可在浏览器中模拟驾驶汽车和火车的工具，用户可在地球任意位置进行虚拟驾驶体验。这展示了Google Maps在交互性和娱乐性方面的创新，为元宝产品在地图导航和虚拟体验场景上提供了参考方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/caramel-2-3": {
+    "title_clean": "Caramel-2：开源拟人语音模型",
+    "summary": "Caramel-2是一款免费开源的语音模型，具有高度拟人化的语音效果。对于元宝产品经理而言，这代表了AI语音交互领域的技术进步，可能为提升助手语音自然度和用户体验提供技术参考，特别是在多模态交互和AI助手产品方向上有重要价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/zplayer": {
+    "title_clean": "ZPLAYER：Zune风格跨平台音乐播放器",
+    "summary": "ZPLAYER是一款受Zune HD启发的音乐播放器，支持Windows、Android和TV平台，为用户提供复古风格的Spotify替代方案，产品经理可参考其跨平台设计和差异化定位策略。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/gemini-decision-2": {
+    "title_clean": "Gemini Decision 2：多模态决策优化工具",
+    "summary": "Gemini Decision 2是一款多模态决策优化工具，在AA决策指数中排名第一，专注于提升多模态数据的处理速度和决策效率，为AI助手在复杂场景下的决策能力提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/tonen": {
+    "title_clean": "Tonen：网站与原型评论工具",
+    "summary": "Tonen是一款直接在网站和原型上添加评论的工具，帮助团队协作反馈设计内容。产品经理可参考此类工具优化元宝的协作功能，特别是针对设计稿和网页的实时反馈场景。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/dune-4": {
+    "title_clean": "Aina Ring：AI智能戒指控制工具",
+    "summary": "Aina Ring是一款AI智能戒指，能够识别用户需求并控制应用程序、AI代理和Mac设备。这款产品展示了AI可穿戴设备在简化人机交互方面的创新应用，为元宝产品经理提供了AI硬件与软件结合的新思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/asa-calendar": {
+    "title_clean": "Asa：跨平台日历管理工具",
+    "summary": "Asa是一款支持iCloud、Google和Outlook的日历管理工具，强调简洁设计，帮助用户整合多个平台的日程安排，提升时间管理效率。对产品经理而言，其跨平台整合思路和简洁界面设计值得参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/vocci": {
+    "title_clean": "Vocci：对话转任务工具",
+    "summary": "Vocci是一款将对话内容自动转化为Claude或Codex可执行任务的工具，帮助用户将自然语言交流转化为结构化任务，提升AI助手的工作效率与任务管理能力。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ateve": {
+    "title_clean": "Ateve：AI Agent专用搜索引擎",
+    "summary": "Ateve推出专为AI Agent设计的搜索引擎，成本仅为Exa的一小部分。这一产品解决了AI Agent获取信息的成本痛点，为元宝等AI助手产品提供了更经济高效的搜索替代方案，值得在产品架构和成本优化方面关注。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI搜索",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/maptera": {
+    "title_clean": "Maptera：基于信任的地点推荐地图",
+    "summary": "Maptera是一款地图应用，通过展示用户信任的人选择的地点，提供个性化的地点推荐服务。这种基于社交信任的地图推荐模式，可为元宝在本地生活服务场景中提供社交化推荐功能的参考思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bezelcut": {
+    "title_clean": "Bezelcut：Mac应用屏幕录制转3D演示视频工具",
+    "summary": "Bezelcut是一款Mac工具，可将任何应用的屏幕录制转换为3D演示视频，帮助产品经理快速创建应用展示内容，提升产品演示效果和用户体验。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/keyplar": {
+    "title_clean": "Keyplar：Stripe产品密钥与客户门户工具",
+    "summary": "Keyplar为Stripe提供产品密钥管理、下载链接和客户门户功能，帮助商家更好地管理数字产品的分发和客户服务。对于元宝产品经理而言，这展示了AI助手在电商和SaaS服务中的商业化应用场景，可作为参考设计类似的服务集成功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps": {
+    "title_clean": "Replit与Claude Code安全测试：修复提示注入漏洞",
+    "summary": "针对Replit和Claude Code等代码编辑工具的安全测试，重点修复了提示注入漏洞，提升了AI编程环境的安全性。这对产品经理关注AI代码助手的安全防护和漏洞管理具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/madiroom-studio": {
+    "title_clean": "Madiroom Studio：AI多轨MIDI音乐制作工具",
+    "summary": "Madiroom Studio是一款AI多轨MIDI音乐制作工具，支持与DAW、Synth V和Suno Cover等音乐软件集成，为音乐创作者提供AI辅助的编曲和制作功能，对元宝在音乐创作场景的AI应用有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/onestats": {
+    "title_clean": "OneStats：全球3D数据可视化平台",
+    "summary": "OneStats提供3700万官方统计数据，通过3D地球可视化展示，并免费开放API接口。产品经理可关注其数据可视化方式与API开放策略，为元宝的数据展示和第三方集成提供参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
+    "title_clean": "美国商务部长卢特尼克就Megaspeed延迟列入黑名单事件作证",
+    "summary": "美国商务部长卢特尼克在参议院银行委员会就Nvidia丑闻作证，议员质询商务部为何在四个机构建议将Megaspeed列入黑名单的情况下仍延迟执行。此事件涉及政府监管决策流程，对AI企业合规管理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/president-of-nasdaq-texas-outlines-plans-for-the-state-video": {
+    "title_clean": "纳斯达克德州总裁阐述州内扩张计划",
+    "summary": "纳斯达克德州总裁兼上市高级副总裁Rachel Racz在接受采访时谈到了公司在德州的扩张计划，并阐述了竞争对市场发展的积极影响。这一信息对元宝产品经理了解金融科技领域市场动态和机构布局有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing": {
+    "title_clean": "美国商务部长卢特尼克在参议院听证会上为芯片管制政策辩护",
+    "summary": "美国商务部长卢特尼克在参议院听证会上为先进AI芯片出口限制政策辩护，将批评指向前任政府而非特朗普总统。此政策直接影响AI硬件供应链，对元宝等AI产品的算力获取和全球布局有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses": {
+    "title_clean": "OpenAI硬件设备发布延迟，转向企业应用场景",
+    "summary": "OpenAI高管正努力解决其首款硬件设备的发布延迟问题，同时探索如何将这款产品融入ChatGPT的业务转型中。这对元宝产品经理有参考价值，表明AI硬件产品可能面临开发挑战，企业应用场景可能是AI硬件的重要落地方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-17/how-chipotle-is-using-ai-to-make-fast-food-faster": {
+    "title_clean": "Chipotle：AI提升快餐运营效率",
+    "summary": "Chipotle正利用AI技术改善运营效率和利润率，通过AI优化快餐服务流程，提高出餐速度和运营效率，为餐饮行业AI应用提供参考案例。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/nuveen-s-cooper-says-volatility-will-be-a-theme-in-2027-video": {
+    "title_clean": "Nuveen's Cooper：2027年波动性将成为投资主题",
+    "summary": "Nuveen全球投资策略师Laura Cooper讨论了延迟的'圣诞行情'前景，并指出AI和网络安全风险的不确定性将使波动性成为2027年的主要投资主题，这对AI市场风险预判有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/hyundai-motor-s-ai-project-secures-1-3-billion-loan-for-chips": {
+    "title_clean": "现代汽车AI项目获13亿美元贷款用于芯片采购",
+    "summary": "现代汽车公司的人工智能项目获得韩国开发银行安排的13亿美元贷款，用于购买图形处理单元(GPU)，这是韩国在AI基础设施领域的重要投资，反映了汽车行业对AI芯片的迫切需求。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/horizons-middle-east-africa-12-17-2026-video": {
+    "title_clean": "Horizons Middle East & Africa 2026：中东非洲AI峰会",
+    "summary": "这是一场将于2026年12月17日在中东和非洲地区举办的AI行业峰会，聚焦人工智能技术发展与应用。对于元宝产品经理而言，该会议可能提供区域市场洞察和新兴AI应用趋势，有助于了解中东非洲地区的AI服务需求和商业化机会。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-seekr": {
+    "title_clean": "Seekr：AI搜索公司CEO访谈",
+    "summary": "Seekr创始人兼CEO Patrick Charles Condo接受CB Insights采访，分享了公司对市场的看法、客户需求以及公司发展历程。作为一家AI搜索公司，Seekr的CEO访谈提供了关于AI搜索市场定位和用户需求的重要见解，对元宝产品经理了解AI搜索领域的发展方向和竞争格局有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/sweden-s-modvion-raises-11-million-for-wooden-wind-towers": {
+    "title_clean": "瑞典Modvion获1100万欧元融资：开发木质风力发电塔",
+    "summary": "瑞典制造商Modvion AB获得1100万欧元融资，用于扩大木质风力发电塔的生产规模，这种产品是传统钢混结构塔架的替代方案。对产品经理的参考价值在于了解可持续材料在能源基础设施领域的创新应用，可能启发AI在环保材料评估和能源管理场景中的新应用方向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video": {
+    "title_clean": "Higgsfield：AI视频生成工具",
+    "summary": "Higgsfield是一家AI视频生成初创公司，其联合创始人分享了推动公司快速增长的因素以及如何保持竞争优势。这对元宝产品经理了解AI视频领域的发展趋势和竞争格局有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-hyro": {
+    "title_clean": "CEO访谈：Hyro",
+    "summary": "Hyro联合创始人兼CEO Israel Krush接受CB Insights采访，分享公司对市场的看法、客户需求以及近期赢得的医疗系统合同情况。这对了解AI在医疗领域的应用和商业化路径有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/executive-interview-atlas": {
+    "title_clean": "Executive Interview: Atlas：巴西美国市场私募投资平台",
+    "summary": "Atlas联合创始人兼联席CEO接受CB Insights采访，分享该公司如何构建并分发巴西、美国和葡萄牙市场的私募投资。作为金融科技领域的投资平台，其业务模式对元宝在金融服务场景的AI应用有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-witnessai": {
+    "title_clean": "WitnessAI：企业级AI解决方案",
+    "summary": "WitnessAI CEO Rick Caccia分享公司市场策略、客户需求及如何赢得大型企业客户的经验。作为一家面向企业的AI解决方案提供商，其CEO访谈内容对元宝产品经理了解企业级AI服务市场定位和客户获取策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-campfire": {
+    "title_clean": "Campfire CEO访谈：企业协作平台市场洞察",
+    "summary": "Campfire CEO John Glasgow接受CB Insights采访，分享公司对市场的看法、客户需求理解及近期签约案例。作为企业协作平台，其观点对理解企业级AI协作工具市场趋势和客户需求有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/dIBL6vcvndYDX9eiZQu3Mg": {
+    "title_clean": "火山引擎：Managed Agents API实现Agent托管服务",
+    "summary": "火山引擎推出Managed Agents服务，通过单一API即可实现AI Agent的托管功能，简化了企业部署和管理AI助手的流程，为元宝产品经理提供了Agent服务化部署的参考方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/g0rb_kjOj5Fa5FZ6r70RgQ": {
+    "title_clean": "Anthropic内部曝光：员工规模与Agent数量激增",
+    "summary": "Anthropic内部数据显示公司拥有5300名员工和4.3万个AI Agent，AI工作时长暴增5倍。这一数据反映了AI Agent在企业级应用的快速扩张，对元宝产品经理了解AI Agent规模化部署和商业化路径具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/patterson-lower-gas-prices-are-a-consumer-tax-cut-video": {
+    "title_clean": "Rebecca Patterson：通胀与AI监管影响AI股票价值",
+    "summary": "Rebecca Patterson指出，通胀持续粘性、美联储暗示进一步加息以及潜在的AI监管措施可能提高成本，投资者应重新评估AI相关股票的价值。这对元宝产品经理了解AI行业投资环境变化和监管趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/apollo-goldman-craft-novel-structure-make-500-billion-nvidia-chip-plan-work": {
+    "title_clean": "Apollo与高盛合作创新融资结构，助力企业采购500亿美元英伟达AI芯片",
+    "summary": "Apollo与高盛正洽谈创建新型融资结构，帮助AI公司、新云服务商等企业融资购买英伟达AI芯片。这一合作可能解决AI硬件采购的资金瓶颈，为AI企业提供更灵活的融资方案，对元宝产品经理了解AI基础设施融资模式及潜在合作机会有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/perfectted": {
+    "title_clean": "PerfectTed：AI助力全球抹茶品牌增长工具",
+    "summary": "PerfectTed利用ChatGPT、Codex和OpenAI API提升创意能力、自动化工作流程，帮助团队扩展全球抹茶品牌业务，展示了AI在品牌营销和业务扩展中的实际应用价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data": {
+    "title_clean": "ChatGPT记忆功能工作原理及用户数据查看方式",
+    "summary": "OpenAI的ChatGPT记忆功能本应避免保存敏感信息，但分析显示超过三分之一的用户数据仍被记录。这揭示了AI助手在用户隐私保护方面的实际执行情况与承诺之间的差距，对产品经理设计隐私保护机制具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline": {
+    "title_clean": "英伟达CEO黄仁勋丑闻时间线：辞职与复职事件始末",
+    "summary": "英伟达联合创始人兼CEO黄仁勋辞职与复职事件的完整时间线更新，记录了这一高管变动事件的发展过程，对了解AI芯片行业领导层动态及公司治理风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
+    "title_clean": "Muse：Meta AI眼镜应用服务",
+    "summary": "Muse应用已登陆美国Meta AI眼镜，用户可通过眼镜访问Muse的连接应用和服务，实现跨设备对话连续性，并支持自定义唤醒词。这对元宝产品经理了解AI眼镜生态应用集成和跨设备对话连续性设计有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/pjm-grid-proposes-canceling-may-2027-capacity-auction": {
+    "title_clean": "美国最大电网PJM提议取消2027年5月电力拍卖",
+    "summary": "美国最大电网运营商PJM提议取消2027年5月电力拍卖，计划改革电力容量调度机制，以满足数据中心激增的电力需求。这一变化反映了AI数据中心对能源基础设施的显著影响，对元宝产品经理了解AI服务基础设施挑战有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/janus-henderson-sees-strong-ai-demand-despite-tech-rout-video": {
+    "title_clean": "Janus Henderson：AI需求强劲 despite 科技股回调",
+    "summary": "Janus Henderson科技研究主管Denny Fish表示，尽管Nvidia股价大幅下跌、芯片竞争加剧且供应趋紧，AI需求在2027年前仍保持强劲。这对产品经理了解AI市场长期趋势和投资方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-16/the-race-to-control-ai-has-less-than-a-year-left-ex-cyber-director-says": {
+    "title_clean": "前网络安全总监称控制AI的竞赛仅剩不到一年",
+    "summary": "前美国网络安全总监警告称，控制AI发展的竞赛仅剩不到一年时间，而非数年。这一紧迫时间线对元宝产品经理具有重要参考价值，提示AI领域竞争态势正在加速，可能影响产品战略方向和市场窗口期。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/influencers-told-to-take-down-ads-for-online-public-school-giant": {
+    "title_clean": "网红被要求撤下在线公立学校广告",
+    "summary": "一家依靠Instagram网红实现大规模招生的在线公立学校运营商，现在要求曾为其发布广告的内容创作者撤下相关视频。这反映了教育营销中网红合作模式的潜在风险，对元宝产品经理了解教育领域AI服务营销策略和合规边界有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video": {
+    "title_clean": "Anthropic反弹；STMicroelectronics推进亚马逊交易",
+    "summary": "Anthropic股价随科技板块反弹，STMicroelectronics推进与亚马逊的交易。这对元宝产品经理有参考价值，反映了AI公司市场表现和潜在合作机会，可作为竞品动态和商业化方向的参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium": {
+    "title_clean": "Google发布Gemini Titanium网络安全模型",
+    "summary": "Google推出Gemini 4系列中的网络安全专用模型Gemini Titanium，将集成于Wiz安全单元中，用于驱动安全代理功能。这展示了AI在网络安全领域的应用拓展，对元宝产品经理了解AI安全服务场景和商业化方向有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/hollywood-payroll-firm-faces-steep-cost-to-refinance-debt": {
+    "title_clean": "好莱坞薪资服务商面临高额债务再融资成本",
+    "summary": "娱乐伙伴公司(Entertainment Partners)为好莱坞电影制作人提供薪资服务，现需支付高额费用为其2028年到期的债务进行再融资。这反映了娱乐行业财务压力，对元宝了解垂直行业AI服务成本结构有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": {
+    "title_clean": "Meta：青少年安全功能更新，包括15分钟休息提醒",
+    "summary": "Meta宣布推出青少年安全功能，包括15分钟休息提醒，并计划从明年开始限制青少年在Instagram和Facebook上的使用时长不超过2小时。此举是Meta在达成180亿美元和解协议后的安全措施升级，对产品经理了解平台针对未成年人的健康使用策略具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/HtxneiE5_yZ0dLvpZH1W6Q": {
+    "title_clean": "OpenAI宣称解决比尔猜想并再证费马大定理",
+    "summary": "OpenAI宣布解决了数学领域的比尔猜想并再次证明了费马大定理，展示了AI在解决复杂数学问题方面的能力。这一成果对AI推理和问题解决能力的提升具有重要意义，可能为元宝产品在数学教育和专业领域的应用提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says": {
+    "title_clean": "德银调查：网络攻击成为2027年最大市场风险",
+    "summary": "德银调查显示，网络攻击已成为2027年投资者最担忧的风险，超过央行意外加息、法国政治动荡和政府债务膨胀等风险。这反映了网络安全威胁对企业运营和投资环境的重大影响，对AI安全防护产品开发具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease": {
+    "title_clean": "Anthropic引领AI股票反弹：新模型与芯片需求利好",
+    "summary": "Anthropic新模型传闻与芯片需求乐观分析师评论推动美股AI股票集体上涨，反映市场对AI技术突破与硬件供应链改善的积极预期，为AI行业投资风向与产品迭代节奏提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone": {
+    "title_clean": "Muse：Meta个人AI助手在印度上线",
+    "summary": "Meta推出的个人AI助手Muse已在印度上线，这是Meta面向大众的首个个人AI代理产品。该消息对元宝产品经理有参考价值，表明科技巨头正加速布局个人AI助手市场，特别是在新兴地区的扩展策略。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/stonepeak-s-naghdy-on-asia-s-ai-infrastructure-build-out-video": {
+    "title_clean": "Stonepeak高管谈亚洲AI基础设施投资机遇",
+    "summary": "Stonepeak亚太及中东高级董事总经理Hajir Naghdy分享了对亚洲AI基础设施投资机会的展望，讨论了远程访问规则变化带来的影响。这对元宝产品经理了解AI基础设施投资趋势和区域市场机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/tiktoks-china-ties-back-spotlight": {
+    "title_clean": "TikTok的中国关系再次成为焦点",
+    "summary": "TikTok的中国所有权问题再次引发美国国家安全担忧，华盛顿方面对其数据安全和潜在影响表示关切。这一动态对元宝产品经理有参考价值，因为它反映了国际地缘政治对AI社交平台的影响，以及数据安全与用户隐私在全球化产品中的重要性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://machinelearning.apple.com/research/photopeel-layer-decomposition": {
+    "title_clean": "PhotoPeel：图像分层分解工具",
+    "summary": "PhotoPeel是一种图像处理技术，可将照片分解为多个可编辑的RGBA前景层和背景图像。这项技术解决了预训练扩散模型通常只能编码RGB图像的限制，为图像编辑和AI多模态处理提供了新方法，对产品经理在图像处理和AI应用场景开发上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/jensen-huang-admits-sex-with-more-foreign-women-report-video": {
+    "title_clean": "Nvidia CEO黄仁勋承认与更多外国女性有性关系",
+    "summary": "据纽约时报报道，英伟达CEO黄仁勋在上周与美国议员的闭门听证会上承认与更多外国国民有婚外情。此事件涉及企业高管个人行为，与AI产品、技术或行业动态无直接关联，对元宝产品经理的业务参考价值有限。",
+    "score": 15,
+    "priority": "P3",
+    "type": "news",
+    "channels": null,
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model": {
+    "title_clean": "Nvidia推出首个开源决策模型，挑战Jev",
+    "summary": "Nvidia发布了其首个开源决策模型，尽管公司CEO近期面临争议，但公司仍在持续推出新产品。这一决策模型的发布标志着Nvidia在AI决策模型领域的布局，对元宝产品经理了解大厂在AI决策模型方向的竞争态势具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
+    "title_clean": "Goodfire：OpenAI安全审计商获2.1亿美元融资",
+    "summary": "Goodfire是2024年新成立的OpenAI安全审计商之一，获2.1亿美元融资。该公司帮助OpenAI理解和控制其强大的AI模型，对AI安全领域具有重要参考价值，尤其对关注AI安全合规的产品经理有重要启示。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/the-judgement-bubble": {
+    "title_clean": "The judgement bubble：AI时代人类判断的价值探讨",
+    "summary": "本文探讨了即使面对超级智能AI，人类判断的价值依然存在，分析了获取建议的成本如何为人类判断留出空间。这对产品经理思考AI与人类协作的边界、设计人机互补的产品功能具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+    "title_clean": "Gemini 4：加速科学研究的AI助手",
+    "summary": "Gemini 4与Google Antigravity合作，正在加速量子物理、蛋白质生物学和科学模拟领域的发现。这对元宝产品经理有参考价值，展示了AI助手在专业科研场景的应用潜力，可作为元宝拓展垂直领域服务场景的参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids": {
+    "title_clean": "Boston Dynamics CEO 推动商用机器人进入主流市场",
+    "summary": "Boston Dynamics CEO 正致力于推动类人形机器人在工厂场景的商业化应用，这是公司面临的下一个重大挑战。该信息对元宝产品经理了解AI实体机器人在工业场景的应用前景和商业化路径有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/googles-new-agent-can": {
+    "title_clean": "Google 新 Agent 能力与局限性分析",
+    "summary": "Google 发布了新的 AI Agent，分析了其当前能力边界与局限性。文章探讨了该 Agent 在实际应用中的表现，以及它如何平衡用户体验与安全限制，这对元宝产品经理了解主流 AI Agent 的技术路线与用户体验设计具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out": {
+    "title_clean": "Oracle：宣布AI建设资金已完全覆盖至2030年",
+    "summary": "Oracle宣布其AI建设资金已完全覆盖至2030年，显示公司对AI领域的长期投入承诺。尽管如此，Oracle的剩余履约义务表明了资本支出与收入之间的差距，这对AI公司的资金规划和商业模式有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video": {
+    "title_clean": "Anthropic CEO：美国必须在AI领域领先中国",
+    "summary": "Anthropic联合创始人兼CEO Dario Amodei在接受CBS采访时表示，美国必须在人工智能领域保持对中国的领先地位，并警告专制国家可能利用AI技术进行黑客攻击。这反映了AI地缘政治竞争加剧的态势，对元宝产品经理了解AI政策环境与安全考量有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-14/china-lifts-sanctions-german-company-sindlhauser-materials-asml-supply-chain": {
+    "title_clean": "中国解除对ASML供应链德国公司的制裁",
+    "summary": "中国解除了对ASML供应链中的德国小型企业Sindlhauser Materials GmbH的贸易限制，这表明中欧关系有所缓和。这一变化可能影响全球半导体供应链格局，对元宝产品经理了解地缘政治对科技行业的影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china": {
+    "title_clean": "英国寻求促成美中AI安全协议",
+    "summary": "英国正试图在美国和中国之间促成一项人工智能安全协议，该协议将涉及对两国技术的深度独立访问。这一国际AI治理动向对元宝产品经理有参考价值，可能影响全球AI监管趋势和跨国AI合作环境。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
+    "title_clean": "Search Live：语音对话新增视觉响应功能",
+    "summary": "Google Search Live 现在支持语音对话时提供视觉响应，将语音交互与视觉信息结合，提升用户体验。这一功能展示了多模态交互在搜索场景的应用，对元宝产品经理设计语音+视觉交互模式有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

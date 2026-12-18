@@ -1,8 +1,89 @@
 {
-  "generated_at": "2026-12-18T14:49:29.478Z",
+  "generated_at": "2026-12-18T20:32:00.987Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "~google/gemini-helium-latest",
+      "name": "Gemini Helium Latest",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/~google/gemini-helium-latest",
+      "created_at": "2026-12-18T16:45:38Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1.5,
+      "price_out": 7.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Gemini Helium family.",
+      "description_zh": null
+    },
+    {
+      "id": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/google/gemini-helium-20261218",
+      "created_at": "2026-12-18T16:45:38Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1.5,
+      "price_out": 7.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "description_zh": null
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "name": "Gemini Helium (batch)",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/google/gemini-helium-20261218",
+      "created_at": "2026-12-18T16:45:38Z",
+      "context_length": 1048576,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.75,
+      "price_out": 3.75,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "description_zh": null
+    },
     {
       "id": "mistralai/mistral-5-flash",
       "name": "Mistral 5 Flash",
@@ -50,6 +131,30 @@
       "supports_reasoning": true,
       "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
       "description_zh": "Mistral 5 Nano 又名 NemoChonk 是 Mistral AI 的前沿多模式（文本和图像输入）模型，专为延迟敏感场景中的推理、编码和代理工作负载而构建。它提供了..."
+    },
+    {
+      "id": "nex-agi/nex-ic",
+      "name": "Nex-IC",
+      "vendor": "Nex Agi",
+      "vendor_slug": "nex-agi",
+      "url": "https://openrouter.ai/nex-agi/nex-ic-20261217",
+      "created_at": "2026-12-17T10:50:10Z",
+      "context_length": 262144,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.6,
+      "price_out": 2.4,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
+      "description_zh": null
     },
     {
       "id": "google/lyria-4",
@@ -139,7 +244,7 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.15,
+      "price_in": 0.034,
       "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
@@ -187,8 +292,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.6,
-      "price_out": 1.45,
+      "price_in": 0.55,
+      "price_out": 1.4,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -513,33 +618,6 @@
       "supports_reasoning": false,
       "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
       "description_zh": "Toolcall 是来自 ScaleDown 的约束解码模型 (CDM)。 ScaleDown Toolcall 仅限于您提供的工具，因此它永远不会生成文本或内容：它只返回工具..."
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "name": "Gemini Hydrogen Latest",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/~google/gemini-hydrogen-latest",
-      "created_at": "2026-11-30T22:02:37Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1.5,
-      "price_out": 7.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-      "description_zh": "此型号始终重定向到 Gemini Hydrogen 系列中的最新型号。"
     },
     {
       "id": "~google/gemini-carbon-latest",
@@ -1415,81 +1493,6 @@
       "supports_reasoning": true,
       "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible...",
       "description_zh": "Claude Fable 5.2 是 Anthropic 最有能力的模型，适用于最苛刻的技术工作，在编码、推理和视觉方面比 Fable 5.1 有所进步。在预发布测试中，它完成了否则不可行的......"
-    },
-    {
-      "id": "meta/muse-ember",
-      "name": "Muse Ember",
-      "vendor": "Meta",
-      "vendor_slug": "meta",
-      "url": "https://openrouter.ai/meta/muse-ember-20261109",
-      "created_at": "2026-11-09T18:07:28Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.1,
-      "price_out": 0.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
-      "description_zh": "Muse Ember 是 Meta 中最小、最高效的模型，专为复杂的推理执行而设计，工作代理整天重复：工具调用、编码代理子任务、路由……"
-    },
-    {
-      "id": "anthropic/claude-mythos-5.2",
-      "name": "Claude Mythos 5.2",
-      "vendor": "Anthropic",
-      "vendor_slug": "anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-mythos-5.2-20261109",
-      "created_at": "2026-11-09T01:56:55Z",
-      "context_length": 1000000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 8,
-      "price_out": 40,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
-      "description_zh": "Claude Mythos 5.2 与 Claude Fable 5.2 相同，由 Anthropic 提供给通过其验证计划（例如网络验证计划）验证的组织，以实现防御性网络安全……"
-    },
-    {
-      "id": "liquid/lfm-3-1.7b",
-      "name": "LFM3-1.7B",
-      "vendor": "Liquid",
-      "vendor_slug": "liquid",
-      "url": "https://openrouter.ai/liquid/lfm-3-1.7b-20261106",
-      "created_at": "2026-11-06T23:57:57Z",
-      "context_length": 262144,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.08,
-      "price_out": 0.2,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
-      "description_zh": "紧凑的 1.7B 参数文本模型，具有 256K 令牌上下文，针对代理、工具调用和结构化输出进行了后训练。它先推理再回答。提示和输出可以保留和使用......"
     }
   ]
 }

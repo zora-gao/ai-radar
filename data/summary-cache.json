@@ -204519,5 +204519,203 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video": {
+    "title_clean": "美光科技业绩展望不及预期",
+    "summary": "美国最大存储芯片制造商美光科技发布了低于预期的销售预测，导致其股价在盘后交易中下跌。这一信息对AI硬件供应链和芯片市场动态有参考价值，可能影响AI硬件成本和供应策略。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/infercloud": {
+    "title_clean": "InferCloud：本地AI推理部署与连接工具",
+    "summary": "InferCloud专注于本地AI推理的部署与连接，帮助用户在本地环境中高效运行AI模型。对于元宝产品经理而言，这反映了本地化AI部署和边缘计算的趋势，可能影响产品架构设计和性能优化策略。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order": {
+    "title_clean": "Black Box：美国超大规模数据中心供应商获1.4亿美元德州订单",
+    "summary": "Black Box公司获得美国超大规模科技公司1.4亿美元德州数据中心扩建订单，股价大幅上涨。这反映了AI基础设施需求持续增长，对元宝产品经理了解AI服务底层基础设施扩张趋势有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow": {
+    "title_clean": "新加坡银行业因AI贷款担忧遭遇440亿美元市值蒸发",
+    "summary": "新加坡主要银行自11月中旬美国收紧芯片出口限制以来市值蒸发440亿美元，市场担忧其对东南亚数据中心贷款的风险敞口。这反映了AI发展对传统金融业的潜在冲击，提示产品经理需关注AI技术变革对金融服务生态的影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-payslice": {
+    "title_clean": "CEO访谈：Payslice",
+    "summary": "Payslice创始人兼CEO Brian Gerrard接受CB Insights采访，分享公司对市场的看法、客户需求及业务发展情况。作为一家支付解决方案提供商，其CEO的观点对理解B2B支付服务市场趋势和客户痛点有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-z-advanced-computing": {
+    "title_clean": "Z Advanced Computing CEO访谈：公司市场策略与客户需求",
+    "summary": "Z Advanced Computing联合创始人兼CEO Bijan Tadayon接受CB Insights采访，分享了公司对市场的看法、客户需求分析以及最新客户案例。这对元宝产品经理了解AI计算领域企业战略和客户痛点有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/e4xPXBGBeEJdBA2V3KZgFg": {
+    "title_clean": "快手UniRec：跨阶段协同级联排序优化",
+    "summary": "快手UniRec重构级联排序系统，从局部最优转向跨阶段协同优化，提升推荐系统整体效能。这一技术改进对AI推荐系统架构设计具有参考价值，尤其对于需要处理复杂用户行为序列的推荐场景。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/for-tata-a-year-to-forget-ambani-and-adani-emerge-as-winners": {
+    "title_clean": "印度商界格局变化：塔塔集团经历困难年，安巴尼与阿达尼成为赢家",
+    "summary": "印度商界在2026年经历了重大变革，塔塔集团面临挑战，而安巴尼与阿达尼集团则取得显著优势。这一格局变化反映了印度商业环境的动态演变，对元宝产品经理了解国际市场商业竞争格局和行业趋势具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing": {
+    "title_clean": "前沿实验室未开放AI聊天机器人进行用户安全测试",
+    "summary": "AI安全研究人员表示，缺乏前沿实验室的更多访问权限，他们无法确定聊天机器人对用户心理健康的安全性。这反映了AI产品安全评估与开放性之间的矛盾，对元宝产品经理在安全机制设计上有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+    "title_clean": "Introducing EmbeddingGemma for Biomedicine：生物医学多模态搜索与分类工具",
+    "summary": "EmbeddingGemma for Biomedicine是一款专为生物医学领域设计的工具，支持文本、图像和单细胞数据的多模态搜索与分类功能，帮助用户构建私有化的生物医学数据处理系统。该工具对元宝产品经理在多模态AI应用和垂直领域AI服务场景开发方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/smnzSI0_BS9K730JuPjhOA": {
+    "title_clean": "Skydive：AI自动执行任务工具",
+    "summary": "Skydive是一款AI自动执行任务工具，由中国学生团队开发，其中一位成员已加入OpenAI。该产品可能专注于AI代理能力，能够自动执行跨应用任务，为元宝产品在AI Agent领域提供竞品参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally": {
+    "title_clean": "AI股抛售冲击台湾股市：科技股市场面临严峻挑战",
+    "summary": "AI股票抛售使台湾官员难以支撑全球科技权重最高的股市之一，引发呼吁加倍救市规模。这一动态对元宝产品经理有参考价值，反映了AI市场波动可能对科技投资环境的影响，以及AI产品与金融市场之间的潜在关联。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "title_clean": "Brex测试Daybreak加速安全审查",
+    "summary": "Brex正在应用安全领域测试Daybreak工具，其信任部门负责人分享了工程师在早期审查中关于警报优先级排序的经验。这对AI产品经理有参考价值，特别是在如何利用AI技术优化安全审查流程和提升效率方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-16/horizons-middle-east-africa-12-16-2026-video": {
+    "title_clean": "Nvidia市值从峰值腰斩，黄仁勋面临更严格审查，全球企业遭遇新一轮网络攻击",
+    "summary": "Nvidia市值从高峰期下跌一半，CEO黄仁勋面临更严格审查，同时全球企业遭遇新一轮网络攻击。这对AI芯片市场格局和企业安全策略有重要参考价值，特别是对依赖Nvidia技术的AI产品经理而言，需关注供应链风险和市场变化。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
+    "title_clean": "Google：Gemini Agent 对抗 Muse 和 Instinct",
+    "summary": "Google在美国、加拿大、澳大利亚和韩国推出新的Gemini Agent，与Muse和Instinct形成竞争。这表明Google正在加强AI Agent领域布局，对元宝产品经理了解AI助手竞争格局和产品方向有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/from-origin-to-sainsbury-s-tracking-cyberattacks-and-outages": {
+    "title_clean": "从Cucinelli到Orlen：追踪网络攻击与系统中断事件",
+    "summary": "该资讯报道了近期多起技术中断事件和网络安全威胁警告，揭示了人工智能正在引发的安全危机。这些事件对元宝产品经理有参考价值，因为AI系统安全性和稳定性是AI助手产品的重要考量因素，特别是在处理敏感数据和执行关键任务时。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
   }
 }

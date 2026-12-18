@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:26:12.969Z",
+  "generated_at": "2026-12-18T01:23:15.981Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -167,6 +167,30 @@
       "price_out": 0.15,
       "is_free": false,
       "supports_tools": false,
+      "supports_reasoning": true,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "description_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 12 月 14 日针对编码代理和计算机使用的更新。它可以并行调用工具，因此代理可以从独立任务中收集结果......"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+      "vendor": "DeepSeek",
+      "vendor_slug": "deepseek",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-20261214",
+      "created_at": "2026-12-14T12:23:00Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.6,
+      "price_out": 1.45,
+      "is_free": false,
+      "supports_tools": true,
       "supports_reasoning": true,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "description_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 12 月 14 日针对编码代理和计算机使用的更新。它可以并行调用工具，因此代理可以从独立任务中收集结果......"
@@ -757,8 +781,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.075,
-      "price_out": 0.3,
+      "price_in": 0.06,
+      "price_out": 0.24,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1462,29 +1486,6 @@
       "price_in": 0.08,
       "price_out": 0.2,
       "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
-      "description_zh": "紧凑的 1.7B 参数文本模型，具有 256K 令牌上下文，针对代理、工具调用和结构化输出进行了后训练。它先推理再回答。提示和输出可以保留和使用......"
-    },
-    {
-      "id": "liquid/lfm-3-1.7b:free",
-      "name": "LFM3-1.7B (free)",
-      "vendor": "Liquid",
-      "vendor_slug": "liquid",
-      "url": "https://openrouter.ai/liquid/lfm-3-1.7b-20261106",
-      "created_at": "2026-11-06T23:57:57Z",
-      "context_length": 262144,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0,
-      "price_out": 0,
-      "is_free": true,
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:32:00.987Z",
+  "generated_at": "2026-12-19T01:16:05.221Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -271,7 +271,7 @@
       "price_in": 0.05,
       "price_out": 0.15,
       "is_free": false,
-      "supports_tools": false,
+      "supports_tools": true,
       "supports_reasoning": true,
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "description_zh": "DeepSeek V4.1 Flash 1214 是 DeepSeek 12 月 14 日针对编码代理和计算机使用的更新。它可以并行调用工具，因此代理可以从独立任务中收集结果......"
@@ -421,8 +421,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.36,
+      "price_in": 0.02,
+      "price_out": 0.15,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -446,8 +446,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.036,
-      "price_out": 0.22,
+      "price_in": 0.029,
+      "price_out": 0.175,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -574,6 +574,29 @@
       "description_zh": "Amazon Ergo 是一种开放权重代理推理模型，专为企业代理和软件开发工作而构建。它是一款总容量为1.1T、有源参数为55B的专家混合变压器。重量..."
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "vendor": "Amazon",
+      "vendor_slug": "amazon",
+      "url": "https://openrouter.ai/amazon/ergo-1.0-20261201",
+      "created_at": "2026-12-01T17:50:13Z",
+      "context_length": 1048576,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.5,
+      "price_out": 1.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "description_zh": "Amazon Ergo 是一种开放权重代理推理模型，专为企业代理和软件开发工作而构建。它是一款总容量为1.1T、有源参数为55B的专家混合变压器。重量..."
+    },
+    {
       "id": "amazon/ergo-1.0:tee",
       "name": "Amazon Ergo (TEE)",
       "vendor": "Amazon",
@@ -690,8 +713,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.207,
-      "price_out": 8.1,
+      "price_in": 1.35,
+      "price_out": 6.75,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1463,31 +1486,6 @@
       ],
       "price_in": 8,
       "price_out": 40,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible...",
-      "description_zh": "Claude Fable 5.2 是 Anthropic 最有能力的模型，适用于最苛刻的技术工作，在编码、推理和视觉方面比 Fable 5.1 有所进步。在预发布测试中，它完成了否则不可行的......"
-    },
-    {
-      "id": "anthropic/claude-fable-5.2:batch",
-      "name": "Claude Fable 5.2 (batch)",
-      "vendor": "Anthropic",
-      "vendor_slug": "anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-fable-5.2-20261109",
-      "created_at": "2026-11-09T19:49:41Z",
-      "context_length": 1000000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 4,
-      "price_out": 20,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

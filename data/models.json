@@ -1,8 +1,54 @@
 {
-  "generated_at": "2026-12-19T01:16:05.221Z",
+  "generated_at": "2026-12-19T07:19:49.116Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "INTELLECT-4",
+      "vendor": "Prime Intellect",
+      "vendor_slug": "prime-intellect",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4-20261218",
+      "created_at": "2026-12-19T02:07:52Z",
+      "context_length": 1048576,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.1,
+      "price_out": 0.4,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "description_zh": "INTELLECT-4 是来自 Prime Intellect 的 284B 参数混合专家模型（13B 活跃），经过 DeepSeek-V4-Flash-Base 的后训练，用于长期运行的代理工作。它被训练为递归语言模型：它通过编写......"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "name": "INTELLECT-4 (free)",
+      "vendor": "Prime Intellect",
+      "vendor_slug": "prime-intellect",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4-20261218",
+      "created_at": "2026-12-19T02:07:52Z",
+      "context_length": 1048576,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0,
+      "price_out": 0,
+      "is_free": true,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "description_zh": "INTELLECT-4 是来自 Prime Intellect 的 284B 参数混合专家模型（13B 活跃），经过 DeepSeek-V4-Flash-Base 的后训练，用于长期运行的代理工作。它被训练为递归语言模型：它通过编写......"
+    },
     {
       "id": "~google/gemini-helium-latest",
       "name": "Gemini Helium Latest",
@@ -28,7 +74,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "This model always redirects to the latest model in the Gemini Helium family.",
-      "description_zh": null
+      "description_zh": "此型号始终重定向到 Gemini Helium 系列中的最新型号。"
     },
     {
       "id": "google/gemini-helium",
@@ -55,7 +101,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
-      "description_zh": null
+      "description_zh": "Gemini Helium 是 Google 的 Gemini Hydrogen 的继任者。它接受文本、图像、音频、PDF 和视频并生成文本。它支持推理、函数调用、JSON 模式输出和 Google 搜索。"
     },
     {
       "id": "google/gemini-helium:batch",
@@ -82,7 +128,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
-      "description_zh": null
+      "description_zh": "Gemini Helium 是 Google 的 Gemini Hydrogen 的继任者。它接受文本、图像、音频、PDF 和视频并生成文本。它支持推理、函数调用、JSON 模式输出和 Google 搜索。"
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -154,7 +200,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Nex-IC is a multimodal agentic model from Nex-AGI, built on DeepSeek-V4.1-Flash-1017 for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit...",
-      "description_zh": null
+      "description_zh": "Nex-IC 是 Nex-AGI 的多模式代理模型，基于 DeepSeek-V4.1-Flash-1017 构建，适用于半导体行业。它专为在长期工作流程中驱动电路模拟器和 EDA 工具而设计，支持模拟电路..."
     },
     {
       "id": "google/lyria-4",
@@ -245,7 +291,7 @@
         "text"
       ],
       "price_in": 0.034,
-      "price_out": 0.6,
+      "price_out": 0.75,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -268,8 +314,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.05,
-      "price_out": 0.15,
+      "price_in": 0.048,
+      "price_out": 0.19,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -713,8 +759,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 1.35,
-      "price_out": 6.75,
+      "price_in": 0.207,
+      "price_out": 8.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1442,55 +1488,6 @@
       "supports_reasoning": true,
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
       "description_zh": "Gemini 4 Carbon 是 Google 的前沿 Gemini 4 模型，用于编码、代理和复杂推理工作。它接受文本、图像、音频、视频和文件输入，支持长解码..."
-    },
-    {
-      "id": "thinkingmachines/inkling-2-small",
-      "name": "Inkling 2 Small",
-      "vendor": "Thinkingmachines",
-      "vendor_slug": "thinkingmachines",
-      "url": "https://openrouter.ai/thinkingmachines/inkling-2-small-20261107",
-      "created_at": "2026-11-09T22:04:07Z",
-      "context_length": 1048576,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.15,
-      "price_out": 0.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
-      "description_zh": "Inkling 2 Small 是 Thinking Machines Lab 的开放式多模式专家混合推理模型，共有 594B 个活动参数，其中包含 17B 个。这是第二个模型中的第一个模型......"
-    },
-    {
-      "id": "anthropic/claude-fable-5.2",
-      "name": "Claude Fable 5.2",
-      "vendor": "Anthropic",
-      "vendor_slug": "anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-fable-5.2-20261109",
-      "created_at": "2026-11-09T19:49:41Z",
-      "context_length": 1000000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 8,
-      "price_out": 40,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it completed otherwise-infeasible...",
-      "description_zh": "Claude Fable 5.2 是 Anthropic 最有能力的模型，适用于最苛刻的技术工作，在编码、推理和视觉方面比 Fable 5.1 有所进步。在预发布测试中，它完成了否则不可行的......"
     }
   ]
 }

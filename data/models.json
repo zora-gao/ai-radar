@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:19:49.116Z",
+  "generated_at": "2026-12-19T13:55:06.217Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -48,6 +48,31 @@
       "supports_reasoning": true,
       "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
       "description_zh": "INTELLECT-4 是来自 Prime Intellect 的 284B 参数混合专家模型（13B 活跃），经过 DeepSeek-V4-Flash-Base 的后训练，用于长期运行的代理工作。它被训练为递归语言模型：它通过编写......"
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "vendor": "Meta",
+      "vendor_slug": "meta",
+      "url": "https://openrouter.ai/meta/muse-glimmer-1.5-20261218",
+      "created_at": "2026-12-18T21:52:37Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.3,
+      "price_out": 1.2,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "description_zh": null
     },
     {
       "id": "~google/gemini-helium-latest",
@@ -290,8 +315,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.034,
-      "price_out": 0.75,
+      "price_in": 0.15,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -314,8 +339,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.048,
-      "price_out": 0.19,
+      "price_in": 0.05,
+      "price_out": 0.15,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -469,6 +494,31 @@
       ],
       "price_in": 0.02,
       "price_out": 0.15,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "description_zh": "Qwen4-35B-A3B是阿里巴巴Qwen团队的一个开放权重多模态模型，与Qwen4 Max基于相同的架构构建。它适用于编码、工具驱动的代理和长期运行的知识工作，并且..."
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "name": "Qwen4 35B A3B (batch)",
+      "vendor": "Qwen",
+      "vendor_slug": "qwen",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b-20261203",
+      "created_at": "2026-12-04T02:21:08Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.03,
+      "price_out": 0.18,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1434,60 +1484,6 @@
       "supports_reasoning": true,
       "description": "ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search's Lightning large model. It features Baidu Sparse Attention (BSA), a unique sparse attention mechanism developed by...",
       "description_zh": "ERNIE-Light-DT-1.0基于开源GLM模型，包含百度搜索Lightning大模型的研究成果。它具有百度稀疏注意力（BSA），这是一种由...开发的独特稀疏注意力机制。"
-    },
-    {
-      "id": "google/gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-4-carbon-20261110",
-      "created_at": "2026-11-10T16:07:51Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 4,
-      "price_out": 20,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
-      "description_zh": "Gemini 4 Carbon 是 Google 的前沿 Gemini 4 模型，用于编码、代理和复杂推理工作。它接受文本、图像、音频、视频和文件输入，支持长解码..."
-    },
-    {
-      "id": "google/gemini-4-carbon:batch",
-      "name": "Gemini 4 Carbon (batch)",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-4-carbon-20261110",
-      "created_at": "2026-11-10T16:07:51Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 2,
-      "price_out": 10,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
-      "description_zh": "Gemini 4 Carbon 是 Google 的前沿 Gemini 4 模型，用于编码、代理和复杂推理工作。它接受文本、图像、音频、视频和文件输入，支持长解码..."
     }
   ]
 }

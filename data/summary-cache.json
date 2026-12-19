@@ -206695,5 +206695,55 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video": {
+    "title_clean": "特朗普亚洲政策引发美国盟友风险",
+    "summary": "特朗普提出可能从韩国撤军并发表关于台湾地位的言论，引发美国亚洲盟友安全担忧。这一政策转向可能影响地区安全格局，对元宝产品经理了解地缘政治如何影响AI服务国际部署和用户需求变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition": {
+    "title_clean": "中国外长王毅警告无节制AI发展竞争",
+    "summary": "中国外长王毅警告无节制的人工智能发展和竞争，呼吁加强国际保障措施以应对该技术带来的风险。这对元宝产品经理有参考价值，因为监管政策变化可能影响AI产品的发展方向和合规要求。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion": {
+    "title_clean": "台湾将调查被美国制裁的芯片企业",
+    "summary": "台湾经济部表示将调查被美国列入贸易黑名单的AI芯片走私企业是否违反了当地法规。这一事件涉及AI芯片供应链安全，对元宝产品经理了解全球AI芯片贸易管制和供应链风险具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/wring": {
+    "title_clean": "Wring 2.0：Mac端AI内容隐私脱敏工具",
+    "summary": "Wring 2.0是一款Mac离线工具，可在用户将内容粘贴到AI前自动脱敏敏感信息，帮助保护用户隐私和数据安全。这款工具针对AI助手使用场景下的隐私痛点提供解决方案，对元宝产品经理在隐私保护功能设计上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

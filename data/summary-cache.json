@@ -206745,5 +206745,201 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/agentrail-2": {
+    "title_clean": "Agentrail：AI Agent用户分析评估网关",
+    "summary": "Agentrail是一款面向AI Agent用户的分析、评估与网关工具，提供性能分析、效果评估和网关功能，帮助产品经理了解AI Agent的使用数据与表现，为优化Agent产品提供决策依据。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/neural-canvas-3": {
+    "title_clean": "Neural Canvas：AI实时绘图对话工具",
+    "summary": "Neural Canvas是一款AI绘图工具，能够在对话过程中实时绘制图像，并允许用户实时调整和改变绘图内容。这种结合对话与视觉生成的交互方式，为AI助手产品提供了新的多模态交互思路，可能启发元宝在对话中集成实时视觉创作功能。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/australian-discounter-kmart-joins-hacked-brands-blaming-yotpo": {
+    "title_clean": "澳大利亚折扣零售商Kmart因Yotpo数据泄露事件受影响",
+    "summary": "澳大利亚大型折扣零售商Kmart成为受第三方服务提供商Yotpo网络黑客攻击影响的企业之一，导致数据泄露事件。这提醒产品经理需重视第三方服务安全风险，特别是涉及用户数据的合作伙伴选择与数据保护措施。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/8cFd_aFHp8Ua8U5XhSRBJg": {
+    "title_clean": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型",
+    "summary": "最新评估显示GPT-6.3 Astra刚刚及格，而GPT-6.2仅得31分，这份考卷对9个大模型进行了测试。这反映了AI模型评估标准的严格性，以及不同版本间性能的显著差异，对产品经理了解模型能力边界和评估方法有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse": {
+    "title_clean": "a16z明星投资人Martin Casado谈AI安全威胁",
+    "summary": "Andreessen Horowitz明星AI投资人Martin Casado表示，尽管他对AI有诸多担忧，但网络安全问题并不令他恐惧。这一观点对产品经理评估AI安全风险和产品方向具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania": {
+    "title_clean": "Amazon 计划投资 Vistra 核能项目支持 AI 电力需求",
+    "summary": "Amazon 计划投资 Vistra 公司在宾夕法尼亚州的核能项目，建设十二座小型下一代核反应堆，为其人工智能业务提供电力支持。这反映了大型科技公司为满足 AI 能耗需求而寻求清洁能源的趋势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/bl9rBaIbYBggIfrJZuyiyQ": {
+    "title_clean": "智源发布OCDDE：开源AI决策框架",
+    "summary": "智源研究院发布OCDDE开源决策框架，从传统的预测单结构转向更复杂的决策框架，为AI系统提供更全面的决策能力。这一框架可能对AI助手和Agent产品的决策机制设计有重要参考价值，特别是在复杂场景下的任务规划和执行方面。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/synopsys-marks-40-years-as-ai-reshapes-chip-design-video": {
+    "title_clean": "Synopsys：AI重塑芯片设计40周年",
+    "summary": "Synopsys庆祝成立40周年，CEO Sassine Ghazi回顾公司从芯片设计软件到支持复杂智能系统的演变，探讨AI如何改变芯片设计领域，对AI在硬件设计领域的应用有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence": {
+    "title_clean": "本周十大融资轮次：Databricks和Ramp领衔节前强劲融资",
+    "summary": "节前最后一周，多家初创公司宣布融资，其中四家获得超过10亿美元融资。Databricks和Ramp等公司领衔，反映了AI和金融科技领域的强劲投资势头，对元宝产品经理了解行业资本流向和潜在合作机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-open-interest-12-18-2026-video": {
+    "title_clean": "美光展望拖累华尔街涨势",
+    "summary": "美光科技业绩展望不佳导致股市上涨受阻，同时Nvidia在特朗普内阁中的分歧加深。耐克销售持续下滑，而达登餐饮则因与Uber达成交易而上涨。此外，私人信贷在2027年面临潜在风险。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
+    "title_clean": "Google 2026年回顾：面向智能体时代的研究突破",
+    "summary": "Google回顾2026年在智能体领域的研究进展，展示了如何改变人们工作、创作和解决问题的方式。这些突破可能对AI助手和智能体产品的发展方向提供重要参考，特别是关于如何提升AI系统的自主性和问题解决能力。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video": {
+    "title_clean": "AI芯片股历史性反弹：AI赛道加速发展",
+    "summary": "AI芯片股出现历史性反弹，表明AI产业正在加速发展。这一市场动向对元宝产品经理具有重要参考价值，反映了AI基础设施投资热潮持续，可能影响AI算力成本和模型训练效率，进而影响AI产品开发和部署策略。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/micron-outlook-underwhelms-after-ai-fueled-rally-video": {
+    "title_clean": "美光科技AI芯片销售预测不及预期",
+    "summary": "美光科技作为美国最大存储芯片制造商，其销售预测未能满足投资者高预期，反映出市场对AI芯片领域的高期待与实际表现之间的差距。这对元宝产品经理评估AI硬件市场趋势和供应链稳定性具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-scandal-a-major-wildcard-for-trump-huang-in-2027-video": {
+    "title_clean": "Nvidia高管丑闻：2027年特朗普与黄仁勋的政治变数",
+    "summary": "Nvidia CEO黄仁勋的丑闻正在华盛顿引发更多关注，特朗普政府高级官员对美国出口管制和持续调查提供不同说法。这一事件可能影响Nvidia的商业战略和政府关系，对AI芯片行业监管政策有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat": {
+    "title_clean": "Nvidia事件引发美国国会民主党人调查FBI和司法部",
+    "summary": "美国国会资深民主党人指控司法部和FBI对Nvidia CEO黄仁勋的婚外情事件可能带来的国家安全风险视而不见，已启动对这两个联邦机构的调查。此事件可能对科技公司高管行为规范及政府监管政策产生影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview": {
+    "title_clean": "Why This VC Plans His Exit Before He Even Invests：风投提前规划退出策略",
+    "summary": "Navigate Ventures采用独特投资策略，向企业软件初创公司投资100万至200万美元后，协助公司找到愿意收购其股份的增长型投资者，实现提前退出。这种模式为元宝产品经理提供了风投视角下的企业软件投资与退出策略参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:09:40.142Z",
+  "generated_at": "2026-12-19T21:05:25.857Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -72,7 +72,7 @@
       "supports_tools": true,
       "supports_reasoning": true,
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
-      "description_zh": null
+      "description_zh": "Muse Glimmer 1.5 是 Meta Superintelligence Labs 的 30B 密集、开放权重多模态模型，专为在单个消费者 GPU 上本地运行的代理和编码工作流程而构建。与...相比"
     },
     {
       "id": "~google/gemini-helium-latest",
@@ -315,8 +315,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.019,
-      "price_out": 0.095,
+      "price_in": 0.034,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

@@ -207276,5 +207276,128 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/rocky-2": {
+    "title_clean": "Rocky：AI代码审查工具",
+    "summary": "Rocky是一款允许用户使用自有模型进行AI代码审查的云服务工具，支持自定义模型和云端部署，为开发团队提供代码质量保障方案。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aureum-3": {
+    "title_clean": "Aureum：卫星对话与地球监测工具",
+    "summary": "Aureum是一款允许用户与卫星对话并实时监测地球事件的工具，通过卫星数据提供地球表面变化的实时信息，为产品经理探索AI在地理监测、环境追踪等垂直场景的应用提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hue-5": {
+    "title_clean": "Hue：AI Agent模拟测试工具",
+    "summary": "Hue是一款AI Agent模拟测试工具，允许开发者在模拟的Gmail、Slack等环境中测试AI代理的表现。产品经理可参考此工具评估AI Agent在实际应用场景中的表现，为元宝的Agent功能测试提供新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/folderklick": {
+    "title_clean": "FolderKlick：macOS文件快速定位工具",
+    "summary": "FolderKlick是一款macOS工具，允许用户点击Finder窗口后，保存对话框自动跳转到该位置，简化文件保存流程。这款工具解决了macOS用户频繁切换文件夹的痛点，提升文件操作效率，对元宝产品经理设计文件管理交互场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/circul": {
+    "title_clean": "Circul：日本垃圾收集日查询工具",
+    "summary": "Circul是一款覆盖日本1600多个城市的垃圾收集日查询工具，帮助用户准确获取所在地区的垃圾回收时间信息，解决日常生活中垃圾分类和投放的痛点。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/awake-6": {
+    "title_clean": "Awake：Mac系统唤醒工具",
+    "summary": "Awake是一款Mac系统工具，帮助用户在需要时保持电脑不进入睡眠状态，适用于需要长时间运行的系统任务或应用程序场景。产品经理可参考此类工具如何解决用户在特定工作场景下的系统控制需求，为元宝增加系统级控制功能提供思路。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-20/walmart-heiress-speaks-out-about-her-fears-for-humanity": {
+    "title_clean": "沃尔玛女继承人警告AI发展速度过快",
+    "summary": "沃尔玛公司创始人的继承人Christy Walton对当前人工智能领域的巨额投资速度表示担忧，认为这项技术最终会对人类造成伤害。这一观点反映了社会对AI发展潜在风险的担忧，对产品经理评估AI产品伦理边界和社会责任具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout": {
+    "title_clean": "华尔街中国股票投资遭遇20%市场暴跌后受挫",
+    "summary": "华尔街持续押注中国股市复苏，但中国股市表现持续令人失望，导致20%的市场暴跌后投资策略受挫。这对元宝产品经理了解国际资本对中国AI及相关科技股的态度变化有参考价值，可能影响产品国际化策略和投资者预期管理。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/bumble-taps-300-million-private-credit-loan-for-take-private": {
+    "title_clean": "Bumble：婚恋应用获3亿美元私有化贷款",
+    "summary": "Bumble婚恋应用获得3亿美元私人信贷贷款，支持由Ithaca Holdings发起的私有化收购。这反映了婚恋赛道的资本动向，对元宝产品经理了解社交类AI应用的商业模式和资本策略有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/jd-sports-ceo-on-shopping-trends-retail-outlook-video": {
+    "title_clean": "JD Sports CEO谈购物趋势与零售前景",
+    "summary": "JD Sports首席执行官Régis Schultz与彭博社Romaine Bostick对话，讨论消费者假日季购买的品牌、购物方式变化以及公司如何调整策略应对市场变化。对元宝产品经理了解零售行业消费趋势和购物行为变化有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

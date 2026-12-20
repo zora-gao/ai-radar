@@ -207462,5 +207462,67 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/tarry": {
+    "title_clean": "Tarry：本地AI个人助手",
+    "summary": "Tarry是一款在用户个人电脑上运行AI的本地化个人助手，强调数据隐私与本地计算能力，为AI助手产品提供了隐私保护与本地化部署的参考方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/inXWC9rI4JsIuul5FHemDw": {
+    "title_clean": "美国加码EDA管制，国产光子仿真引擎宣布开源",
+    "summary": "美国近期加强对EDA工具的管制，国产光子仿真引擎随即宣布开源。这一事件反映了在技术封锁背景下，国内开源替代方案的加速发展，对AI产品经理评估技术自主可控和开源生态建设具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/wYTlv1W0D13kzCMpZO6QMQ": {
+    "title_clean": "ROAM-Bench：具身空间智能评测基准",
+    "summary": "ROAM-Bench是一个针对具身空间智能的评测基准，研究发现在空间理解任务中，模型可能答对问题但未能全面感知环境，或能观察全部却无法正确回答，揭示了当前AI在空间认知方面的局限性，为具身智能产品开发提供重要参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": {
+    "title_clean": "蒂莫西·查拉梅在SNL呼吁AI监管",
+    "summary": "演员蒂莫西·查拉梅在《周六夜现场》表演中呼吁AI行业建立监管机制，反映了公众对AI安全与伦理的担忧，这对产品经理思考AI产品边界与社会责任有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": {
+    "title_clean": "美国参议院通过新芯片出口管制法案",
+    "summary": "美国参议院通过新的芯片出口管制法案，该法案将限制向特定国家出口先进芯片技术。众议院可能于周一审议此法案。这一政策变化可能影响全球AI芯片供应链，对元宝等AI产品的硬件获取和成本构成潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

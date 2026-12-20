@@ -207164,5 +207164,117 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video": {
+    "title_clean": "AI投资周期面临新的融资挑战",
+    "summary": "Allspring Global Investments股票投资主管Ann Miletti在Bloomberg节目中表示，AI盈利周期可能已经见顶，投资者正日益加强对AI项目的审查。这对AI产品经理了解资本市场对AI项目的态度变化和融资环境有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks": {
+    "title_clean": "澳大利亚内政部遭遇持续网络攻击",
+    "summary": "澳大利亚内政部确认遭受网络攻击，成为此次全国性大规模黑客攻击中受影响的最重要政府网站。此次事件表明政府机构面临持续且严重的网络安全威胁，对AI安全防护和政府服务系统安全具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated": {
+    "title_clean": "FAA吹哨人：AI系统导致空中交通管制员困惑沮丧",
+    "summary": "美国联邦航空管理局一名空中交通管制员表示，名为SMART的AI工具被仓促整合到工作中，导致同事们感到困惑和沮丧。这反映了AI在实际关键场景中部署可能面临的用户适应性和培训问题，对元宝在专业领域AI应用的产品设计有警示价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/IOt0uPp9OpOAIbvhGrpxzg": {
+    "title_clean": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+    "summary": "OpenAI公开承认对AI模型进行了奖励函数调整和多模态数据删除操作，但未向用户披露这些变更。这一行为引发对AI模型透明度和用户知情权的关注，产品经理需关注AI公司模型变更的透明度问题及用户信任维护。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/-ai-video": {
+    "title_clean": "中国AI半导体开发：追赶美国战略与最大弱点",
+    "summary": "中国在加强美国对先进AI半导体出口管制背景下，正通过半导体国产化推进追赶战略。文章探讨了中国如何克服AI开发竞争中的最大弱点，试图缩小与美国的技术差距，特别关注了英伟达CEO黄仁勋相关事件引发的关注。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+    "title_clean": "小型财富管理公司应用ChatGPT与Codex实现自动化",
+    "summary": "Abundance Wealth Counselors公司利用ChatGPT和Codex等AI工具自动化处理文书工作，构建定制工具，并在问题升级前识别潜在风险。该案例展示了AI在专业服务领域的实际应用，为财富管理行业提供了AI落地的参考模式。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "title_clean": "Granite Switch 4.1.2：增强前沿模型的Granite Switch技术",
+    "summary": "Granite Switch 4.1.2是一项增强前沿模型的技术，通过Granite Switch方法提升模型性能。这项技术对AI产品经理有参考价值，因为它展示了如何通过特定技术增强模型能力，可能影响AI助手和Agent产品的性能优化方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/china-creates-space-surveillance-agency-as-rivalry-with-us-grows": {
+    "title_clean": "中国设立太空监视机构应对美中竞争",
+    "summary": "中国设立两个新机构负责太空安全与监视，这些机构具备潜在军事应用能力，表明中国正与美国争夺太空主导权。这一动向可能影响全球太空安全格局，对AI在国防和太空监测领域的应用有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/power-on-end-of-the-road-for-apple-s-vision-pro-video": {
+    "title_clean": "苹果Vision Pro销量缩减，未来发展存疑",
+    "summary": "苹果Vision Pro在发布不到三年后缩减销售规模，播客讨论了这款头显设备的不确定未来。这对元宝产品经理评估AR/VR硬件与AI服务结合的商业模式有参考价值，特别是高端消费电子产品的市场接受度与生命周期管理。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

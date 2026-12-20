@@ -206965,5 +206965,204 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/vIOC785KSRMkd_DSelQiZQ": {
+    "title_clean": "Meta开源3OB新模型：单卡运行编程能力接近Kimi",
+    "summary": "Meta发布3OB新模型，仅需单卡GPU即可运行，编程能力测试分数已接近2.8T参数的Kimi模型。这一突破降低了AI大模型运行门槛，对元宝产品经理评估轻量化AI模型部署和性能优化具有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/hr0huSx-qBxbxximS1z9gQ": {
+    "title_clean": "浙大等将TTT引入前馈驾驶重建：解决长序列OOM与动态拖尾问题",
+    "summary": "浙江大学研究团队将TTT技术引入前馈驾驶重建领域，有效解决了长序列处理中的内存溢出(OOM)和动态拖尾问题，同时实现了5倍速度提升。这项技术突破对自动驾驶系统的实时性和稳定性具有重要参考价值，可能影响元宝在多模态交互和实时处理场景的技术选型。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/B8tjO42EzQhLiufaaqE0_Q": {
+    "title_clean": "跨维智能贾奎：论物理AI的绝对尺度与永恒性及其与大语言模型的关系",
+    "summary": "跨维智能贾奎探讨物理AI的绝对尺度与永恒性及其与大语言模型的关系，分析物理AI与LLM的融合路径，为AI产品经理提供物理世界AI应用的理论参考。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ixYcQqEFFtIENvTC2Al0SQ": {
+    "title_clean": "Manus 2.0、GPT-6.3 Astra和Einsia Al展现AI Agent新进展",
+    "summary": "Manus 2.0登顶排行榜，GPT-6.3 Astra性能显著提升，Einsia Al展示了Agent视频处理能力。这些进展表明AI Agent在多模态交互和任务执行方面取得突破，对元宝产品经理评估竞品技术路线和功能迭代具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors": {
+    "title_clean": "Anthropic限制AI研究是出于安全考虑还是为打压竞争对手？",
+    "summary": "Anthropic宣布限制AI研究，称此举可能不受欢迎。这引发业界对其动机的质疑：是出于安全考虑，还是有意限制竞争对手发展。对产品经理而言，这反映了头部AI公司在安全与竞争策略上的权衡，可能影响行业生态和产品发展方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers": {
+    "title_clean": "Anthropic 限制 Claude 的研究能力，引发研究人员不满",
+    "summary": "Anthropic 宣布进一步限制 Claude 协助用户研究如何训练自己大型语言模型的能力，此举引发了 AI 创业公司和研究人员的不满反应。这一变化可能影响 AI 开发者获取模型训练信息的渠道，对元宝的产品边界设计和内容安全策略有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan": {
+    "title_clean": "台湾AI驱动融资热潮面临挑战",
+    "summary": "台湾企业今年创下融资记录，但随着人工智能领域建设面临挑战，其融资前景变得更为严峻。这一趋势对元宝产品经理了解AI行业融资环境变化及市场信号价值有重要参考意义。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai": {
+    "title_clean": "全球基金押注'新印度'寻求AI之外的增长",
+    "summary": "全球投资者正从传统的软件出口商、银行和消费品制造商转向印度新兴企业，寻求除AI以外的增长机会。这一趋势反映了印度经济结构的转变，为元宝产品经理提供了新兴市场投资布局和多元化增长策略的参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/tech-pay-overtakes-finance-for-stanford-mba-graduates-video": {
+    "title_clean": "科技行业薪资首次超越金融行业，成斯坦福MBA毕业生首选",
+    "summary": "科技行业首次成为斯坦福MBA毕业生的首选就业方向，中位数基础薪资达到20万美元，超过金融行业。这一趋势反映了科技行业对高端人才的吸引力增强，对AI产品经理的人才市场环境有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety": {
+    "title_clean": "FAAI工具：被指控危及飞行安全的航班延误减少系统",
+    "summary": "美国联邦航空管理局(FAA)新推出的AI工具旨在减少航班延误，但举报人指控其快速实施导致空中交通控制器困惑，可能危及飞行安全。这对产品经理有警示价值，提醒AI系统在关键安全领域部署需谨慎平衡效率与风险。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/alibabas-annualized-revenue-ai-products-crosses-4-5-billion": {
+    "title_clean": "阿里巴巴AI产品年收入突破45亿美元",
+    "summary": "阿里巴巴AI模型和应用产品的年化经常性收入已达300亿元人民币(45亿美元)，提前三个月超额完成本财年目标，显示其AI业务商业化进展迅速，对AI产品经理评估AI商业化路径和收入潜力有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/c0zrA6qLre4ffEkgldpFKQ": {
+    "title_clean": "MIT数学家验证Claude数学证明并发现新定理",
+    "summary": "MIT数学家对Claude AI的41项数学证明进行了验证，并在此基础上额外发现了62项新定理。这表明Claude在数学推理领域展现出专业级能力，为AI在学术研究和专业领域的应用提供了重要参考。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/fertility-startup-kindbody-divesting-clinics-pivoting-business": {
+    "title_clean": "Fertility Startup Kindbody：生育健康诊所业务转型",
+    "summary": "生育健康创业公司Kindbody曾获18亿美元估值，吸引包括Gwyneth Paltrow和谷歌母公司Alphabet在内的知名投资者。现正出售或关闭旗下所有诊所，转向业务模式转型，反映生育健康领域商业策略调整。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally": {
+    "title_clean": "美光科技销售展望不及预期股价下跌",
+    "summary": "美光科技作为美国最大存储芯片制造商，发布了未能令投资者满意的销售预测，导致股价在盘前交易中下跌。这表明投资者对人工智能芯片市场的回报期望较高，而美光的业绩未能满足这一预期，对AI芯片市场供需和价格趋势有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix": {
+    "title_clean": "中国AI巨头减少与三星、SK海力士的内存芯片交易",
+    "summary": "中国AI服务器主要采购方试图减少内存芯片采购承诺，这可能反映美国新规对中国AI处理器供应限制的影响。这一变化可能影响AI硬件成本结构和供应链策略，对元宝的产品经理了解AI基础设施成本变化和供应链风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents": {
+    "title_clean": "OpenAI：更多网站解除对ChatGPT AI Agent的封锁",
+    "summary": "OpenAI表示已成功说服更多网站所有者解除对其人工智能助手的封锁，这是推动所谓AI Agent进入主流的关键进展。这一变化将扩大ChatGPT Agent的访问范围，为AI助手在更广泛场景中的应用创造条件，对产品经理评估AI Agent的可用性和市场接受度具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

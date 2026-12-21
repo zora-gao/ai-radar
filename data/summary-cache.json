@@ -207524,5 +207524,153 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/india-s-68-billion-m-a-boom-fuels-bright-deals-outlook-for-2027": {
+    "title_clean": "印度680亿美元并购热潮推动2027年交易前景",
+    "summary": "印度企业和私募股权基金加速资本部署，包括史上最大的海外收购之一，2027年并购市场前景看好。这一趋势可能影响AI服务在印度市场的商业机会和投资环境，对元宝产品经理评估新兴市场扩张策略有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/washingtons-china-crackdown-throws-asian-data-centers-chaos": {
+    "title_clean": "美国对中国数据中心的打击引发亚洲数据中心混乱",
+    "summary": "美国对中国数据中心的打击措施导致亚洲数据中心陷入混乱，这可能影响全球数据流动和AI服务基础设施。产品经理需关注地缘政治对AI服务部署和全球数据合规的影响，评估供应链风险和区域化部署策略。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/australia-s-home-affairs-unit-hacked-in-wave-of-attacks-video": {
+    "title_clean": "澳大利亚内政部遭遇大规模网络攻击",
+    "summary": "澳大利亚内政部确认遭受网络攻击，成为该国近期大规模黑客攻击中受影响的最重要政府网站。这一事件反映了政府机构面临的网络安全威胁加剧，对AI助手在数据安全和隐私保护方面的功能设计具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation": {
+    "title_clean": "新加坡加强对Megaspeed调查：涉嫌违规转移英伟达芯片",
+    "summary": "新加坡正对Megaspeed International展开新一轮调查，该公司被指控参与将受限制的英伟达芯片转移至中国的网络。这一调查反映了AI芯片供应链管控趋严，对元宝等AI产品经理了解芯片供应链风险和合规要求有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": {
+    "title_clean": "印度占星应用下载量超越约会应用，AI助推增长",
+    "summary": "印度占星应用1月至11月下载量同比增长超100%，而约会应用下降15%。AI技术助推占星应用在印度市场快速增长，反映了用户对个性化预测和娱乐服务的需求变化，为AI在垂直场景的应用提供参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand": {
+    "title_clean": "韩国AI芯片出口持续增长",
+    "summary": "韩国12月初出口持续强劲增长，全球对人工智能芯片的需求推动了半导体出货量增加，表明贸易繁荣迹象明显。这对元宝产品经理了解AI硬件市场趋势和供应链动态有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/2027-end-software-stock-slump": {
+    "title_clean": "2027年软件股低迷将持续：AI发展未带来预期提振",
+    "summary": "文章预测2027年软件行业将继续面临低迷，即使在AI技术发展的背景下，行业增长仍不及预期。这反映了AI商业化进程可能面临挑战，对元宝产品经理评估AI产品商业化路径和用户付费意愿有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/pRFC90kTL4ASgNzHLGHvgQ": {
+    "title_clean": "NeurlPS2026：AI思维链熵定位方法研究",
+    "summary": "NeurIPS 2026研究提出不再一刀切压缩思维链，而是通过熵定位思维转折点，优化AI推理过程。这项研究对提升AI助手推理效率和准确性有重要参考价值，产品经理可关注此类技术如何应用于实际产品中改善思维链处理。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": {
+    "title_clean": "《沙丘》导演表示电影中未使用AI技术",
+    "summary": "《沙丘》导演明确表示电影中未使用AI技术，并强调如果AI取代人类创造力，将是一个问题。这反映了创意行业对AI应用的谨慎态度，对元宝产品经理了解AI在创意领域的边界和用户接受度有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti": {
+    "title_clean": "黑客声称窃取意大利知名律师事务所Chiomenti数据",
+    "summary": "黑客组织声称已从Chiomenti这家参与意大利重大企业交易的知名律师事务所窃取机密文件。此事件对AI产品经理的参考价值在于提醒企业数据安全风险，特别是处理敏感法律信息的服务场景中，AI助手需强化数据保护机制。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video": {
+    "title_clean": "Kroll CEO：谈应对AI网络攻击风险",
+    "summary": "Kroll CEO Jake Silverman指出网络威胁频率和规模正在增加，AI使攻击更容易执行。这反映了公司在网络安全方面的投资不足，对AI产品经理了解安全风险和防护策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/saudi-e-commerce-firm-eyes-ipo-despite-war-and-regulatory-shifts": {
+    "title_clean": "沙特电商平台Salla计划在利雅得IPO",
+    "summary": "沙特电商平台Salla计划在利雅得进行首次公开募股，时间最早可能在明年。尽管面临地区战争和监管变化带来的不确定性，该公司仍准备推进IPO进程。这一动态对元宝产品经理了解中东电商市场环境和企业融资策略有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

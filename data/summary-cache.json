@@ -207796,5 +207796,68 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/cape-2": {
+    "title_clean": "Cape：人机协作设计画布工具",
+    "summary": "Cape是一款可视化协作工具，允许AI代理与人类用户共同在画布上进行设计工作，为AI辅助创意协作提供了新场景，对元宝在多模态交互和AI Agent协作功能开发具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/lomra": {
+    "title_clean": "Lomra：本地优先的AI画布工具",
+    "summary": "Lomra是一款本地优先的AI画布工具，专注于图像、视频和3D工作流程。它为创意专业人士提供在本地设备上处理多媒体内容的AI能力，减少云端依赖，提高数据安全性和处理速度，对元宝在本地AI应用和多模态处理方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/whatsup": {
+    "title_clean": "WhatsUp：Mac系统AI资源监控工具",
+    "summary": "WhatsUp是一款针对Mac系统的AI资源监控工具，帮助用户识别导致设备发热的AI代理程序。产品经理可参考其轻量级系统级监控方案，为元宝开发资源管理功能提供思路，特别是针对AI应用占用系统资源的场景优化。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/year-of-travel": {
+    "title_clean": "Year of Travel：旅行足迹可视化工具",
+    "summary": "一款将用户全年旅行数据绘制在地球仪上的可视化工具，帮助用户直观展示和回顾自己的旅行足迹。产品经理可参考其数据可视化方式，为元宝增加旅行记录与展示功能，增强用户互动体验。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/screpy": {
+    "title_clean": "SEO MCP by Screpy：SEO数据对话工具",
+    "summary": "Screpy推出SEO MCP工具，允许用户在ChatGPT、Claude、Cursor和Codex中直接对话SEO数据，帮助产品经理了解AI如何整合专业领域数据与通用AI助手，为元宝在垂直领域数据接入方面提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

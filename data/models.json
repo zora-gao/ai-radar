@@ -1,8 +1,83 @@
 {
-  "generated_at": "2026-12-21T11:31:29.795Z",
+  "generated_at": "2026-12-21T20:42:51.947Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "vendor_slug": "anthropic",
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.6-20261221",
+      "created_at": "2026-12-21T18:22:39Z",
+      "context_length": 1000000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 4,
+      "price_out": 20,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "description_zh": "Claude Opus 5.6 是 Anthropic 的旗舰模型，适用于要求较高的推理、编码和长期代理工作，以相同的价格接替了 Claude Opus 5.5。 Anthropic 报告编码方面出现了巨大飞跃，..."
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "vendor_slug": "anthropic",
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6-20261221",
+      "created_at": "2026-12-21T18:22:38Z",
+      "context_length": 1000000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 2,
+      "price_out": 10,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "description_zh": "Claude Sonnet 5.6 是 Anthropic 的 Sonnet 级模型，适用于大容量编码、代理和日常知识工作，以相同的代币价格继承了 Claude Sonnet 5.5。人类报告称它更加聪明......"
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "vendor": "Subquadratic",
+      "vendor_slug": "subquadratic",
+      "url": "https://openrouter.ai/subquadratic/subq-savant-1.5-20261221",
+      "created_at": "2026-12-21T16:14:37Z",
+      "context_length": 4194304,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.05,
+      "price_out": 0.25,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+      "description_zh": "SubQ Savant 1.5 是 Subquadratic 的长上下文推理模型。它可以跟踪代码库中的依赖关系，回答有关大型文档集合的问题，并通过多个步骤调用工具来..."
+    },
     {
       "id": "prime-intellect/intellect-4",
       "name": "INTELLECT-4",
@@ -340,7 +415,7 @@
         "text"
       ],
       "price_in": 0.045,
-      "price_out": 0.191,
+      "price_out": 0.196,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -811,6 +886,31 @@
       ],
       "price_in": 0.23,
       "price_out": 8.991,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "description_zh": "此型号始终重定向到 Kimi Pro 系列中的最新型号。"
+    },
+    {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "Kimi Pro Latest (TEE)",
+      "vendor": "Moonshot AI",
+      "vendor_slug": "moonshotai",
+      "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+      "created_at": "2026-11-30T14:10:03Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 4,
+      "price_out": 20,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1384,106 +1484,6 @@
       "supports_reasoning": true,
       "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
       "description_zh": "Ling 3.2 Flash是inclusionAI的混合推理模型，它接受文本和图像输入，具有1M令牌上下文窗口，每个请求最多200张图像。思考可以..."
-    },
-    {
-      "id": "google/gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-4-hydrogen-20261112",
-      "created_at": "2026-11-12T18:01:00Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1.5,
-      "price_out": 7.5,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than...",
-      "description_zh": "Gemini 4 Hydrogen 是 Google Gemini 4 系列的高效主力模型，专为高吞吐量代理工作流程、编码和多模型路由而构建，成本和延迟比..."
-    },
-    {
-      "id": "google/gemini-4-hydrogen:batch",
-      "name": "Gemini 4 Hydrogen (batch)",
-      "vendor": "Google",
-      "vendor_slug": "google",
-      "url": "https://openrouter.ai/google/gemini-4-hydrogen-20261112",
-      "created_at": "2026-11-12T18:01:00Z",
-      "context_length": 1048576,
-      "modality": "text+image+file+audio+video->text",
-      "input_modalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.75,
-      "price_out": 3.75,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower cost and latency than...",
-      "description_zh": "Gemini 4 Hydrogen 是 Google Gemini 4 系列的高效主力模型，专为高吞吐量代理工作流程、编码和多模型路由而构建，成本和延迟比..."
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview",
-      "name": "ERNIE-5.5-Flash-Preview",
-      "vendor": "Baidu",
-      "vendor_slug": "baidu",
-      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110",
-      "created_at": "2026-11-10T17:58:53Z",
-      "context_length": 1024000,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.28,
-      "price_out": 1.13,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
-      "description_zh": "ERNIE 5.5 Flash Preview是ERNIE家族中最新的基础模型，在编码、代理能力、知识工作和深度研究方面进行了全面改进。它总共有2800亿..."
-    },
-    {
-      "id": "baidu/ernie-light-dt-1.0-intl",
-      "name": "ERNIE-Light-DT-1.0",
-      "vendor": "Baidu",
-      "vendor_slug": "baidu",
-      "url": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl-20261110",
-      "created_at": "2026-11-10T17:21:00Z",
-      "context_length": 1024000,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1.13,
-      "price_out": 3.94,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "ERNIE-Light-DT-1.0 is based on open-source GLM models and includes research findings from Baidu Search's Lightning large model. It features Baidu Sparse Attention (BSA), a unique sparse attention mechanism developed by...",
-      "description_zh": "ERNIE-Light-DT-1.0基于开源GLM模型，包含百度搜索Lightning大模型的研究成果。它具有百度稀疏注意力（BSA），这是一种由...开发的独特稀疏注意力机制。"
     }
   ]
 }

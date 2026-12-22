@@ -1,8 +1,31 @@
 {
-  "generated_at": "2026-12-21T20:42:51.947Z",
+  "generated_at": "2026-12-22T03:03:41.597Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "vendor": "OpenAI",
+      "vendor_slug": "openai",
+      "url": "https://openrouter.ai/openai/gpt-6.2-cyber-20261221",
+      "created_at": "2026-12-21T21:25:42Z",
+      "context_length": 1050000,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 40,
+      "price_out": 200,
+      "is_free": false,
+      "supports_tools": false,
+      "supports_reasoning": true,
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+      "description_zh": null
+    },
     {
       "id": "anthropic/claude-opus-5.6",
       "name": "Claude Opus 5.6",
@@ -391,7 +414,7 @@
         "text"
       ],
       "price_in": 0.034,
-      "price_out": 0.6,
+      "price_out": 0.46,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -759,8 +782,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.5,
-      "price_out": 1.5,
+      "price_in": 0.45,
+      "price_out": 1.35,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1460,30 +1483,6 @@
       "supports_reasoning": true,
       "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default....",
       "description_zh": "Qwen4 Max是阿里巴巴Qwen4系列的旗舰机型。它接受文本、图像和视频输入并返回文本，默认情况下启用 1M 令牌上下文窗口和推理......"
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "name": "Ling 3.2 Flash",
-      "vendor": "Inclusionai",
-      "vendor_slug": "inclusionai",
-      "url": "https://openrouter.ai/inclusionai/ling-3.2-flash-20261113",
-      "created_at": "2026-11-13T17:45:58Z",
-      "context_length": 262144,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.3,
-      "price_out": 0.9,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-      "description_zh": "Ling 3.2 Flash是inclusionAI的混合推理模型，它接受文本和图像输入，具有1M令牌上下文窗口，每个请求最多200张图像。思考可以..."
     }
   ]
 }

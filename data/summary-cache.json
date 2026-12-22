@@ -207859,5 +207859,260 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/agentweb-3": {
+    "title_clean": "AgentWeb：跨登录网页的代理执行层",
+    "summary": "AgentWeb是一个为AI代理提供跨登录网页操作能力的平台，允许代理在用户已登录的网页上执行自动化任务。这为元宝产品经理提供了关于AI代理如何处理多网站身份验证和自动化操作的重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/add-to-sheets": {
+    "title_clean": "Add to Sheets for Chrome：Chrome浏览器保存到Google Sheets工具",
+    "summary": "这是一款Chrome浏览器扩展程序，允许用户在不切换标签页的情况下直接将内容保存到Google Sheets。对于元宝产品经理而言，这类跨平台数据整合工具展示了如何简化用户在多应用间的信息流转，值得参考其轻量级集成方案。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/readwise": {
+    "title_clean": "Readwise Books：电子书阅读与管理工具",
+    "summary": "Readwise Books是一款集购买、阅读和追踪功能于一体的电子书管理平台，为用户提供统一的图书管理体验。该工具对元宝产品经理有参考价值，可作为AI助手整合图书服务场景的竞品参考，启发多模态交互与知识管理功能设计。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/elyx-2": {
+    "title_clean": "Elyx：AI驱动的代码设计工具",
+    "summary": "Elyx是一款允许开发者在代码仓库中直接进行设计的工具，支持手动操作或通过AI代理辅助完成设计任务。这款工具将设计工作直接集成到开发环境中，为产品经理提供了AI辅助开发工具的新思路，特别是在提升开发效率和简化设计流程方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/yRXel7It6jQtlsOPy1PgGQ": {
+    "title_clean": "AI Agent 对抗量子计算机实验失败",
+    "summary": "AI Agent在与量子真机的对抗实验中遭遇失败，展示了当前AI系统在面对量子计算技术时的局限性。这一结果对AI产品经理具有重要参考价值，提示在AI系统设计中需考虑量子计算等新兴技术可能带来的挑战与机遇。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/openwaka": {
+    "title_clean": "OpenWaka：开源团队AI员工助手",
+    "summary": "OpenWaka是一款开源AI助手，可作为整个团队的AI员工使用，能够协助团队完成各类任务。这款产品对元宝产品经理有参考价值，因为它展示了AI助手在企业级团队协作场景中的应用模式，可能启发元宝在团队协作功能上的产品方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2": {
+    "title_clean": "Moonshot：发布专注速度与性价比的AI模型",
+    "summary": "中国AI公司Moonshot发布新款flash人工智能模型，这是在美国进一步限制中国AI发展后，该公司首次发布的新模型。该模型专注于提升速度和降低成本，反映了在技术限制环境下中国AI企业的产品策略调整。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/AiPiGahfMTjYkMSe0NyxoA": {
+    "title_clean": "Humanoid World：全身控制任务模拟平台",
+    "summary": "Humanoid World提供50个照片般逼真的场景和100个全身控制任务，可能是用于训练AI机器人的模拟平台。这对元宝产品经理在多模态交互和AI Agent能力开发方面有参考价值，特别是在模拟真实环境下的复杂任务处理。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+    "title_clean": "OpenAI：面向网络安全专家放宽模型限制",
+    "summary": "OpenAI针对企业投诉发布新的网络安全模型，帮助防御者更快修补系统漏洞。这反映了AI在专业安全领域的应用拓展，对元宝在垂直场景下的AI能力部署具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
+    "title_clean": "微软CEO抨击AI实验室制造网络安全危机并从中获利",
+    "summary": "微软CEO纳德拉在个人博客上发文批评AI实验室不仅制造了网络安全危机，还从中获利。这反映了AI发展中的伦理与责任问题，对产品经理评估AI产品安全风险和商业模式有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+    "title_clean": "Google删除AI搜索流量下降博客文章，称系编辑失误",
+    "summary": "Google承认删除了一篇关于AI搜索导致流量下降的博客文章，表示该文章表述过于宽泛，未能反映搜索团队的官方指导。这一事件揭示了AI搜索对传统搜索流量可能产生的影响，以及大型科技公司内部对AI产品影响的谨慎态度。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/openai-expands-in-manhattan-with-new-downtown-office-lease": {
+    "title_clean": "OpenAI在曼哈顿扩展业务：租用下城区新办公室",
+    "summary": "OpenAI正在扩展其在纽约的业务，租用了位于翠贝卡地标建筑AT&T Long Lines Building的多个楼层。这表明OpenAI正在加强其在美国东海岸的存在，可能为区域业务扩张和人才招聘做准备，对元宝产品经理了解AI巨头的地域战略布局有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/citi-targets-s-p-500-at-8-300-video": {
+    "title_clean": "花旗预测标普500指数2027年将达8300点",
+    "summary": "花旗银行预测标普500指数在2027年将达到8300点，押注成长股反弹。美国股票策略师斯科特·克罗纳特在彭博电视节目中解释了这一预测背后的原因，特别提到了半导体行业的前景。",
+    "score": 35,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+    "title_clean": "Google发布70条Gemini及AI功能实用提示与提示词",
+    "summary": "Google分享了2026年70条最实用的AI提示与提示词，涵盖Gemini、Gemini Notebook、搜索AI模式、Google Photos等多个产品，为优化AI交互体验提供参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
+    "title_clean": "AI Agent Instinct：集成亚马逊购物但需通过Alexa结算",
+    "summary": "AI Agent Instinct与亚马逊合作推出代理购物功能，用户可通过Instinct浏览亚马逊商品，但结算环节仍需通过Alexa完成。这展示了AI助手在电商场景中的应用尝试，同时反映了亚马逊对AI代理购物结算环节的控制策略。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors": {
+    "title_clean": "X-Energy：核能供应商为亚马逊AI供电",
+    "summary": "X-Energy与亚马逊达成协议，将在宾夕法尼亚州Vistra公司站点建设12个核反应堆，为亚马逊的AI设施提供电力。这反映了大型科技公司对清洁能源的持续需求，以及AI基础设施的能源挑战。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping": {
+    "title_clean": "Amazon与AI代理初创公司Instinct合作：允许AI代理在亚马逊购物",
+    "summary": "Amazon首次与外部AI代理公司合作，允许Instinct用户通过AI代理在亚马逊购物。这标志着亚马逊从封闭生态向开放AI代理购物迈出的重要一步，对AI代理商业化和服务场景拓展具有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/ma/ai-startup-acquisitions-size-deal-volume-data-2026": {
+    "title_clean": "Crunchbase数据：AI领域初创企业获融资规模显著增长",
+    "summary": "Crunchbase数据显示，投资者对热门初创企业的投资意愿增强，特别是在AI领域，融资规模明显扩大。这一趋势表明AI赛道资本热度持续上升，对元宝产品经理评估AI市场投资方向和竞争格局具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video": {
+    "title_clean": "美国通过先进AI芯片出口控制新法案",
+    "summary": "美国参议院通过先进AI芯片和设备的出口控制新立法，旨在限制中国获取相关技术，此前NVIDIA首席执行官相关争议引发关注。这一政策变化可能影响全球AI芯片供应链和市场竞争格局，对元宝产品经理评估国际市场风险和供应链策略具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "AI搜索"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls": {
+    "title_clean": "美国参议院通过新法案收紧AI芯片出口管制",
+    "summary": "美国参议院通过新立法，加强对先进AI芯片和芯片制造工具的出口管制，旨在限制中国获取关键技术。这一政策变化可能影响全球AI芯片供应链和AI产品开发成本，对元宝等AI产品的硬件供应链和国际化战略有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:03:41.597Z",
+  "generated_at": "2026-12-22T11:01:14.029Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -24,7 +24,7 @@
       "supports_tools": false,
       "supports_reasoning": true,
       "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
-      "description_zh": null
+      "description_zh": "GPT-6.2 Cyber​​是OpenAI用于授权安全研究的推理模型。它可以帮助维护人员审查代码、编写补丁并验证修复是否解决了报告的漏洞。访问权限有限..."
     },
     {
       "id": "anthropic/claude-opus-5.6",
@@ -438,7 +438,7 @@
         "text"
       ],
       "price_in": 0.045,
-      "price_out": 0.196,
+      "price_out": 0.194,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -782,8 +782,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.45,
-      "price_out": 1.35,
+      "price_in": 0.474,
+      "price_out": 1.439,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

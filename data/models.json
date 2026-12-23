@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:06:09.448Z",
+  "generated_at": "2026-12-23T22:36:10.036Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -463,8 +463,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.02,
-      "price_out": 0.1,
+      "price_in": 0.01,
+      "price_out": 0.12,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -488,7 +488,7 @@
         "text"
       ],
       "price_in": 0.024,
-      "price_out": 0.091,
+      "price_out": 0.088,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -511,8 +511,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.55,
-      "price_out": 1.4,
+      "price_in": 0.21,
+      "price_out": 1.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -857,8 +857,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.413,
-      "price_out": 1.239,
+      "price_in": 0.485,
+      "price_out": 1.466,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1176,8 +1176,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.06,
-      "price_out": 0.24,
+      "price_in": 0.025,
+      "price_out": 0.099,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

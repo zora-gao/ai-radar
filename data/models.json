@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:40:03.870Z",
+  "generated_at": "2026-12-23T00:11:25.185Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -52,6 +52,31 @@
       "description_zh": "Claude Opus 5.6 是 Anthropic 的旗舰模型，适用于要求较高的推理、编码和长期代理工作，以相同的价格接替了 Claude Opus 5.5。 Anthropic 报告编码方面出现了巨大飞跃，..."
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Claude Opus 5.6 (batch)",
+      "vendor": "Anthropic",
+      "vendor_slug": "anthropic",
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.6-20261221",
+      "created_at": "2026-12-21T18:22:39Z",
+      "context_length": 1000000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 2,
+      "price_out": 10,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "description_zh": "Claude Opus 5.6 是 Anthropic 的旗舰模型，适用于要求较高的推理、编码和长期代理工作，以相同的价格接替了 Claude Opus 5.5。 Anthropic 报告编码方面出现了巨大飞跃，..."
+    },
+    {
       "id": "anthropic/claude-sonnet-5.6",
       "name": "Claude Sonnet 5.6",
       "vendor": "Anthropic",
@@ -70,6 +95,31 @@
       ],
       "price_in": 2,
       "price_out": 10,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "description_zh": "Claude Sonnet 5.6 是 Anthropic 的 Sonnet 级模型，适用于大容量编码、代理和日常知识工作，以相同的代币价格继承了 Claude Sonnet 5.5。人类报告称它更加聪明......"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "name": "Claude Sonnet 5.6 (batch)",
+      "vendor": "Anthropic",
+      "vendor_slug": "anthropic",
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6-20261221",
+      "created_at": "2026-12-21T18:22:38Z",
+      "context_length": 1000000,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1,
+      "price_out": 5,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -375,29 +425,6 @@
       "description_zh": "Juice 1是MagicPath的设计模型。给定描述页面的提示，以及可选的最多四个参考图像（例如屏幕截图或徽标），它会返回一个完整的..."
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "Toolcall Fast (free)",
-      "vendor": "Scaledown",
-      "vendor_slug": "scaledown",
-      "url": "https://openrouter.ai/scaledown/toolcall-fast-20261215",
-      "created_at": "2026-12-15T17:48:18Z",
-      "context_length": 100000,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0,
-      "price_out": 0,
-      "is_free": true,
-      "supports_tools": true,
-      "supports_reasoning": false,
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "description_zh": "Toolcall-Fast 与 ScaleDown Toolcall 是相同的约束解码模型 (CDM)，输入上限为 100k 令牌，因此响应延迟较低。它受限于您所使用的工具..."
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "DeepSeek",
@@ -438,7 +465,7 @@
         "text"
       ],
       "price_in": 0.045,
-      "price_out": 0.134,
+      "price_out": 0.174,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -782,8 +809,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.467,
-      "price_out": 1.412,
+      "price_in": 0.448,
+      "price_out": 1.357,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1458,31 +1485,6 @@
       "supports_reasoning": true,
       "description": "Hy4 flash is a cost-efficient variant of Hy4 from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
       "description_zh": "Hy4 闪存是腾讯 Hy4 的经济高效变体，其参数数量约为旗舰产品的四分之一，可实现更低的延迟和成本。它的目标是代码协助、代理..."
-    },
-    {
-      "id": "qwen/qwen4-max",
-      "name": "Qwen4 Max",
-      "vendor": "Qwen",
-      "vendor_slug": "qwen",
-      "url": "https://openrouter.ai/qwen/qwen4-max-20261115",
-      "created_at": "2026-11-16T02:18:46Z",
-      "context_length": 1000000,
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1.425,
-      "price_out": 4.275,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default....",
-      "description_zh": "Qwen4 Max是阿里巴巴Qwen4系列的旗舰机型。它接受文本、图像和视频输入并返回文本，默认情况下启用 1M 令牌上下文窗口和推理......"
     }
   ]
 }

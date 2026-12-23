@@ -208428,15 +208428,15 @@
     "v": 4
   },
   "https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move": {
-    "title_clean": "Amazon的Instinctual AI购物助手",
-    "summary": "Amazon推出Instinctual AI购物助手，能够自动理解用户需求并完成购物流程。该AI助手代表了电商领域自动化服务的新趋势，为元宝产品经理提供了AI服务在购物场景落地的参考案例。",
+    "title_clean": "Amazon推出Instinctual AI购物助手",
+    "summary": "Amazon推出名为Instinctual的AI购物助手，能够理解用户需求并提供个性化购物建议。该产品代表了电商巨头在AI购物助手领域的最新尝试，可能改变用户在线购物体验，对元宝产品经理在AI购物场景设计上有参考价值。",
     "score": 75,
     "priority": "P1",
     "type": "product",
     "channels": [
-      "AI Agent",
+      "AI助手",
       "服务场景",
-      "商业化"
+      "竞品动态"
     ],
     "v": 4
   },
@@ -209668,6 +209668,355 @@
       "AI Agent",
       "服务场景",
       "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/devin-bots": {
+    "title_clean": "Devin：手机端AI编程助手",
+    "summary": "Devin推出iPhone和iPad版本，允许用户从手机端启动、引导和合并AI编程代理的工作，为移动开发者提供便捷的编程辅助工具，拓展了AI Agent在移动设备上的应用场景。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/lelu-ai": {
+    "title_clean": "Lelu：AI代码安全防护工具",
+    "summary": "Lelu是一款为Claude Code、Codex和AI Agent提供安全防护的工具，旨在为AI代码生成和执行过程设置安全边界，防止潜在的安全风险和代码错误，对AI开发工具的安全防护具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI助手",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/devin-by-cognition": {
+    "title_clean": "Devin：手机端AI编程助手",
+    "summary": "Devin推出iPhone和iPad版本，允许用户从手机端启动、引导和合并AI编程代理的工作。这对产品经理有参考价值，展示了AI编程工具向移动端扩展的趋势，以及如何在移动设备上实现复杂的AI辅助编程功能。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/things": {
+    "title_clean": "Things MCP：AI任务管理工具",
+    "summary": "Things MCP是一款AI任务管理工具，能让AI助手在Things应用中组织用户的待办事项。它通过MCP协议连接AI助手与Things应用，实现任务自动化管理，为AI助手在个人任务管理场景中的应用提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/sparescope": {
+    "title_clean": "SpareScope：将闲置手机转为PCB显微镜工具",
+    "summary": "SpareScope是一款创新工具，允许用户通过浏览器将闲置手机转变为PCB显微镜，无需额外硬件即可实现精密电路板观察。这一技术方案为产品经理提供了低成本硬件改造思路，可能启发AI设备多功能化及资源再利用的产品方向。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/cherrypick-2": {
+    "title_clean": "Cherrypick：视觉参考转AI设计指令工具",
+    "summary": "Cherrypick是一款将视觉参考转化为AI设计指令的工具，帮助设计师将视觉元素转化为AI可理解的设计语言，提升AI辅助设计的精准度和效率，对元宝在多模态交互和AI辅助设计场景开发有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hnpeek": {
+    "title_clean": "HNPeek：Hacker News 评论阅读工具",
+    "summary": "HNPeek 提供了一种更友好的方式来阅读 Hacker News 的评论部分，可能通过优化界面或提供更好的评论组织方式，帮助用户更高效地获取社区讨论内容，对产品经理了解社区产品设计和用户体验优化有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/starship-tracker": {
+    "title_clean": "Starship Tracker：SpaceX星舰实时追踪工具",
+    "summary": "Starship Tracker是一款用于追踪SpaceX星舰实时位置并回放每次飞行轨迹的工具。产品经理可参考此类专业航天追踪工具的设计思路，为元宝增加特定领域实时数据追踪与可视化功能，拓展服务场景。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/rescuetime": {
+    "title_clean": "Pulse Browser：专注浏览工具",
+    "summary": "Pulse Browser是一款专注于提升浏览效率的工具，强调有目的地滚动和专注浏览。这款产品可能针对信息过载问题，通过优化浏览体验帮助用户更高效地获取和处理信息，对元宝产品经理在优化内容浏览和专注度方面有一定参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/flytrap-2": {
+    "title_clean": "Flytrap：AI代理防火墙开源工具",
+    "summary": "Flytrap是一款开源防火墙工具，专门用于保护AI代理免受黑客攻击。它为AI系统提供安全防护，帮助开发者构建更安全的AI代理应用，对元宝产品经理在AI安全防护方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/browser-use-permission-layer-for-agents": {
+    "title_clean": "Browser use Permission Layer for agents：AI浏览器权限控制工具",
+    "summary": "Browser use Permission Layer for agents是一款为AI代理提供浏览器使用权限控制的工具，旨在降低AI代理在浏览器操作中的风险。该工具通过权限层管理，确保AI代理在执行网页浏览任务时更加安全可控，为AI Agent开发者提供更可靠的网络环境交互方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/rumio-assets": {
+    "title_clean": "Rumio Assets：生成式物理模拟资产工具",
+    "summary": "Rumio Assets 提供生成式物理模拟资产服务，能够创建可直接用于模拟的物体。这一工具可能为AI助手在物理模拟、游戏开发或虚拟环境构建方面提供技术支持，对产品经理探索多模态交互和虚拟场景应用具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/yolearn-voice-tutor": {
+    "title_clean": "YoLearn Live Tutor：AI实时教学辅导工具",
+    "summary": "YoLearn Live Tutor是一款AI教学工具，能够通过对话、绘图和教材讲解提供实时辅导服务。该产品结合了多模态交互能力，可根据用户教材内容进行个性化教学，为在线教育场景提供AI辅助解决方案，对元宝在教育和知识服务场景的产品设计具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-23/will-the-smart-glass-market-overcome-privacy-concerns-video": {
+    "title_clean": "智能眼镜市场能否克服隐私问题",
+    "summary": "科技播客Power On讨论了Google智能眼镜的使用体验，并深入分析了智能眼镜面临的隐私问题。这对元宝产品经理了解可穿戴设备的用户顾虑和隐私保护策略有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-23/power-on-a-year-in-review-tech-edition-video": {
+    "title_clean": "Power On：科技行业年度回顾",
+    "summary": "Bloomberg科技播客Power On回顾2026年科技行业，主持人Chris Welch与Mark Gurman分享观点，指出这一年对科技爱好者而言并非理想年份，揭示了行业趋势与消费者需求变化。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/20-great-books-read-holidays-2026": {
+    "title_clean": "20 Great Books to Read Over the Holidays 2026",
+    "summary": "这是一篇关于2026年假期阅读推荐的文章，由编剧Matthew Aldrich撰写，内容涉及个人情感经历与书籍推荐，但描述不完整，无法确定具体书籍列表和推荐价值。",
+    "score": 30,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks": {
+    "title_clean": "Amazon临时配送中心在纽约人行道引发混乱",
+    "summary": "Amazon在纽约设立临时配送中心，导致人行道拥堵、车辆违规停放等问题。这一现象反映了电商快速配送与城市空间管理的矛盾，对元宝在服务场景规划中平衡效率与用户体验有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says": {
+    "title_clean": "中国考虑限制稀土出口以回应美国芯片法案",
+    "summary": "据路透社报道，北京正考虑实施新的稀土出口限制，以回应美国限制中国获取先进AI芯片的广泛立法。此举可能影响全球AI产业链，产品经理需关注地缘政治对AI供应链的潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-top-warehouse-developer-panattoni-eyes-major-asia-push": {
+    "title_clean": "欧洲最大物流地产开发商Panattoni加速亚洲扩张",
+    "summary": "欧洲领先工业地产开发商Panattoni计划加速在亚洲地区的扩张，包括通过收购方式把握该地区庞大的消费和制造业市场机遇。这一动向对元宝产品经理了解全球商业地产格局变化及潜在服务场景拓展具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs": {
+    "title_clean": "中国考虑对美国芯片限制实施稀土出口管制",
+    "summary": "中国正考虑收紧稀土出口政策，包括全面禁令，以回应美国拟议的进一步限制中国获取先进芯片的出口管制措施。这反映了中美科技竞争加剧，可能影响全球半导体供应链和AI产业原材料供应。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/_Bd62VTkVKU7wYHhmUTvyw": {
+    "title_clean": "GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案",
+    "summary": "GPT-Ada进入具身AI领域，挑战传统动作模型，提出新的解决方案。这对元宝产品经理了解AI具身化发展方向、技术路线选择及竞品动态具有重要参考价值，可能影响未来AI助手在物理世界交互能力的产品规划。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-stocks-outperform-as-buyers-target-beaten-down-shares": {
+    "title_clean": "香港股市表现优于区域同行，投资者买入被低估股票",
+    "summary": "香港股市表现优于区域同行，投资者买入被低估股票，同时主要从人工智能相关股票和市场撤资。这一市场动向表明投资者风险偏好变化，对AI相关投资热度下降，可能影响AI产品商业化策略和投资方向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china": {
+    "title_clean": "美国情报机构与AI公司合作以对抗中国竞争",
+    "summary": "美国情报机构正与OpenAI、Anthropic等顶级AI公司分享情报，以帮助这些企业在与中国竞争对手的竞争中取得优势。这一合作表明AI技术已成为国家安全战略的重要组成部分，对元宝产品经理了解AI行业与国家战略的关联性具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan": {
+    "title_clean": "Nvidia董事会制定CEO继任计划，成立临时运营团队",
+    "summary": "Nvidia CEO黄仁勋宣布与董事会达成协议，成立临时首席运营团队，以确保在他意外无法履职时公司能够平稳运行。这反映了Nvidia对CEO继任计划的重视，对AI行业高管稳定性具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war": {
+    "title_clean": "AI实验室加密分析限制引发美国密码学界争议",
+    "summary": "主要AI实验室近期引入的加密分析限制措施引发了美国密码学界的强烈反对。许多专家认为这是长期以来关于谁控制加密技术的斗争的最新表现，对AI在密码学领域的应用和监管具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/features/2026-12-22/ai-cyberattacks-are-overwhelming-the-world-s-cyber-defense-firms": {
+    "title_clean": "AI网络攻击正压垮全球网络安全公司",
+    "summary": "新型AI工具改变了网络攻击的速度、规模和成本，导致全球网络安全公司面临前所未有的压力。这对AI安全防护和反攻击系统开发提出了新挑战，元宝产品经理需关注AI安全防护场景的潜在需求。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+    "title_clean": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano：AI代理控制机器人在仿真环境中的执行",
+    "summary": "该研究展示了如何通过AI代理控制Microduck机器人在Isaac Sim仿真环境和Jetson Orin Nano硬件上执行任务，实现了从自然语言指令到物理行动的转化，为AI在机器人控制领域的应用提供了技术参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/introducing-gpt-6-2-cyber": {
+    "title_clean": "OpenAI发布GPT-6.2 Cyber网络安全模型：用于漏洞研究与二进制逆向工程",
+    "summary": "OpenAI推出GPT-6.2网络安全模型，专注于漏洞研究和二进制逆向工程，通过Daybreak Red提供早期访问权限。该模型针对网络安全领域，为安全研究人员提供AI辅助工具，标志着AI在专业安全场景的应用拓展。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
     ],
     "v": 4
   }

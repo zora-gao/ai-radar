@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:15:37.938Z",
+  "generated_at": "2026-12-23T17:06:09.448Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -416,13 +416,36 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 3.2,
-      "price_out": 17.6,
+      "price_in": 4,
+      "price_out": 22,
       "is_free": false,
       "supports_tools": false,
       "supports_reasoning": false,
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
       "description_zh": "Juice 1是MagicPath的设计模型。给定描述页面的提示，以及可选的最多四个参考图像（例如屏幕截图或徽标），它会返回一个完整的..."
+    },
+    {
+      "id": "scaledown/toolcall-fast",
+      "name": "Toolcall Fast",
+      "vendor": "Scaledown",
+      "vendor_slug": "scaledown",
+      "url": "https://openrouter.ai/scaledown/toolcall-fast-20261215",
+      "created_at": "2026-12-15T17:48:18Z",
+      "context_length": 100000,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.04,
+      "price_out": 0,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": false,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "description_zh": "Toolcall-Fast 与 ScaleDown Toolcall 是相同的约束解码模型 (CDM)，输入上限为 100k 令牌，因此响应延迟较低。它受限于您所使用的工具..."
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -440,8 +463,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.019,
-      "price_out": 0.13,
+      "price_in": 0.02,
+      "price_out": 0.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -464,8 +487,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.035,
-      "price_out": 0.133,
+      "price_in": 0.024,
+      "price_out": 0.091,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -834,8 +857,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.448,
-      "price_out": 1.357,
+      "price_in": 0.413,
+      "price_out": 1.239,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1456,31 +1479,6 @@
       ],
       "price_in": 2,
       "price_out": 10,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
-      "description_zh": "GPT-6.2 Sol是OpenAI对GPT-6.1 Sol的升级版，定位低于GPT-6.2系列中的旗舰产品GPT-6.2 Astra。它是适合日常工作的高效、多功能模型，适合..."
-    },
-    {
-      "id": "openai/gpt-6.2-sol:batch",
-      "name": "GPT-6.2 Sol (batch)",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-6.2-sol-20261117",
-      "created_at": "2026-11-17T17:59:31Z",
-      "context_length": 1050000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1,
-      "price_out": 5,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

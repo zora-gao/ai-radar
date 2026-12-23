@@ -209260,5 +209260,415 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project": {
+    "title_clean": "Palantir面临北约AI瞄准项目中的竞争与信任危机",
+    "summary": "北约在拉脱维亚最大军事基地进行实验，试图通过AI技术实现更快更具杀伤力的战争同时避免伤害平民。Palantir作为该项目参与者，正面临竞争对手的挑战和信任问题，这对AI在军事领域的应用及伦理考量具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know": {
+    "title_clean": "NVIDIA CEO黄仁勋丑闻引发法律纠纷：投资者诉讼与政府调查",
+    "summary": "NVIDIA CEO黄仁勋在10月底爆出的丑闻引发了一系列法律威胁，包括投资者诉讼和政府调查。这一事件对元宝产品经理了解科技行业高管风险管理和企业合规具有重要参考价值，特别是在AI芯片企业面临监管环境日益严格的背景下。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk": {
+    "title_clean": "澳大利亚暂停多项网络服务以降低网络风险",
+    "summary": "澳大利亚政府将暂停包括企业监管机构、财政部和金融部门在内的多项在线服务，以降低网络入侵的可能性。这一决策反映了政府对网络安全风险的高度重视，对AI产品经理在构建安全可靠的在线服务系统方面具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/hedge-fund-indus-eyes-more-japan-tech-stocks-after-buying-dip": {
+    "title_clean": "Hedge Fund Indus：增持日本科技股，看好半导体供应商",
+    "summary": "美国对冲基金Indus Capital Partners在买入日本半导体供应商股票后，计划进一步增持日本科技股，押注政府支持的半导体行业发展。这一动向可能反映全球资本对日本半导体产业链的看好，对元宝产品经理了解AI硬件供应链投资趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/5BLjyRKPKXOGeubYhrPJ0A": {
+    "title_clean": "ClaudeOpus 5.6：AI助手使用体验分析",
+    "summary": "ClaudeOpus 5.6版本的使用体验引发讨论，有用户反馈其使用体验不佳，可能存在使用限制或设计问题。这对产品经理评估AI助手用户体验和用户留存策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/lxQVljwr_RwpRU7M1gSTrQ": {
+    "title_clean": "NTU提出LEAP：Lean 4编程语言工具",
+    "summary": "新加坡南洋理工大学(NTU)提出LEAP项目，使用Lean 4编程语言开发。该项目可能涉及形式化验证或数学证明工具，对AI系统可靠性研究有参考价值，但具体功能和应用场景信息不足。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers": {
+    "title_clean": "Salesforce AI工具或惠及数据库提供商",
+    "summary": "Salesforce等企业级软件巨头面临SaaSpocalypse式威胁，其AI工具可能为数据库提供商带来新机遇。大型客户仍在使用这些平台，但数据库提供商正从中受益，这反映了AI在企业服务市场的竞争格局变化。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/starship-double-catch-marks-leap-in-reusable-flight-video": {
+    "title_clean": "SpaceX成功回收Starship两级火箭：迈向可重复低成本太空飞行",
+    "summary": "SpaceX成功回收Starship火箭的两级部分，被航空航天安全项目副主任称为太空飞行的'圣杯'和重大里程碑。这一技术突破将大幅降低太空飞行成本，对商业航天和太空探索具有重大意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target": {
+    "title_clean": "美国最大电网PJM电力拍卖未达目标",
+    "summary": "美国最大电网运营商PJM的电力拍卖未能获得足够的电力供应，引发对其能否满足AI数据中心日益增长需求的质疑。这反映了AI发展对能源基础设施的挑战，对元宝产品经理评估AI服务部署的能源成本和可行性有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github": {
+    "title_clean": "Anthropic发布量子计算威胁研究，比特币价格应声上涨",
+    "summary": "Anthropic在GitHub发布研究报告，探讨数字钱包如何抵御量子计算威胁，该研究发布后比特币价格应声上涨。这一动态对AI安全研究及加密货币安全领域具有重要参考价值，提示产品经理关注量子计算对数字资产安全的潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/debate-spacex-credit-ratings-shows-complexity-chip-financing": {
+    "title_clean": "SpaceX 信用评级争议揭示芯片融资复杂性",
+    "summary": "华尔街正通过复杂的巨型融资方案购买AI公司使用的芯片，这些前所未有的交易促使投资者和信用分析师重新评估风险。这反映了AI硬件融资市场的创新与挑战，对元宝产品经理了解AI基础设施投资趋势和潜在合作机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI搜索",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus": {
+    "title_clean": "墨西哥调整台湾服务器申报方式以减少对美贸易顺差",
+    "summary": "墨西哥正与台湾官员和制造商协商，提议改变AI芯片和其他服务器组件的申报方式，使其价值不再计入对美贸易统计。此举可能影响全球供应链和AI硬件贸易流向，对元宝产品经理了解国际贸易政策变化对AI硬件供应链的潜在影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal": {
+    "title_clean": "DoorDash收购Instacart交易面临美国司法部深入审查",
+    "summary": "DoorDash以170亿美元收购Instacart的交易将接受美国司法部的反垄断深入审查，这可能延长监管流程数月。这一审查反映了外卖配送领域巨头合并面临的政策风险，对元宝在服务场景扩张和商业化策略上有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai": {
+    "title_clean": "Anthropic：AI自我改进速度限制试点",
+    "summary": "Anthropic宣布完成首个14天等待期，承诺不使用最新内部模型进行AI能力开发。此举旨在测试对AI自我改进速度的限制措施，为AI安全发展提供新思路，对产品经理思考AI安全与能力平衡有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china": {
+    "title_clean": "走私者找到新途径将英伟达芯片运入中国",
+    "summary": "报道揭示中国芯片走私者通过海外卖家获取英伟达服务器，并制定将服务器运出数据中心的计划，反映了英伟达芯片在中国市场的稀缺性和高需求，对元宝产品经理了解AI硬件供应链限制和市场格局有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed": {
+    "title_clean": "印度非营利组织要求竞争监管机构阻止Muse在WhatsApp上的推广",
+    "summary": "Meta旗下AI助手Muse在印度推出后不久即面临反垄断挑战，当地非营利组织要求竞争监管机构阻止其推广，除非允许竞争对手的AI助手也进入WhatsApp平台。这反映了AI助手生态中的竞争壁垒问题，对元宝产品经理了解平台策略与监管环境有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey": {
+    "title_clean": "Anthropic与OpenAI成本迫使Perplexity、Harvey等科技公司调整策略",
+    "summary": "Anthropic与OpenAI的成本压力正在影响科技公司的财务策略，Perplexity和Harvey等热门公司被迫调整业务模式。这反映了AI基础设施成本对AI产品商业模式的挑战，对产品经理评估AI服务成本与定价策略有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-turmoil-forces-new-strategy-for-hg-video": {
+    "title_clean": "AI Turmoil Forces New Strategy For Hg：投资巨头Hg调整AI冲击下的返现策略",
+    "summary": "AI正在测试全球最大投资公司的软件组合，对私人资本巨头Hg造成冲击，迫使其调整向投资者返还现金的策略。这反映了AI技术对传统投资行业的颠覆性影响，对元宝产品经理了解AI如何改变金融服务领域具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/french-tech-looks-to-lisnard-for-a-post-macron-future": {
+    "title_clean": "French Tech Looks to Lisnard for a Post-Macron Future",
+    "summary": "法国科技行业正在寻求Lisnard作为后马克龙时代的领导力量。该描述展示了Lisnard在街头冲突中的勇敢行为，暗示他可能成为法国科技界的新兴领袖，对法国科技政策和发展方向产生影响。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack": {
+    "title_clean": "Woolworths：黑客攻击致季度损失超10亿澳元",
+    "summary": "澳大利亚零售商Woolworths因遭受黑客攻击，本季度销售额损失将达11亿澳元，几乎是此前预估的两倍。部分客户将转向竞争对手Coles Group，凸显网络安全对零售业的重大影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+    "title_clean": "OpenAI在加拿大开设办公室并招聘本地员工",
+    "summary": "OpenAI在多伦多开设新办公室并计划在当地招聘，同时展示了加拿大企业如何利用AI管理库存和审查财务文档。这反映了OpenAI的国际化扩张策略及AI在企业级应用场景的落地，对元宝产品经理了解AI服务区域化部署和企业客户拓展有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/novogratz-s-galaxy-must-pay-100-million-for-busted-crypto-deal": {
+    "title_clean": "Novogratz's Galaxy Digital：因终止与BitGo合并被判赔偿1亿美元",
+    "summary": "Michael Novogratz的Galaxy Digital因在四年前终止与加密货币钱包公司BitGo的合并协议，被法院判决需支付1亿美元赔偿金。这一事件反映了加密金融领域并购协议的法律风险，对元宝产品经理在处理商业合作与合同条款方面有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together": {
+    "title_clean": "Muse Network：AI助手协作网络工具",
+    "summary": "Muse Network允许用户的AI助手与亲友的AI助手协作，共同协调计划、处理项目和跟进任务，实现跨用户的AI代理协作功能，为AI助手团队协作场景提供新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-on-writing-books-in-the-age-of-ai-video": {
+    "title_clean": "历史学家Adam Tooze谈AI时代的书籍写作",
+    "summary": "著名历史学家Adam Tooze与主持人讨论了从搜索引擎、社交媒体到AI等不同技术如何影响书籍写作，探讨AI对内容创作的影响，对元宝在知识服务场景下的AI辅助创作功能有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
+    "title_clean": "Earendil：开源Agent操作系统Pi Roam发布",
+    "summary": "Earendil公司在获得2500万美元种子轮融资后，推出开源Agent操作系统Pi Roam。该产品作为其编码工具Pi的延伸，专注于构建开放式的Agent操作系统，为AI Agent领域提供了新的技术基础和开发平台。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
+    "title_clean": "Anthropic发布新Sonnet和Opus模型：增强3D技能",
+    "summary": "Anthropic推出更新后的Sonnet和Opus模型，主要增强了3D相关能力，但价格保持不变。这对产品经理了解AI模型在3D理解与处理方面的进展有参考价值，可能影响多模态交互和空间计算相关产品方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/amazons-success-selling-video-subscriptions-offsets-ad-weakness": {
+    "title_clean": "Amazon：视频订阅业务成功弥补广告收入不足",
+    "summary": "Amazon的Prime Video流媒体服务虽在用户规模上落后于Netflix和YouTube等巨头，但通过视频订阅业务成功实现了稳定的收入来源，有效弥补了广告业务的疲软，为流媒体盈利模式提供了重要参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program": {
+    "title_clean": "OpenAI推出'Voyager'计划扩大前沿研究访问权限",
+    "summary": "OpenAI启动新计划'Voyager'，让客户能够获取新兴AI能力，首发模型为GPT-Ada。这表明OpenAI正在加速商业化前沿研究成果，为产品经理提供AI能力迭代方向参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/voyager": {
+    "title_clean": "OpenAI Voyager：企业AI能力升级计划",
+    "summary": "OpenAI Voyager是一项新计划，向企业和研究人员提供AI能力的重大突破，旨在解决长期存在的难题并实现此前不可能达成的结果。这对产品经理关注AI技术前沿应用和企业级AI服务机会具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models": {
+    "title_clean": "OpenAI向部分客户提供未发布AI模型访问权限",
+    "summary": "OpenAI启动新计划，向选定企业和研究组织提供其强大未发布AI模型的访问权限，旨在交付其最先进的技术能力。此举可能影响AI产品竞争格局，为元宝产品经理提供关于前沿AI能力获取和商业合作机会的重要参考。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://openai.com/index/gpt-ada-physics": {
+    "title_clean": "GPT-Ada：AI辅助物理学家解决长期科学难题",
+    "summary": "物理学家在两篇预印本论文中展示，GPT-Ada帮助他们建立加速宇宙模型，并实时模拟标准模型取得进展，为AI在复杂科学计算中的应用提供了新案例。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/spacex-spcx-deal-turns-a-german-firm-into-elon-s-solar-tool-shop": {
+    "title_clean": "SpaceX合作使德国公司成为'埃隆的太阳能工具店'",
+    "summary": "埃隆·马斯克计划在太空建设数据中心，导致一家德国太阳能电池设备公司股价今年飙升3300%，其命运与马斯克的太空野心紧密相连。这反映了太空计算基础设施的潜在商业机会，以及传统科技公司与太空探索结合的新商业模式。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld": {
+    "title_clean": "a16z合伙人Martin Casado打造AI驱动的持久世界",
+    "summary": "a16z合伙人Martin Casado深度投入AI领域，正在打造一个受《西部世界》启发的持久世界，并将自己的住宅交给Grokbot进行自动化改造，构建了一个类似《怪科学》的智能家庭环境，展示了AI在生活场景中的前沿应用。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:11:25.185Z",
+  "generated_at": "2026-12-23T08:15:37.938Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -440,8 +440,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.15,
-      "price_out": 0.6,
+      "price_in": 0.019,
+      "price_out": 0.13,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -464,8 +464,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.045,
-      "price_out": 0.174,
+      "price_in": 0.035,
+      "price_out": 0.133,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -567,6 +567,31 @@
       ],
       "price_in": 1.5,
       "price_out": 7.5,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "description_zh": "Nano Banana 3（Gemini Nano Banana 3）是Google的图像生成和编辑模型，继承了Nano Banana 2.1。它接受文本和图像输入并返回带有可选文本的图像......"
+    },
+    {
+      "id": "google/gemini-nano-banana-3:batch",
+      "name": "Nano Banana 3 (batch)",
+      "vendor": "Google",
+      "vendor_slug": "google",
+      "url": "https://openrouter.ai/google/gemini-nano-banana-3-20261208",
+      "created_at": "2026-12-08T17:02:46Z",
+      "context_length": 131072,
+      "modality": "text+image->text+image",
+      "input_modalities": [
+        "image",
+        "text"
+      ],
+      "output_modalities": [
+        "image",
+        "text"
+      ],
+      "price_in": 0.75,
+      "price_out": 3.75,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -934,8 +959,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.23,
-      "price_out": 8.991,
+      "price_in": 0.3,
+      "price_out": 8,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1128,8 +1153,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.025,
-      "price_out": 0.099,
+      "price_in": 0.06,
+      "price_out": 0.24,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1461,30 +1486,6 @@
       "supports_reasoning": true,
       "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
       "description_zh": "GPT-6.2 Sol是OpenAI对GPT-6.1 Sol的升级版，定位低于GPT-6.2系列中的旗舰产品GPT-6.2 Astra。它是适合日常工作的高效、多功能模型，适合..."
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "name": "Hy4 flash",
-      "vendor": "Tencent",
-      "vendor_slug": "tencent",
-      "url": "https://openrouter.ai/tencent/hy4-flash-20261116",
-      "created_at": "2026-11-16T14:18:26Z",
-      "context_length": 1048576,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 0.07,
-      "price_out": 0.281,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "Hy4 flash is a cost-efficient variant of Hy4 from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
-      "description_zh": "Hy4 闪存是腾讯 Hy4 的经济高效变体，其参数数量约为旗舰产品的四分之一，可实现更低的延迟和成本。它的目标是代码协助、代理..."
     }
   ]
 }

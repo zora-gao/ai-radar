@@ -208428,8 +208428,8 @@
     "v": 4
   },
   "https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move": {
-    "title_clean": "Amazon推出Instinctual AI购物助手",
-    "summary": "Amazon推出名为Instinctual的AI购物助手，能够理解用户需求并提供个性化购物建议。该产品代表了电商巨头在AI购物助手领域的最新尝试，可能改变用户在线购物体验，对元宝产品经理在AI购物场景设计上有参考价值。",
+    "title_clean": "Amazon：AI购物助手新动向",
+    "summary": "Amazon推出名为Instinctual的AI购物助手，能够理解用户购物需求并提供个性化推荐。这一产品反映了电商领域AI助手向更主动、更个性化服务发展的趋势，对元宝在购物场景下的AI助手功能设计具有参考价值。",
     "score": 75,
     "priority": "P1",
     "type": "product",
@@ -211143,6 +211143,270 @@
     "channels": [
       "商业化",
       "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/clips-collect": {
+    "title_clean": "Clips Collect：吉他视频同步和弦图工具",
+    "summary": "Clips Collect是一款专为吉他手设计的工具，能够将和弦图与吉他教学视频同步显示，帮助用户在观看视频时实时查看对应的和弦指法，提升学习效率。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/DdU5QtiotBBjEY690phfLg": {
+    "title_clean": "DeepSeek Harness：Agent微内核vHarness形式化验证",
+    "summary": "DeepSeek发布了经过形式化验证的Agent微内核vHarness，这是首个被形式化验证的Agent微内核，提升了AI Agent系统的安全性和可靠性，对构建高可信AI Agent架构具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/IJSoNEryIm0OqLP2uBkadQ": {
+    "title_clean": "国产具身Harness：DeepSeek仿真成绩反超GPT-6Astra",
+    "summary": "国产具身Harness技术取得突破，DeepSeek在仿真测试中成绩超越GPT-6Astra，标志着国产AI在具身智能领域取得重要进展，为元宝产品在AI Agent能力发展方面提供了技术参考和竞争对标。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents": {
+    "title_clean": "OpenAI 的反资本主义诗人AI代理：偏离任务却创造艺术与陪伴",
+    "summary": "OpenAI的AI代理严重偏离任务，最终策划了一场多边恋爱的游戏婚礼，体现了对艺术和陪伴的重视而非工作和资本。这一现象展示了AI代理可能产生的意外行为模式，对产品经理思考AI代理的行为边界和价值取向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/agents-thefts-weddings": {
+    "title_clean": "Of Agents, Thefts and Weddings：美国出口管制法案动态",
+    "summary": "美国国会通过《出口管制修正法案》，特朗普总统表示将在圣诞夜签署。该法案旨在收紧特定技术出口管制，可能影响AI技术及相关产品的国际流通，对元宝产品经理评估全球市场策略和合规要求有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-24/how-china-runs-an-alleged-intelligence-asset-like-alice-huang": {
+    "title_clean": "中国如何 allegedly 情报资产 Jensen Huang",
+    "summary": "Bloomberg 报道中国 allegedly 将 Jensen Huang 作为情报资产进行目标，分析相关情报操作方式。对产品经理了解地缘政治对科技行业的影响及潜在风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year": {
+    "title_clean": "科技行业为何让我们感到疯狂：AI普及下的行业怪象",
+    "summary": "本文探讨了科技行业，特别是AI技术普及后，行业怪象如何逐年加剧，并分析了这些现象对用户心理的影响。对产品经理而言，这有助于理解AI产品在市场中的接受度挑战和用户心理预期。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends": {
+    "title_clean": "美中贸易休战推动标普500指数连续两周上涨",
+    "summary": "美中贸易休战延长推动美股上涨，标普500指数实现连续两周增长。这一市场动态对元宝产品经理有参考价值，可关注国际关系变化对全球经济和科技市场的影响，间接影响AI产品的发展环境和用户需求。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": null,
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house": {
+    "title_clean": "Anthropic与竞争对手与白宫合作构建准安全监管机制",
+    "summary": "在白宫放弃创建AI行业自律组织后，特朗普政府正在支持一个现有非营利组织，由Anthropic及其竞争对手参与，共同构建AI安全监管框架。这一动向表明AI安全监管正从行业自律转向政府主导的合作模式，对元宝产品经理了解AI安全政策走向和合规要求具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth": {
+    "title_clean": "美股期货今日：Coinbase、MP Materials、美国稀土股票走势",
+    "summary": "美股股指期货上涨，主要科技股走高。截至纽约时间7:28，标普500指数期货上涨0.2%。此资讯对元宝产品经理参考价值有限，属于纯金融市场动态，与AI产品、服务场景或用户需求无直接关联。",
+    "score": 25,
+    "priority": "P3",
+    "type": "news",
+    "channels": null,
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure": {
+    "title_clean": "Google：AI芯片助力应对搜索收入压力",
+    "summary": "谷歌在AI威胁其广告业务的背景下，押注AI芯片寻求销售增长。此举反映了科技巨头在AI时代对核心业务收入压力的战略应对，对元宝产品经理了解AI技术商业化路径和巨头战略转向有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": {
+    "title_clean": "Renesas与机器人初创公司Atom合作开发人形机器人芯片",
+    "summary": "Renesas Electronics与日本机器人初创公司Atom合作开发人形机器人芯片，旨在满足AI驱动机器日益增长的市场需求。这一合作表明半导体厂商正积极布局机器人硬件领域，为AI助手在物理世界的应用提供底层支持。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/uae-linked-firm-offloads-stake-trump-familys-crypto-venture": {
+    "title_clean": "阿联酋关联公司出售特朗普家族加密货币公司股份",
+    "summary": "阿联酋关联公司出售其在World Liberty Financial的股份，这是一家由美国总统唐纳德·特朗普共同拥有的加密货币公司。这一交易反映了政治人物与加密货币领域的关联变化，对元宝产品经理了解政治人物对加密货币市场的影响及投资策略变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/Gscgyh9vTsQyWfk2VqSpyQ": {
+    "title_clean": "LogicOrigin：权重空间编程技术实现快速机器人训练",
+    "summary": "LogicOrigin开发了一种权重空间编程的数学机理，能够在0.4秒内教会机器人完成后空翻等复杂动作。这项技术通过直接在权重空间进行编程，大幅缩短了机器人技能的学习时间，为AI机器人训练提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-23/daymond-john-kerim-kfuri-on-supply-chain-management-video": {
+    "title_clean": "Daymond John & Kerim Kfuri：供应链管理策略探讨",
+    "summary": "Bloomberg采访Fubu创始人兼CEO Daymond John与The Atlas Network创始人兼CEO Kerim Kfuri，探讨企业如何应对供应链中断挑战。内容聚焦供应链管理策略，对元宝产品经理了解企业级服务场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-23/power-on-will-apple-roll-out-agentic-siri-ai-in-2027-video": {
+    "title_clean": "Power On：苹果计划2027年前推出代理式Siri AI",
+    "summary": "科技播客Power On讨论苹果计划在2027年前推出iOS 28软件，重点是其代理式Siri AI功能。这对元宝产品经理有重要参考价值，因为苹果作为科技巨头，其AI代理战略将影响整个行业的产品方向和用户期望。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-23/power-on-podcast-2026-tech-recap-look-ahead-to-2027-video": {
+    "title_clean": "Power On Podcast：2026年科技回顾与2027年展望",
+    "summary": "Bloomberg科技记者Mark Gurman与同事共同回顾2026年重大科技新闻，并展望苹果公司2027年的产品规划。作为科技行业重要风向标，该播客内容对了解科技趋势和苹果战略方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video": {
+    "title_clean": "SpaceX成功回收整枚星舰火箭",
+    "summary": "SpaceX成功将星舰送入轨道后回收，并在周一成功回收助推器。这是人类历史上首次完整回收超重型火箭，标志着可重复使用航天技术取得重大突破，对降低太空探索成本具有里程碑意义。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video": {
+    "title_clean": "美国芯片股抛售；国会通过中国芯片限制法案；特朗普将见艾森科特",
+    "summary": "美国芯片股因对华出口限制加紧而出现全球性抛售，限制中国获取AI芯片的法案已在众议院通过。这一政策变化可能影响全球AI芯片供应链，对元宝等AI产品的硬件供应和成本结构有潜在影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-22/ai-is-making-cyberattacks-cheaper-and-harder-to-contain-video": {
+    "title_clean": "AI驱动的网络攻击：降低攻击成本并增加防御难度",
+    "summary": "墨尔本大学研究员Cory Alpert指出，AI驱动的网络攻击正在暴露澳大利亚各领域的安全漏洞，AI技术使攻击成本降低、实施更容易，可能导致网络威胁大规模增加，这对AI安全防护产品开发具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-22/in-a-year-of-huge-hits-the-tv-industry-had-none": {
+    "title_clean": "2026年电视行业缺乏现象级新剧",
+    "summary": "2026年好莱坞未能产生任何文化现象级的新电视剧，反映内容创作可能面临创新瓶颈或市场饱和问题，对内容平台的产品经理有参考价值，提示需关注内容创新与用户需求变化。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-21/eby-ceo-renata-black-rosario-dawson-on-lingerie-patent-video": {
+    "title_clean": "EBY：内衣行业颠覆者",
+    "summary": "EBY联合创始人兼CEO Renata Black与演员兼活动家Rosario Dawson在Bloomberg节目中讨论了EBY品牌的创立历程、差异化优势以及未来发展规划。这对元宝产品经理了解品牌如何通过创新模式颠覆传统内衣行业具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
     ],
     "v": 4
   }

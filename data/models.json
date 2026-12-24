@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-23T22:36:10.036Z",
+  "generated_at": "2026-12-24T04:36:52.532Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Hy4.1 flash",
+      "vendor": "Tencent",
+      "vendor_slug": "tencent",
+      "url": "https://openrouter.ai/tencent/hy4.1-flash-20261224",
+      "created_at": "2026-12-24T04:01:42Z",
+      "context_length": 1048576,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.035,
+      "price_out": 0.141,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship Hy4. It accepts text and image input, has a 1M-token...",
+      "description_zh": null
+    },
     {
       "id": "openai/gpt-6.2-cyber",
       "name": "GPT-6.2 Cyber",
@@ -463,8 +487,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.01,
-      "price_out": 0.12,
+      "price_in": 0.02,
+      "price_out": 0.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -487,8 +511,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.024,
-      "price_out": 0.088,
+      "price_in": 0.035,
+      "price_out": 0.133,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -511,8 +535,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.21,
-      "price_out": 1.1,
+      "price_in": 0.55,
+      "price_out": 1.4,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1459,31 +1483,6 @@
       "supports_reasoning": true,
       "description": "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more...",
       "description_zh": "GPT-6.2 Sol Pro 与 GPT-6.2 Sol 的底层模型相同，推理模式设置为 pro，以便对复杂任务做出更高质量的响应。成本说明：专业模式花费更多......"
-    },
-    {
-      "id": "openai/gpt-6.2-sol",
-      "name": "GPT-6.2 Sol",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-6.2-sol-20261117",
-      "created_at": "2026-11-17T17:59:31Z",
-      "context_length": 1050000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 2,
-      "price_out": 10,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suited...",
-      "description_zh": "GPT-6.2 Sol是OpenAI对GPT-6.1 Sol的升级版，定位低于GPT-6.2系列中的旗舰产品GPT-6.2 Astra。它是适合日常工作的高效、多功能模型，适合..."
     }
   ]
 }

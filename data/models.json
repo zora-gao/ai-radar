@@ -1,8 +1,33 @@
 {
-  "generated_at": "2026-12-25T12:55:33.127Z",
+  "generated_at": "2026-12-25T19:31:13.265Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "vendor": "Moonshot AI",
+      "vendor_slug": "moonshotai",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash-20261221",
+      "created_at": "2026-12-25T13:57:46Z",
+      "context_length": 1048576,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 0.3,
+      "price_out": 1.2,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "description_zh": "Kimi K3.2 Flash 是 Moonshot AI 推出的快速、经济高效的多模态推理模型，也是 Kimi 系列中的第一个 Flash 层。它适合大批量和延迟敏感的工作..."
+    },
     {
       "id": "tencent/hy4.1-flash",
       "name": "Hy4.1 flash",
@@ -487,8 +512,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.013,
-      "price_out": 0.21,
+      "price_in": 0.02,
+      "price_out": 0.1,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -511,8 +536,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.025,
-      "price_out": 0.15,
+      "price_in": 0.027,
+      "price_out": 0.159,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1453,31 +1478,6 @@
       ],
       "price_in": 2,
       "price_out": 10,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more...",
-      "description_zh": "GPT-6.2 Sol Pro 与 GPT-6.2 Sol 的底层模型相同，推理模式设置为 pro，以便对复杂任务做出更高质量的响应。成本说明：专业模式花费更多......"
-    },
-    {
-      "id": "openai/gpt-6.2-sol-pro:batch",
-      "name": "GPT-6.2 Sol Pro (batch)",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-6.2-sol-pro-20261117",
-      "created_at": "2026-11-17T18:00:09Z",
-      "context_length": 1050000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 1,
-      "price_out": 5,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,

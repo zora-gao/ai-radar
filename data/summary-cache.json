@@ -211669,5 +211669,44 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/hey-mint": {
+    "title_clean": "Hey Mint：开源Mac刘海屏语音助手",
+    "summary": "Hey Mint是一款开源语音助手，可直接集成在Mac电脑的刘海屏区域使用。作为开源项目，它为AI语音助手在特定硬件场景下的集成提供了技术参考，对元宝探索桌面端语音交互和硬件结合场景有启发价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": {
+    "title_clean": "Things：待办事项应用集成ChatGPT与Claude",
+    "summary": "知名待办事项应用Things现已支持与ChatGPT和Claude集成，用户可使用AI助手创建待办事项、组织项目和管理日程。这一功能展示了AI助手与传统生产力工具的融合趋势，为元宝在任务管理场景下的AI集成提供了参考方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/diffkind": {
+    "title_clean": "Diffkind：API变更检测与修复工具",
+    "summary": "Diffkind是一款API监控工具，能够检测API调用错误，并在API发生变更时自动生成修复建议的代码草案。产品经理可参考此工具了解API稳定性管理方案，为元宝的API集成功能提供故障预防和自动化修复思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

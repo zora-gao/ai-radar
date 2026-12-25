@@ -211531,5 +211531,143 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/the-weather-channel": {
+    "title_clean": "Flights by The Weather Channel：航班延误天气原因查询工具",
+    "summary": "The Weather Channel推出航班查询工具Flights，不仅告知用户航班延误状态，还提供延误原因分析，特别是天气因素对航班的影响。这款产品帮助用户更好地理解航班延误背后的原因，提升出行体验。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bun-4": {
+    "title_clean": "Bun 1.5：TypeScript与JavaScript原生编译工具",
+    "summary": "Bun 1.5版本发布，可将TypeScript和JavaScript代码编译为原生可执行文件，提升运行效率。这对AI产品经理了解前端技术演进和性能优化方案有参考价值，特别是在构建轻量级AI工具和跨平台应用时。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/airgen": {
+    "title_clean": "Airgen：自改进AI代理团队云平台",
+    "summary": "Airgen是一个在用户云环境中运行的自改进AI代理团队系统，能够自主学习和优化团队协作能力。该产品为AI代理团队的自组织与持续进化提供了技术基础，对研究AI Agent协作机制和构建企业级AI服务团队有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/neutrino-2": {
+    "title_clean": "Neutrino-2：轻量级推理模型",
+    "summary": "Neutrino-2是一款仅4.8GB大小的26B参数推理模型，能够在小型设备上实现复杂的推理任务，这对元宝产品经理在移动端部署AI能力具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video": {
+    "title_clean": "Danny Meyer：餐饮业规模化经营经验分享",
+    "summary": "餐饮业巨头Danny Meyer分享其40年创业历程，包括成功案例Shake Shack和失败经历Tabla，探讨餐饮企业规模化经营的关键要素与挑战，为服务场景类AI产品提供行业洞察参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/comilla": {
+    "title_clean": "Comilla：通过嘴唇动作在Mac上打字的工具",
+    "summary": "Comilla是一款无需麦克风的Mac输入工具，用户可通过嘴唇动作在电脑上打字。这项技术为无法使用传统键盘或语音输入的用户提供了新的交互方式，对元宝产品经理在无障碍交互和多样化输入方式设计上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-24/ai-trade-faces-test-on-returns-says-troy-gayeski-video": {
+    "title_clean": "AI投资回报面临考验：Troy Gayeski质疑AI支出的可持续性",
+    "summary": "Future Standard首席市场策略师Troy Gayeski正在评估AI资本支出的可持续性和持久性，关注2028年的投资回报表现。这一观点对产品经理评估AI商业化路径和长期投资回报具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy": {
+    "title_clean": "SpaceX承认限制乌克兰Starlink服务以减缓无人机使用",
+    "summary": "SpaceX首次承认故意限制了在乌克兰的Starlink服务速度，此举引发了对其阻碍该国应对能力的批评。这一决策对AI服务在军事和危机场景中的应用具有重要参考价值，特别是关于AI服务提供商如何平衡技术限制与道德责任的问题。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/hHffvM0I7Pd4VeSJk8qi0g": {
+    "title_clean": "面壁智能MiniCPM-o5.5亮相，全双工AI迈入原生智能体时代",
+    "summary": "面壁智能发布MiniCPM-o5.5模型，标志着全双工AI技术进入原生智能体时代。这一进展对AI助手产品经理具有重要参考价值，特别是在提升AI交互自然度和自主性方面提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data": {
+    "title_clean": "2026年AI主导风险投资与退出：五大图表揭示行业趋势",
+    "summary": "2026年AI初创企业融资持续领先，有四个月融资额超过其他所有初创企业总和。这反映了AI领域在风险投资中的主导地位，对产品经理了解AI行业资本流向和市场热度有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls": {
+    "title_clean": "中国警告美国勿建'硅幕'，美国拟实施史上最严半导体出口管制",
+    "summary": "中国警告美国不要在人工智能领域建立'硅幕'，而美国正接近实施史上最严格的半导体出口管制措施，这一举动威胁到本已脆弱的全球科技供应链，对AI芯片供应和全球AI发展格局产生重大影响。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

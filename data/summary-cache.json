@@ -211784,5 +211784,68 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/solidcraft": {
+    "title_clean": "SolidCraft：开源3D CAD工具",
+    "summary": "SolidCraft是一款开源3D CAD软件，专为用户和编程代理设计，提供三维建模功能，特别适合AI辅助设计场景，为元宝产品经理在AI辅助设计工具领域提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions": {
+    "title_clean": "Nexi：支付公司遭遇网络攻击影响4.2万笔交易",
+    "summary": "意大利支付公司Nexi披露了一起网络安全事件，影响了约4.2万笔交易和部分客户。此次事件提醒产品经理关注AI助手在处理敏感金融交易时的安全防护和数据保护措施，以及如何向用户透明化安全事件。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/stitch-by-google": {
+    "title_clean": "Google Stitch Skills：AI编程助手技能增强工具",
+    "summary": "Google推出Stitch Skills，为AI编程助手提供增强能力，使AI能够更有效地执行复杂编程任务。这项技术可能提升AI编程助手的代码生成质量和问题解决能力，对元宝产品经理在AI助手功能增强方面有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/google-flow": {
+    "title_clean": "Google Flow Agent：AI视频生成助手",
+    "summary": "Google Flow Agent是一款AI工具，用户只需通过一次对话即可生成包含语音和音乐的60秒视频。这款产品展示了AI在内容创作领域的应用，特别是简化视频制作流程的能力，对元宝产品经理在AI内容生成和简化用户操作流程方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/second-brain-cloudflare": {
+    "title_clean": "Second Brain for AI 4.2：AI助手记忆管理开源工具",
+    "summary": "Second Brain for AI 4.2是一款开源工具，为Claude、ChatGPT和Cursor等AI助手提供统一的记忆管理功能。该产品解决了AI助手间数据不互通的问题，让用户能够在不同AI平台间共享记忆和上下文，对产品经理设计跨平台AI服务整合方案具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
   }
 }

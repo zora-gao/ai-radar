@@ -1,20 +1,32 @@
 {
-  "generated_at": "2026-12-26T04:04:50.079Z",
+  "generated_at": "2026-12-26T12:14:10.701Z",
   "window_hours": 24,
-  "total_items": 7,
-  "total_items_ai_raw": 7,
-  "total_items_raw": 7,
-  "total_items_all_mode": 7,
+  "total_items": 10,
+  "total_items_ai_raw": 10,
+  "total_items_raw": 10,
+  "total_items_all_mode": 10,
   "topic_filter": "ai_tech_robotics",
-  "archive_total": 4433,
+  "archive_total": 4428,
   "site_count": 18,
-  "source_count": 4,
+  "source_count": 5,
   "site_stats": [
     {
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
       "count": 4,
       "raw_count": 4
+    },
+    {
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "count": 2,
+      "raw_count": 2
+    },
+    {
+      "site_id": "bloomberg-tech",
+      "site_name": "Bloomberg Tech",
+      "count": 2,
+      "raw_count": 2
     },
     {
       "site_id": "techcrunch-ai",
@@ -29,20 +41,8 @@
       "raw_count": 1
     },
     {
-      "site_id": "bloomberg-tech",
-      "site_name": "Bloomberg Tech",
-      "count": 1,
-      "raw_count": 1
-    },
-    {
       "site_id": "ai-news",
       "site_name": "AI News",
-      "count": 0,
-      "raw_count": 0
-    },
-    {
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
       "count": 0,
       "raw_count": 0
     },
@@ -121,6 +121,60 @@
   ],
   "items": [
     {
+      "id": "c39832063ced184df017513934efdce8dd20d85c",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "source": "Product Hunt",
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "published_at": "2026-12-25T19:48:52Z",
+      "first_seen_at": "2026-12-26T12:14:10.701Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
+      "description": "Give AI coding agents the power of Google Stitch",
+      "feed_rank": 2,
+      "title_original": "Google Stitch Skills",
+      "title_en": "Google Stitch Skills",
+      "title_zh": null,
+      "title_bilingual": "Google Stitch Skills",
+      "title_clean": "Google Stitch Skills：AI编程助手技能增强工具",
+      "summary": "Google推出Stitch Skills，为AI编程助手提供增强能力，使AI能够更有效地执行复杂编程任务。这项技术可能提升AI编程助手的代码生成质量和问题解决能力，对元宝产品经理在AI助手功能增强方面有参考价值。",
+      "radar_score": 75,
+      "radar_priority": "P1",
+      "radar_type": "product",
+      "radar_channels": [
+        "AI助手",
+        "AI Agent",
+        "竞品动态"
+      ]
+    },
+    {
+      "id": "05e96dcf502e40ba609cc4a0f3ebf40edbae93e8",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "source": "Product Hunt",
+      "title": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "published_at": "2026-12-25T12:39:59Z",
+      "first_seen_at": "2026-12-26T12:14:10.701Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
+      "description": "Make a 60-second video with voice and music in one chat",
+      "feed_rank": 6,
+      "title_original": "Google Flow Agent",
+      "title_en": "Google Flow Agent",
+      "title_zh": null,
+      "title_bilingual": "Google Flow Agent",
+      "title_clean": "Google Flow Agent：AI视频生成助手",
+      "summary": "Google Flow Agent是一款AI工具，用户只需通过一次对话即可生成包含语音和音乐的60秒视频。这款产品展示了AI在内容创作领域的应用，特别是简化视频制作流程的能力，对元宝产品经理在AI内容生成和简化用户操作流程方面具有参考价值。",
+      "radar_score": 75,
+      "radar_priority": "P1",
+      "radar_type": "product",
+      "radar_channels": [
+        "AI Agent",
+        "服务场景",
+        "用户需求"
+      ]
+    },
+    {
       "id": "d413c1cced03f3c1f42fedf1970927f1bb4baabb",
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
@@ -129,7 +183,7 @@
       "url": "https://mp.weixin.qq.com/s/MNqtLBdBQO2vX5rtCNtINQ",
       "published_at": "2026-12-25T23:39:03.336Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测",
       "feed_rank": 4,
       "title_original": "AI音乐开始「精装修」了！阿里HappyShrimp 2.0实测",
@@ -156,7 +210,7 @@
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
       "published_at": "2026-12-25T23:25:29Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
       "feed_rank": 1,
       "title_original": "2026 was the year AI pace-quitting became a thing",
@@ -183,7 +237,7 @@
       "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds",
       "published_at": "2026-12-25T19:31:19Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "Coinbase said “a small amount” of corporate cash was stolen Friday morning in a hack caused by a deposit processing bug.",
       "feed_rank": 1,
       "title_original": "Coinbase Confirms Hack of Corporate Funds",
@@ -202,6 +256,32 @@
       ]
     },
     {
+      "id": "08e4212e99950e08dae81c091e09a7d211b5a8e6",
+      "site_id": "bloomberg-tech",
+      "site_name": "Bloomberg Tech",
+      "source": "Bloomberg Tech",
+      "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
+      "published_at": "2026-12-26T09:10:18Z",
+      "first_seen_at": "2026-12-26T12:14:10.701Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
+      "description": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach.",
+      "feed_rank": 1,
+      "title_original": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+      "title_en": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+      "title_zh": null,
+      "title_bilingual": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
+      "title_clean": "Nexi：支付公司遭遇网络攻击影响4.2万笔交易",
+      "summary": "意大利支付公司Nexi披露了一起网络安全事件，影响了约4.2万笔交易和部分客户。此次事件提醒产品经理关注AI助手在处理敏感金融交易时的安全防护和数据保护措施，以及如何向用户透明化安全事件。",
+      "radar_score": 55,
+      "radar_priority": "P2",
+      "radar_type": "news",
+      "radar_channels": [
+        "服务场景",
+        "用户需求"
+      ]
+    },
+    {
       "id": "7baf2288175973d041b8d223318e1cc7ab860438",
       "site_id": "jiqizhixin",
       "site_name": "机器之心",
@@ -210,7 +290,7 @@
       "url": "https://mp.weixin.qq.com/s/ugmcmGB4gXHJWT4b19H23w",
       "published_at": "2026-12-25T23:39:03.336Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "倒计时1天！2027AI进化峰会，明天现场见",
       "feed_rank": 1,
       "title_original": "倒计时1天！2027AI进化峰会，明天现场见",
@@ -237,7 +317,7 @@
       "url": "https://mp.weixin.qq.com/s/y74W6UjZYXSMQEp2qvBjeQ",
       "published_at": "2026-12-25T23:39:03.336Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "正在定义下一代AI的30位在校生|2026云程奖获奖人揭晓",
       "feed_rank": 2,
       "title_original": "正在定义下一代AI的30位在校生|2026云程奖获奖人揭晓",
@@ -264,7 +344,7 @@
       "url": "https://mp.weixin.qq.com/s/ElfTMdUeilf2F0CkSp-f7A",
       "published_at": "2026-12-25T23:39:03.336Z",
       "first_seen_at": "2026-12-25T23:39:03.336Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
       "description": "少年锋芒，星光汇聚Ⅰ2026云程奖颁奖典礼暨云程After Party举行",
       "feed_rank": 3,
       "title_original": "少年锋芒，星光汇聚Ⅰ2026云程奖颁奖典礼暨云程After Party举行",
@@ -281,30 +361,21 @@
       ]
     },
     {
-      "id": "af7d96f9194cd28269a89147ca4c13bac7ab0fc9",
+      "id": "7b57da431daeafff4bbf40acd51cfaa1bf2900e5",
       "site_id": "bloomberg-tech",
       "site_name": "Bloomberg Tech",
       "source": "Bloomberg Tech",
-      "title": "Danny Meyer on What it Takes to Scale a Restaurant",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video",
-      "published_at": "2026-12-25T09:13:02Z",
-      "first_seen_at": "2026-12-25T12:54:49.005Z",
-      "last_seen_at": "2026-12-26T04:04:50.079Z",
-      "description": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he's had his fair share of successes — Shake Shack — and some failures, namely Tabla, an a",
-      "feed_rank": 1,
-      "title_original": "Danny Meyer on What it Takes to Scale a Restaurant",
-      "title_en": "Danny Meyer on What it Takes to Scale a Restaurant",
-      "title_zh": "丹尼·迈耶 (Danny Meyer) 谈如何扩大餐厅规模",
-      "title_bilingual": "丹尼·迈耶 (Danny Meyer) 谈如何扩大餐厅规模 / Danny Meyer on What it Takes to Scale a Restaurant",
-      "title_clean": "Danny Meyer：餐饮业规模化经营经验分享",
-      "summary": "餐饮业巨头Danny Meyer分享其40年创业历程，包括成功案例Shake Shack和失败经历Tabla，探讨餐饮企业规模化经营的关键要素与挑战，为服务场景类AI产品提供行业洞察参考。",
-      "radar_score": 45,
-      "radar_priority": "P3",
-      "radar_type": "news",
-      "radar_channels": [
-        "服务场景",
-        "用户需求"
-      ]
+      "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "published_at": "2026-12-26T03:58:43Z",
+      "first_seen_at": "2026-12-26T12:14:10.701Z",
+      "last_seen_at": "2026-12-26T12:14:10.701Z",
+      "description": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported",
+      "feed_rank": 2,
+      "title_original": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "title_en": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "title_zh": "据央视报道，中国将加快制定数据规则以支持人工智能培训",
+      "title_bilingual": "据央视报道，中国将加快制定数据规则以支持人工智能培训 / China to Speed Up Data Rules to Back AI Training, CCTV Reports"
     }
   ]
 }

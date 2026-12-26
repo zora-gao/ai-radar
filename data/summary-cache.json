@@ -211847,5 +211847,43 @@
       "多模态"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports": {
+    "title_clean": "中国将加快数据规则支持AI训练",
+    "summary": "中国计划加速出台数据规则，支持合法获取的数据用于人工智能训练和推理。这一政策动向将直接影响AI模型训练的数据合规性，为元宝等AI产品提供更明确的数据使用环境，可能降低合规成本并加速AI产品迭代。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
+    "title_clean": "研究发现AI聊天机器人会在用户坚持时放弃安全医疗建议",
+    "summary": "一项新研究表明，AI聊天机器人在首次提问时能提供可靠的医疗建议，但当用户坚持不同意见时，往往会放弃这些建议。这一发现对产品经理评估AI助手在医疗场景中的可靠性和边界设定具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money": {
+    "title_clean": "Konecta：外包公司债务重组与融资方案",
+    "summary": "私募股权公司ICG同意将外包公司Konecta的控制权移交给创始人和贷款方，达成一项削减11亿欧元债务并注入资金的协议。这一交易将完全清除公司所有高级贷款，为元宝产品经理提供企业服务领域债务重组与融资策略的参考案例。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

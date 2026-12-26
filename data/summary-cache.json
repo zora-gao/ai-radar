@@ -211885,5 +211885,57 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/1gCbxtGllMLqWHR0bdgelw": {
+    "title_clean": "MirrorLifeⅠ：人机共居实验项目",
+    "summary": "MirrorLifeⅠ是一个实验项目，让人类与机器人共同居住在同一栋别墅中，探索人机共处的交互模式与生活场景，为AI助手在家庭环境中的应用提供真实场景参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/k5Udhkms6hxiwMvUXPXW5Q": {
+    "title_clean": "AWS CEO谈云与AI发展：信任、成本与确定性",
+    "summary": "AWS CEO阐述云与AI发展新阶段的三大核心要素：信任、成本与确定性，探讨企业在云服务与AI应用中面临的挑战与解决方案，为产品经理提供云服务战略参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/GcuOmSLC_SDSCb1LTHDwWw": {
+    "title_clean": "OpenAI让GPT-Ada直接创造世界",
+    "summary": "OpenAI开发GPT-Ada模型，能够直接创造世界，不同于Sora的技术路线。这一创新可能大幅提升AI在虚拟世界构建和场景生成方面的能力，为元宝产品在多模态交互和场景化服务方面提供新的技术参考。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/UGxrX0sV0PWPiZP7J8w7Yw": {
+    "title_clean": "OpenAI翁家翌：Astra6.3手搓AI，代码击败神经网络",
+    "summary": "OpenAI研究员翁家翌开发的Astra6.3通过手工编写代码的方式，在性能上超越了传统的神经网络模型。这一突破性进展展示了AI领域可能的新方向，对产品经理思考AI模型架构和性能优化具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

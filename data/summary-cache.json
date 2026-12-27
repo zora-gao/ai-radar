@@ -211937,5 +211937,31 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+    "title_clean": "朝鲜黑客利用AI和社会工程学进行加密货币攻击",
+    "summary": "据报道，朝鲜黑客使用AI和社会工程学手段攻击加密货币公司，导致Binance暂停提款。这表明AI技术已被用于高级网络攻击，对AI安全防护和反欺诈机制提出新挑战，产品经理需关注AI安全防护能力建设。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry": {
+    "title_clean": "SK海力士提前量产HBM4E内存芯片，与三星竞争加剧",
+    "summary": "SK海力士提前开始量产下一代高带宽内存HBM4E，与三星在AI芯片内存供应领域的竞争进一步加剧。这一动向对AI硬件供应链有重要影响，可能影响AI芯片性能和成本，对元宝产品经理评估AI硬件发展趋势和潜在性能提升有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

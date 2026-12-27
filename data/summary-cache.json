@@ -212064,5 +212064,79 @@
       "AI Agent"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/whatthefuck-in": {
+    "title_clean": "whatthefuck.in：日常物品剖面图展示工具",
+    "summary": "whatthefuck.in是一个每天发布一张新图表的网站，展示日常物品被切成一半的剖面图。这种视觉化内容可能为AI助手提供多模态交互灵感，特别是图像理解和视觉解释功能。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early": {
+    "title_clean": "SK海力士提前量产HBM4E芯片，AI内存竞争加剧",
+    "summary": "SK海力士提前开始生产下一代HBM4E内存芯片，表明AI内存市场的竞争正在加剧。这一动态对AI硬件基础设施发展有重要参考价值，可能影响AI模型训练和推理的硬件成本与性能。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/elevenlabs-academy": {
+    "title_clean": "ElevenLabs Voice Design v4：AI语音生成工具",
+    "summary": "ElevenLabs推出Voice Design v4，用户可通过简单文本描述创建逼真的AI语音。这一更新对AI助手产品经理有重要参考价值，特别是在语音交互和多模态AI服务场景方面，展示了文本驱动语音生成技术的最新进展。",
+    "score": 85,
+    "priority": "P0",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin": {
+    "title_clean": "亚洲多国遭遇新型网络攻击，黑客扩大目标范围",
+    "summary": "黑客在亚洲多国假期期间扩大攻击目标，从中国的支付系统到日本政府数据均受影响。尽管监管机构和公司加强了警惕，但新型网络攻击仍在持续，对元宝产品经理了解网络安全威胁及防护策略具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/11-favorite-videogames-2026": {
+    "title_clean": "2026年最受欢迎的11款电子游戏",
+    "summary": "本文列举了2026年最受玩家欢迎的11款电子游戏，展示了电子游戏产业的持续繁荣和影响力。这些游戏反映了当前游戏市场的趋势和玩家偏好，对元宝产品经理了解娱乐AI应用场景和用户需求变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/tower-of-hn": {
+    "title_clean": "Tower of HN：Hacker News评论语音朗读工具",
+    "summary": "Tower of HN是一款将Hacker News社区评论转换为语音朗读的工具，让用户能够听取社区讨论内容，为产品经理提供社区内容语音化呈现的参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

@@ -211963,5 +211963,106 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/learning-loop-lab": {
+    "title_clean": "Learning Loop Lab：AI动态图示学习工具",
+    "summary": "Learning Loop Lab是一款结合AI与动态图示的学习工具，通过可视化方式帮助用户理解复杂概念。该产品可能对元宝产品经理在知识传递和可视化交互方面有参考价值，特别是在如何将抽象概念转化为直观内容方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/traversal-remote-desktop": {
+    "title_clean": "Traversal: 远程桌面工具",
+    "summary": "Traversal是一款可在iPhone上使用的Mac远程桌面工具，允许用户远程访问和控制Mac电脑。这类工具对产品经理有参考价值，特别是在跨设备协同和远程办公场景下的功能设计。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/blood-browser": {
+    "title_clean": "Blood Browser：轻量级无头浏览器工具",
+    "summary": "Blood Browser是一款仅26MB的无头浏览器，使用Blood语言从零开始编写。作为轻量级浏览器工具，它可能对元宝产品经理在浏览器自动化、网页内容抓取或轻量级浏览器解决方案方面提供技术参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/reverse-api-engineer": {
+    "title_clean": "Reverse API Engineer：网站转类型化API客户端工具",
+    "summary": "Reverse API Engineer是一款工具，可将网站自动转换为类型化API客户端，帮助开发者轻松获取网站数据接口。这对元宝产品经理有参考价值，特别是在考虑如何将网页内容转化为结构化数据接口，以及如何为用户提供更便捷的数据获取服务方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/kineforge-walker": {
+    "title_clean": "KineForge Walker：机器人行走模拟器",
+    "summary": "KineForge Walker是一款浏览器内的机器人行走模拟工具，用户可观察小型机器人学习行走的过程。该产品展示了AI在机器人运动控制领域的应用，对元宝产品经理了解AI在物理模拟和机器人学习方面的技术实现有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/t3-code": {
+    "title_clean": "T3 Code：开源代码代理管理工具",
+    "summary": "T3 Code v0.1.18 是一款开源应用，允许用户在一个平台上运行所有代码代理。对于元宝产品经理而言，这展示了AI代理管理工具的发展趋势，可能启发多代理协作功能的设计思路，以及如何整合不同AI工具到统一界面。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai": {
+    "title_clean": "中国工业利润增长14.8%，AI需求持续推动",
+    "summary": "2026年前11个月中国工业利润同比增长14.8%，国家统计局数据显示，人工智能需求持续增长是主要推动因素。这一趋势表明AI技术在工业领域的应用正在转化为实际经济效益，对元宝产品经理了解AI产业落地场景和商业化路径具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": {
+    "title_clean": "Amazon与Meta、OpenAI洽谈AI代理接入购物平台",
+    "summary": "亚马逊正与Meta和OpenAI洽谈合作，计划允许其AI代理访问亚马逊购物网站。这一合作将使AI助手能够直接在亚马逊平台上执行购物任务，为电商与AI代理融合提供新场景，对元宝在服务场景拓展和商业化方面有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "AI Agent"
+    ],
+    "v": 4
   }
 }

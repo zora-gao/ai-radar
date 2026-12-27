@@ -212138,5 +212138,130 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/G-jbfQ0GFZ2WDfNB08Gj7g": {
+    "title_clean": "传统搜索收紧接口后，智能体搜索估值七十亿的成色分析",
+    "summary": "传统搜索收紧接口后，智能体搜索领域估值已达七十亿，本文分析其技术实力、市场表现和商业可持续性，为元宝产品经理评估AI搜索新赛道提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/wzZ8hSG8r5-iaWqVAYN_dw": {
+    "title_clean": "Anthropic工程师：开源模型开发者质疑超级智能理念",
+    "summary": "Anthropic工程师指出开源模型开发者对超级智能持怀疑态度，反映了AI行业内部对技术发展方向的不同观点。这一观点差异可能影响开源与闭源AI产品的竞争策略和产品定位，对元宝的产品方向思考有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/uZ1sRbofJt2Xa_u3TY0xnw": {
+    "title_clean": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
+    "summary": "中国AI制药公司提出十年内用AI攻克所有疾病的目标，展示了AI在药物研发和疾病治疗领域的创新思路。这对元宝产品经理了解AI在医疗健康领域的应用边界和商业化潜力具有重要参考价值，特别是AI辅助决策和复杂问题解决能力的拓展方向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/bPJ1XInPnDH3h6RTbzGjDg": {
+    "title_clean": "清华×流形空间Phycoder：大模型编程能力提升方法",
+    "summary": "清华与流形空间合作开发的Phycoder技术，通过从CUA到RUA的转变，提升了大模型的编程能力。这一研究对AI助手在代码生成和编程辅助方面的能力提升具有重要参考价值，可为元宝产品在编程场景下的功能拓展提供技术思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/wLuu6j92NNakGgEyGkCU3g": {
+    "title_clean": "2027 AI进化峰会落幕：前沿探索者眼中的下一轮智能跃迁",
+    "summary": "2027 AI进化峰会已落幕，会议聚焦前沿探索者对AI下一轮智能跃迁的见解。峰会内容可能涵盖AI技术发展方向、行业趋势及未来应用场景，为产品经理提供AI行业未来走向的参考信息。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": {
+    "title_clean": "法国AI公司Mistral AI遭遇网络攻击",
+    "summary": "法国AI初创公司Mistral AI在11月遭遇安全事件，影响了其部分沙盒环境。作为欧洲重要AI企业，此次事件对元宝产品经理了解AI企业安全防护和风险管控有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/BqWxZ6NKIj0rNbzXILLxwQ": {
+    "title_clean": "多模态OPD技术：单次Rollout提速11.5倍，性能超越在线蒸馏",
+    "summary": "多模态OPD技术通过单次Rollout实现11.5倍的速度提升，性能反超在线蒸馏方法。这一突破性进展对AI多模态模型优化具有重要参考价值，可能影响元宝在处理多模态任务时的性能优化策略。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": {
+    "title_clean": "Google为Gemini添加加密安全防护措施",
+    "summary": "Google宣布为Gemini AI模型添加安全防护措施，防止其被用于削弱加密技术。此举反映了AI公司在安全与功能平衡上的谨慎态度，对AI助手产品在安全边界设计上有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details": {
+    "title_clean": "延世大学数据泄露事件：银行信息与军事记录遭黑客入侵",
+    "summary": "韩国延世大学宣布发生数据泄露事件，黑客获取了学生和员工的身份证号、银行账户信息及军事服役记录。学校已向首尔警方报案调查。此事件提醒AI产品需加强数据安全防护，特别是处理敏感个人信息时的安全措施。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/best-new-tech-business-podcasts-2026": {
+    "title_clean": "2026年最佳科技与商业播客推荐",
+    "summary": "该资讯推荐了2026年值得关注的科技与商业类播客，强调优质播客应具备新颖性、对话性和启发性三个核心要素。对元宝产品经理有一定参考价值，可作为内容创作灵感来源，了解行业热点话题和用户兴趣方向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
   }
 }

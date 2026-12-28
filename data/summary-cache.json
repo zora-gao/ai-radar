@@ -212397,5 +212397,128 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/conjuro": {
+    "title_clean": "Conjuro：AI客户服务与账单管理工具",
+    "summary": "Conjuro是一款面向客户服务团队的AI工具，能够从客户咨询到任务分配再到发票生成实现全流程自动化，确保所有服务都能被准确计费，提高服务效率和收入管理。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/visiongrep": {
+    "title_clean": "visiongrep：AI 图像搜索工具",
+    "summary": "visiongrep 是一款专为 AI Agent 设计的图像搜索工具，类似于文本领域的 grep 命令，能够帮助 AI 系统快速检索和分析图像内容。这一工具对元宝产品经理有参考价值，因为它拓展了 AI Agent 处理多模态数据的能力边界，特别是在图像理解和检索方面。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave": {
+    "title_clean": "CoreWeave：AI数据中心云服务提供商",
+    "summary": "CoreWeave是代表AI数据中心扩张风险与机遇的'新云'服务商，2027年备受关注。其股价今年已下跌20%，反映了市场对AI基础设施投资的谨慎态度。对产品经理而言，这提示AI服务提供商需关注底层基础设施成本与投资风险。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video": {
+    "title_clean": "Trades That Defined 2026：2026年影响全球商业的关键交易",
+    "summary": "2026年全球商业格局因战争、人工智能崛起和通胀重压而重塑。AI深度影响资本市场，通胀推高借贷成本，这些因素共同定义了年度关键交易，为元宝产品经理提供了AI在金融领域应用的重要参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety": {
+    "title_clean": "Anthropic面临2027年销售与AI安全审查加剧",
+    "summary": "Anthropic在创纪录的IPO后，作为上市公司开始适应新的运营环境。该AI模型制造商面临日益增长的销售压力和AI安全审查，这对AI行业监管趋势和公司治理模式具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-isaac-health-3": {
+    "title_clean": "Isaac Health CEO访谈：虚拟专科医疗订阅模式转型",
+    "summary": "Isaac Health联合创始人兼CEO Julius Bruch接受CB Insights采访，分享了公司对市场的看法、客户需求以及业务方向。该公司正在推动虚拟专科医疗服务从消费者订阅模式向其他方向转型。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video": {
+    "title_clean": "经济学家Perry Mehrling逝世：对金融学术界与华尔街的影响",
+    "summary": "经济学家、历史学家和教授Perry Mehrling于2026年逝世，他是Odd Lots节目的长期嘉宾，对学术界和华尔街产生了深远影响，改变了人们对金融领域的理解。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush": {
+    "title_clean": "AI供应链企业涌入香港年末IPO热潮",
+    "summary": "芯片供应商Alkaidsemi Technologies和XTX Technology等AI供应链企业引领香港年末IPO热潮，标志着AI产业链企业融资活跃，对元宝产品经理了解AI行业资本动向和商业化路径有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand": {
+    "title_clean": "量子计算威胁推动Thales硬件需求增长",
+    "summary": "法国国防公司Thales预计将受益于数十亿美元的加密升级浪潮，企业为防范量子计算威胁而加强加密措施，这将带来多年的硬件需求增长。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/ZYPQPKqhq5A6kHxwnMoIZw": {
+    "title_clean": "Pi创始人谈通用AI与具身AI的关系",
+    "summary": "Pi创始人就通用AI与具身AI的关系发表观点，探讨两者的发展路径和竞争关系。这对元宝产品经理了解AI助手领域不同技术路线的发展趋势和战略选择有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

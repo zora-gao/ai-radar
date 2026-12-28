@@ -212349,5 +212349,53 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.theinformation.com/briefings/chinas-legislature-reviews-draft-ai-law": {
+    "title_clean": "中国立法机构审议人工智能法草案",
+    "summary": "中国全国人民代表大会本周将审议人工智能法草案，这是中国首次针对AI领域的专门立法，可能对AI产品监管、合规要求及市场准入产生深远影响，元宝产品经理需关注法规变化对产品设计和业务合规的影响。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/grind-4": {
+    "title_clean": "Grind：MacOS节拍与循环管理工具",
+    "summary": "Grind是一款面向MacOS的音乐创作应用，专注于帮助用户管理和编排节拍与循环。对于元宝产品经理而言，这展示了AI在创意工具领域的应用可能性，尤其是如何通过AI辅助简化音乐创作流程，可能启发AI在创意内容生成与管理场景的产品设计。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips": {
+    "title_clean": "新加坡指控Megaspeed非法转移搭载Nvidia芯片的服务器",
+    "summary": "新加坡指控Megaspeed公司参与非法转移576台搭载Nvidia芯片的服务器，总价值1.6184亿美元。这反映了AI硬件供应链安全与合规问题，对产品经理评估AI芯片获取渠道与供应链风险管理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis": {
+    "title_clean": "EQT提高对Kakaku.com的收购报价，延长与Bain和Oasis的收购战",
+    "summary": "瑞典投资公司EQT再次提高对日本互联网服务公司Kakaku.com的收购报价，延长了其私有化该公司的战役。此举发生在关键投资者Oasis Management表示支持竞争对手Bain的收购提案之后，显示了一场激烈的收购争夺战。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
   }
 }

@@ -212263,5 +212263,91 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.theinformation.com/articles/bytedance-bets-microdramas-next-global-hit": {
+    "title_clean": "字节跳动押注微型连续剧打造全球爆款",
+    "summary": "字节跳动正押注在中国流行的微型连续剧(serialized smartphone shows)作为其全球娱乐战略，这种短剧形式已开始在国际市场获得关注，可能为TikTok创作者提供新的内容变现和用户互动模式。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers": {
+    "title_clean": "马来西亚银行新加坡分行遭遇网络攻击导致客户账户资金被非法转移",
+    "summary": "马来西亚银行新加坡分行的网上银行平台遭受网络安全事件，导致客户账户发生未经授权的资金转移，这是近期针对亚洲金融机构的一系列网络攻击中的最新案例。对产品经理的参考价值在于提醒金融科技领域需加强安全防护措施，特别是涉及资金转移的AI服务场景。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027": {
+    "title_clean": "日本股市2027年有望继续上涨，政策支持与债券收益率压力缓解成关键因素",
+    "summary": "日本股市预计在2027年将继续上涨，政府政策支持和债券收益率上行压力缓解将成为推动股市上涨的关键因素，人工智能相关股票表现尤为突出。这一趋势对产品经理了解AI投资热点和市场走向具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI搜索",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
+    "title_clean": "特朗普警告芯片出口法案将使攻击台湾'不可避免'",
+    "summary": "特朗普警告共和党议员，新的芯片出口管制可能导致第三次世界大战，并称这将使攻击台湾'不可避免'。这一言论反映了地缘政治紧张局势对全球供应链和半导体产业的影响，对产品经理评估地缘政治风险对AI硬件供应链的潜在影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/amazons-black-box": {
+    "title_clean": "Amazon's Black Box：亚马逊股票投资分析",
+    "summary": "亚马逊股票在圣诞节后处于交易低位，文章分析了当前投资亚马逊股票的时机和潜在价值，对关注电商巨头投资动态的产品经理有参考意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption": {
+    "title_clean": "Google限制Gemini模型破解加密软件",
+    "summary": "Google DeepMind宣布对其最新Gemini模型Carbon和Neon实施安全措施，阻止用户利用这些模型破解广泛使用的加密软件。此举反映了AI安全防护的必要性，对产品经理在AI安全边界设计和伦理考量方面有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
+    "title_clean": "亚太地区2026年网络安全警报升级",
+    "summary": "亚太地区2026年网络安全警报升级，疑似AI辅助攻击影响中国支付行业，多起数据泄露导致数百万人个人信息面临风险。这对产品经理了解AI安全威胁及防护需求具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

@@ -212520,5 +212520,69 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/5-hK2X6giWrqRuSHowLa9g": {
+    "title_clean": "TabXLLM：零训练表格预测大模型",
+    "summary": "TabXLLM是一种无需标注、训练或微调的大语言模型，可直接处理新表格数据并进行预测。这项技术突破降低了AI处理表格数据的门槛，为元宝在结构化数据处理方面提供了新的技术路径参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/JIJGMgBAiSGDmhIm37_yoQ": {
+    "title_clean": "物理AI：通吃12大领域的物理仿真工具",
+    "summary": "该资讯探讨物理AI如何实现跨12大领域的统一仿真技术，可能为AI在物理世界模拟和应用提供新方向。对元宝产品经理有参考价值，特别是关注AI在物理世界模拟、多领域应用拓展方面的产品规划。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/bPr3ckCtJoHXJO38yUYjzw": {
+    "title_clean": "超小型AI模型：仅154字节三行代码实现95%准确率",
+    "summary": "研究人员开发出仅154字节、三行代码的微型AI模型，准确率高达95%。这一突破性进展对边缘计算和资源受限环境下的AI应用有重要参考价值，可能为元宝产品在轻量化部署和低功耗场景提供新思路。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/o0-DFnfBd1abBnRz1ITGNQ": {
+    "title_clean": "Agent越多，写代码反而越差?CoCoder找到更优分工方式",
+    "summary": "CoCoder研究指出，过多AI Agent协作可能导致代码质量下降，提出了更优的Agent分工方式。这对AI Agent协作模式设计有重要参考价值，特别是对于需要多Agent协作的代码生成场景，产品经理可从中获取团队协作优化的思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/6K0mibFl41AfQPuYD9lIUg": {
+    "title_clean": "上交大等提出M-WAM：机器人三维轨迹预演工具",
+    "summary": "上海交通大学等机构提出M-WAM技术，可在单张4090显卡上实现81毫秒的机器人三维轨迹预演，大幅提升机器人运动规划效率。这项技术对AI机器人交互和自动化场景有重要参考价值，可能影响元宝在物理世界交互方向的产品规划。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
   }
 }

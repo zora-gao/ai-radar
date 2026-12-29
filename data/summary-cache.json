@@ -212892,5 +212892,463 @@
       "AI助手"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/swapcap": {
+    "title_clean": "SwapCap：Mac键盘可视化映射工具",
+    "summary": "SwapCap是一款Mac键盘可视化映射工具，允许用户通过直观的界面重新映射键盘按键，类似于物理键盘键帽的交换功能，为用户提供个性化的键盘操作体验。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/latte": {
+    "title_clean": "Latte：Claude 代码队列管理工具",
+    "summary": "Latte 是一款允许用户排队执行 Claude Code 的工具，用户可以提交代码任务后关闭电脑休息，任务完成后会收到通知。这解决了长时间运行代码任务需要持续保持设备在线的痛点，为 AI 代码执行场景提供了异步处理方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/clipstyles": {
+    "title_clean": "ClipStyles：Claude视频剪辑工具",
+    "summary": "ClipStyles是一款专为Claude设计的视频编辑工具，能够帮助用户快速制作完成短视频内容。该工具可能简化了视频编辑流程，使AI助手Claude能够直接生成或编辑专业级视频内容，这对元宝产品经理探索AI视频生成与编辑功能具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/dinghy-2": {
+    "title_clean": "Dinghy Chat：开源客服聊天工具",
+    "summary": "Dinghy Chat是一款开源的客服聊天工具，作为Crisp和Intercom的替代方案。产品经理可关注其开源特性和轻量化设计，评估是否适合作为元宝客服功能的低成本替代方案或参考其开源架构。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/miniartisan": {
+    "title_clean": "MiniArtisan：激光切割书籍角落与木质模型设计工具",
+    "summary": "MiniArtisan是一款专注于激光切割书籍角落和木质模型设计的工具，为用户提供定制化的手工设计解决方案。产品经理可关注其AI辅助设计功能如何降低手工创作门槛，以及这种垂直场景的AI工具如何拓展AI在创意设计领域的应用边界。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/xXG-FcKzdWL38LziugKP1Q": {
+    "title_clean": "OpenAI翁家翌：365字节代码实现机器人转笔",
+    "summary": "OpenAI研究员翁家翌仅用365字节代码，通过6.3Astra模型实现了机器人转笔功能，展示了AI模型在精细动作控制上的突破，为AI在物理交互领域的应用提供了新思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/SZizFz78s4dRUZS7hwvB4A": {
+    "title_clean": "SimMarketBench：AI大模型市场模拟评测工具",
+    "summary": "SimMarketBench评测了11个大模型在600个模拟市场场景中的表现，结果显示所有模型均未达到及格线。这一评测为AI产品经理提供了关于大模型在复杂市场环境中实际应用能力的参考，有助于评估当前AI技术在商业场景中的局限性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase": {
+    "title_clean": "美国法院叫停Kalshi、Coinbase等平台的个股衍生品交易",
+    "summary": "美国联邦法院命令监管机构临时叫停Kalshi、Coinbase和Kraken旗下的Bitnomial平台上的个股永续期货交易，法院正在权衡对一项法律挑战的最终决定。这一监管动态对加密货币和金融科技平台的产品合规方向具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/UzVlYOJyFgvys6__t3vZGw": {
+    "title_clean": "多模态连续流走出潜空间，中科大等提出原生像素空间的统一连续流",
+    "summary": "中科大团队提出多模态连续流技术，突破传统潜空间限制，实现原生像素空间的统一连续流处理。这一技术进展对AI多模态处理能力提升有重要参考价值，可能影响元宝在图像、文本等多模态融合交互方面的技术路线规划。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video": {
+    "title_clean": "黑客窃取谷歌Gemini AI代码",
+    "summary": "谷歌报告称黑客入侵其云测试环境，窃取了Gemini 4 Hydrogen和Gemini 4 Carbon模型的代码副本，但未涉及客户或训练数据。此事件对AI产品经理有参考价值，提示需加强AI模型代码安全防护。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing": {
+    "title_clean": "Anthropic、OpenAI等AI公司CEO将出席2月国会听证会",
+    "summary": "Anthropic、OpenAI等五家领先AI公司高管将于2月出席美国众议院能源与商业委员会听证会，由众议院能源与商业委员会主席Frank Pallone宣布。此事件反映AI监管政策动向，对产品经理了解行业监管环境与合规要求具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video": {
+    "title_clean": "S&P 500：AI抛售引发'死亡十字'信号",
+    "summary": "美股因担忧美国加强对AI模型开发商的监管而下跌，S&P 500出现'死亡十字'技术形态，反映市场对AI投资风险的担忧加剧。这一信号对AI产品经理评估市场情绪和监管风险具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/12-charts-explain-2026": {
+    "title_clean": "12 Charts That Explain 2026：AI发展趋势分析",
+    "summary": "该文章通过12个图表分析了2026年AI发展状况，指出尽管AI革命持续推进，但社会对AI的担忧情绪也在增长。这些图表可能包含AI技术发展、应用场景、市场趋势等关键数据，对产品经理了解行业走向和潜在挑战有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications": {
+    "title_clean": "SpaceX：申请发射月球通信卫星网络",
+    "summary": "SpaceX向美国政府申请发射环绕月球的卫星网络，旨在为月球表面及附近区域提供通信服务。这反映了太空通信基础设施的发展趋势，对元宝产品经理了解卫星通信技术及未来可能的太空服务场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing": {
+    "title_clean": "科技巨头CEO出席美国国会AI听证会：马斯克、奥特曼等出席",
+    "summary": "OpenAI、Anthropic、Alphabet、Meta和SpaceX等科技公司的CEO将出席美国国会关于AI的听证会，这反映了AI监管已成为政策关注焦点，对产品经理了解行业监管趋势和政策影响具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns": {
+    "title_clean": "意大利放弃欧盟AI数据中心建设计划",
+    "summary": "意大利因需求担忧而放弃申请欧盟资金建设大型AI数据中心，表明政府对AI基础设施投资持谨慎态度。这对元宝产品经理评估AI基础设施投资时机和区域市场策略有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+    "title_clean": "Nvidia：AI实验室与机器人领域最大投资布局",
+    "summary": "Nvidia近两年利用其增长财富投资了超过100家AI初创企业，重点布局AI实验室和机器人领域。这些投资反映了Nvidia在AI产业链的战略布局，对元宝产品经理了解AI巨头投资方向和行业热点具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI Agent",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
+    "title_clean": "Google AI：2026年60项重大产品发布时间线",
+    "summary": "Google AI公布了2026年60项重大产品发布的时间线，包括Gemini 4、Gemini Omni、Pixel 11等核心产品。这展示了Google在AI模型、硬件和生态系统方面的年度规划，对元宝产品经理了解行业巨头的产品路线图和竞争态势具有重要参考价值。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+    "title_clean": "Google：2026年12月最新AI产品更新",
+    "summary": "Google发布了2026年12月的最新AI产品更新，涵盖其AI助手、搜索和云服务等领域的功能增强。这些更新可能影响AI助手交互体验、多模态能力及商业化策略，对元宝产品经理了解行业头部企业的技术演进方向有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/opinion-is-the-iphone-behind-falling-birthrates-video": {
+    "title_clean": "iPhone是否导致生育率下降？",
+    "summary": "Bloomberg Opinion专栏作家Daniel Moss提出观点，在分析生育率下降的长期经济和社会因素时，可能忽略了iPhone等智能手机这一显而易见的因素。这一观点为产品经理提供了思考科技产品对社会行为潜在影响的视角，特别是关于数字设备如何改变人类生活习惯和决策。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/-need-to-be-in-ai-trade-selectivity-is-key-says-malik-video": {
+    "title_clean": "Modera分析师：2027年AI行业投资需谨慎选择",
+    "summary": "Modera分析师Gaurav Malik指出，2027年科技和能源巨头将从2026年的高点回落，消费和工业领域将迎来增长机会。他强调AI行业投资需要谨慎选择，而非盲目跟风，这对元宝产品经理判断AI行业投资趋势和产品方向有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/ai-wobbles-to-bring-rate-volatility-in-2027-brooks-video": {
+    "title_clean": "AI贸易波动或致2027年美国国债利率剧烈震荡",
+    "summary": "TD证券策略师Molly Brooks警告，AI贸易放缓可能导致2027年美国国债利率出现剧烈波动。这一预测对元宝产品经理评估AI经济影响及金融场景服务价值有参考意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products": {
+    "title_clean": "Google实验室尝试将Gemini打造成热门AI产品",
+    "summary": "Google高级产品高管Simon Tokumine分享个人使用AI工具的经验，将Gemini用于处理深夜邮件和想法，展示了AI助手在个人知识管理场景的应用价值，为元宝产品经理提供了AI助手在个人生产力工具方向的产品设计参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-gaming-operator-latest-to-be-hit-by-cyber-hack": {
+    "title_clean": "新加坡博彩运营商遭遇网络攻击",
+    "summary": "新加坡唯一的彩票运营商和博彩公司成为该国最新遭遇网络攻击的实体，此次安全事件影响了近50万用户。这提醒产品经理需重视AI系统在处理敏感数据时的安全防护措施，特别是在涉及用户隐私和金融交易的场景中。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/J1XkA3txTAO-ipmh6hvHaA": {
+    "title_clean": "中国公司开源5B模型迎战Astra：大模型实时作业能力提升",
+    "summary": "中国公司开源5B参数模型，专注于提升大模型在实时作业场景下的表现，以应对Astra等竞争对手。这一开源模型可能为元宝在实时交互和任务执行方面提供技术参考，特别是在具身智能和实时响应领域。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value": {
+    "title_clean": "Tipsy Chat：中国AI伴侣应用获10亿美元估值",
+    "summary": "中国AI伴侣应用Tipsy Chat在两年内估值翻倍至10亿美元，反映投资者对实用AI产品的兴趣。该应用被苹果下架但仍获融资，表明AI伴侣类产品有市场潜力，但也面临平台政策风险。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist": {
+    "title_clean": "美国将中国存储企业CXMT移出国防部黑名单",
+    "summary": "美国国防部将中国存储企业CXMT从涉嫌支持中国军队的黑名单中移除，这一决定发生在中美就AI限制措施发生冲突之际。这一政策变化可能影响全球AI供应链格局，对元宝产品经理评估地缘政治对AI产业链的影响具有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/michael-saylors-strategy-pauses-bitcoin-buying": {
+    "title_clean": "Michael Saylor暂停比特币购买：最大企业持有者结束八周连续增持",
+    "summary": "MicroStrategy公司作为最大企业比特币持有者，在连续八周增持后暂停购买比特币。这一动向可能反映机构对比特币短期市场态度变化，对元宝产品经理了解机构投资者在加密资产策略调整有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-28/bloomingdale-s-ceo-on-holiday-shopping-outlook-video": {
+    "title_clean": "Bloomingdale's CEO谈假日购物前景",
+    "summary": "Bloomingdale's CEO Olivier Bron探讨百货商店如何重新定义自身以适应不断变化的消费者需求，分享公司转型策略和假日购物展望，为零售业AI服务场景提供参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling": {
+    "title_clean": "Anthropic：Claude桌面应用收集用户数据测试防转售",
+    "summary": "Anthropic的Claude桌面应用在测试中收集部分用户数据，旨在识别违反使用政策转售AI访问权限的行为。此事件引发对AI应用数据收集边界和用户隐私的关注，产品经理需评估类似功能的数据合规风险与用户信任平衡。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+    "title_clean": "Google搜索：2027年新年目标达成工具",
+    "summary": "Google展示了如何利用AI模式、搜索实时功能、个人智能和Google Flights等工具帮助用户实现2027年新年目标，展示了AI在个人目标管理场景的应用价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video": {
+    "title_clean": "市场乐观情绪忽视了AI投资风险：Noviskis",
+    "summary": "Jessica Noviskis指出市场低估了AI融资风险，高借贷成本和资本支出减弱可能损害经济。这对产品经理评估AI商业化路径和投资回报有重要参考价值，提醒在AI产品规划中需考虑经济环境对用户付费意愿的影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers": {
+    "title_clean": "Fluidstack：AI数据中心建设竞争者",
+    "summary": "Fluidstack作为小型云服务提供商，在谷歌推广其自研AI芯片过程中扮演关键角色，现通过多项合作数据中心的合作，积极进入AI基础设施竞争领域，对AI服务提供商的硬件选择与合作策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data": {
+    "title_clean": "2026年创业公司创多项融资与IPO新纪录",
+    "summary": "2026年创业公司在融资和IPO领域打破多项历史记录，多家公司估值达到前所未有的高度。这反映了投资者对高增长科技企业的持续信心，可能预示着AI等热门赛道的资本热度将持续，对元宝产品经理判断市场趋势和融资环境有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-sleep-ai-2": {
+    "title_clean": "Sleep.ai：AI睡眠健康服务CEO访谈",
+    "summary": "Sleep.ai创始人兼CEO Colin Lawlor接受CB Insights采访，分享公司对市场的看法、客户需求分析及服务案例，展示了AI在睡眠健康领域的应用方向与商业模式。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges": {
+    "title_clean": "新加坡对Megaspeed公司提起刑事指控，指控其走私英伟达AI芯片",
+    "summary": "新加坡首次对Megaspeed International Pte公司提起刑事指控，表明该国打击英伟达AI芯片走私的决心。这一事件反映了AI芯片供应链管控的加强，对AI硬件供应和成本控制有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.cbinsights.com/research/ceo-interview-progrowth-marketing-services": {
+    "title_clean": "ProGrowth Marketing Services CEO访谈：营销服务市场洞察",
+    "summary": "ProGrowth Marketing Services首席执行官Siva Cotipalli接受CB Insights采访，分享其对市场变化、客户需求的看法及公司战略。内容包含营销服务行业趋势分析，对元宝产品经理了解企业级营销服务市场动态具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

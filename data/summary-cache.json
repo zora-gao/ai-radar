@@ -212584,5 +212584,313 @@
       "服务场景"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/trinkets": {
+    "title_clean": "Trinkets：小型动画SVG插图工具",
+    "summary": "Trinkets是一款提供小型动画SVG插图的服务，可为产品界面提供轻量级动态视觉元素。对于元宝产品经理而言，这可能是一个增强用户界面交互性和视觉吸引力的潜在资源，特别是在需要轻量级动画效果的场景中。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/andromedus": {
+    "title_clean": "Andromedus：TypeScript 实时开源数据库",
+    "summary": "Andromedus 是一款专为 TypeScript 设计的开源实时数据库，为 TypeScript 开发者提供实时数据存储和同步功能。这对元宝产品经理有参考价值，特别是在考虑为 TypeScript 生态构建 AI 服务或工具时，了解这类基础设施工具有助于评估技术栈兼容性和开发效率。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/rimlet": {
+    "title_clean": "Rimlet：Mac触控板边缘控制工具",
+    "summary": "Rimlet是一款Mac应用，允许用户通过触控板边缘执行操作，如启动应用、切换窗口等，提供更高效的交互方式。这为元宝产品经理提供了关于边缘交互和触控板操作的新思路，可能启发类似的多模态交互设计。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/geulsoe": {
+    "title_clean": "Geulsoe：2027年打字机日记应用",
+    "summary": "Geulsoe是一款专为2027年设计的PC端打字机风格日记应用，强调在电脑上永久保存个人日记内容。这款产品针对注重数字记录的用户，提供简洁复古的日记体验，对元宝在个人记录类AI应用开发上有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/all-things-pm-ai-pm-course": {
+    "title_clean": "Ask by AllthingsPM：产品问答社区",
+    "summary": "AllthingsPM推出的产品问答平台，用户可提问产品相关问题并查看回答者身份及来源信息。这为产品经理提供了专业问答社区参考，有助于了解行业问题解答方式和专家观点来源。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/cloudy-7": {
+    "title_clean": "Cloudy：Mac菜单栏Cloudflare Workers工具",
+    "summary": "Cloudy是一款轻量级Mac应用，仅占用567KB空间，允许用户在系统菜单栏直接使用Cloudflare Workers功能，简化了开发者对边缘计算的访问和管理。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/telegram-messenger": {
+    "title_clean": "TinyASR by Telegram：离线多语言语音转文本工具",
+    "summary": "Telegram推出TinyASR，支持75种离线语音转文本，模型大小约35MB。这展示了轻量级语音技术的进步，对元宝在多语言支持和离线功能方面有参考价值，特别是在资源受限场景下的语音处理方案。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/jife": {
+    "title_clean": "Jife：日英双语电视字幕工具",
+    "summary": "Jife是一款为Google TV提供日语节目实时英文字幕的工具，解决了日语电视内容语言障碍问题。产品经理可参考其多语言实时字幕技术，为元宝添加跨语言视频内容理解功能，拓展多模态交互场景。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/invofox": {
+    "title_clean": "Invofox Field Provenance：数据来源追踪工具",
+    "summary": "Invofox Field Provenance 是一款数据来源追踪工具，能够清晰展示每个提取数据的原始来源，帮助用户验证数据准确性和追溯信息来源，对需要处理复杂数据来源的AI产品经理有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/vessel-10": {
+    "title_clean": "Vessel：React框架开发工具",
+    "summary": "Vessel是一款自称最快的React框架开发工具，专注于提升React应用的开发速度和性能。对于元宝产品经理而言，这反映了前端开发工具对AI助手产品界面构建的潜在影响，值得关注其技术特性和性能优势。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/abandoned-drug-thiel-protege-happy-marriage-tech-science": {
+    "title_clean": "Thiel门徒投资被遗弃药物与科技科学结合项目",
+    "summary": "Peter Thiel的门徒Jason Camm投资了从肽类到迷幻药物等多种生物科技和科学概念项目，展示了科技与科学结合的新兴投资方向，对AI助手在健康和药物发现领域的应用场景有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism": {
+    "title_clean": "Shopify股价创新高：AI助力电商销售增长",
+    "summary": "Shopify股价创下历史新高，主要受益于在线销售增长及人工智能对电商业务的积极影响。这一趋势表明AI正在成为电商平台的重要增长驱动力，对元宝在电商服务场景的AI应用具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/wee-woo": {
+    "title_clean": "Wee Woo：MacBook安全防护工具",
+    "summary": "Wee Woo是一款为MacBook提供安全防护的应用，可作为MacBook的安全卫士，帮助用户保护设备安全。这款产品对元宝产品经理在AI安全助手领域的产品设计和功能拓展有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors": {
+    "title_clean": "Nvidia面临立法者和投资者持续压力",
+    "summary": "芯片制造商Nvidia及其CEO黄仁勋正寻求在持续丑闻中保持稳定。该资讯反映了AI硬件巨头面临的政治和商业压力，对元宝产品经理了解AI基础设施供应商的监管风险和市场信心变化有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data": {
+    "title_clean": "新加坡财富管理平台Endowus遭遇客户数据泄露",
+    "summary": "新加坡财富管理平台Endowus宣布发生客户数据泄露事件，该平台管理着超过170亿新元的资产。此次事件涉及客户个人数据安全，对AI助手在金融领域的应用和数据保护具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion": {
+    "title_clean": "蚂蚁集团旗下Robbyant获8.98亿美元融资，用于人形机器人扩展与基础模型开发",
+    "summary": "蚂蚁集团旗下人形机器人公司Robbyant获得8.98亿美元融资，资金将用于人形机器人业务扩展和基础模型开发。这笔大额融资表明科技巨头对人形机器人领域的持续投入，对AI助手产品经理了解行业资本流向和技术发展方向具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/vTilJfnSG_5bXFf3ChMHFg": {
+    "title_clean": "原方智能发布「Rehearsal」框架：世界模型具身强化学习工具",
+    "summary": "原方智能发布「Rehearsal」框架，将世界模型与具身强化学习结合，提升AI系统在模拟环境中的学习效率与决策能力。这一技术突破对开发更智能的AI助手和Agent具有重要参考价值，可能改变AI训练范式。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/300-million-tiktok-settlement-payment-routed-commerce-department-fund-trump-projects": {
+    "title_clean": "TikTok 3亿美元和解款经商务部转至特朗普项目",
+    "summary": "民主党参议员揭露，TikTok支付的3亿美元和解款被通过美国商务部转至特朗普的华盛顿特区改造项目，这可能引发政治与商业利益冲突问题，对理解科技公司与政府关系及平台合规风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms": {
+    "title_clean": "日本AI投资转向小型软件与网络安全公司",
+    "summary": "日本投资者正将AI投资转向小型科技企业，特别是软件和网络安全领域，认为AI技术的普及将提升这些公司的盈利能力。这一趋势反映了AI投资策略的转变，对元宝产品经理了解AI投资热点和市场方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats": {
+    "title_clean": "Nextdc 拒绝 Goodman 和 Digital Realty 董事会席位提案",
+    "summary": "澳大利亚数据中心运营商 Nextdc 拒绝了 Goodman Group 和 Digital Realty Trust 提出的重塑董事会和业务的提案，指控这两家竞争对手试图控制公司。这反映了数据中心行业的竞争态势和企业治理动态，对元宝产品经理了解企业级服务领域的竞争格局有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+    "title_clean": "Perplexity：AI模型能力评估工具",
+    "summary": "Perplexity推出了一种评估前沿AI模型能力的方法，通过单词猜测游戏形式测试AI能力，但实际操作比表面看起来更复杂。这对产品经理了解AI能力评估方法有参考价值，可能启发元宝的模型测试与能力边界探索功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks": {
+    "title_clean": "Anthropic因安全限制引发安全研究人员不满",
+    "summary": "Anthropic以安全为由限制其最新模型功能，却导致原本应最支持其安全理念的研究人员感到疏远。这一决策可能影响AI安全研究生态，对产品经理评估安全与功能平衡策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data": {
+    "title_clean": "Electrolux遭遇网络攻击，澳大利亚客户数据可能泄露",
+    "summary": "瑞典家电制造商Electrolux宣布，其澳大利亚在线商店遭遇网络攻击，黑客可能收集了客户信用卡信息长达四个月。此次事件提醒产品经理关注AI服务在处理用户支付数据时的安全防护措施，以及如何应对数据泄露风险。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks": {
+    "title_clean": "印度警方逮捕一对夫妇，多国银行遭遇网络攻击",
+    "summary": "印度警方逮捕了一对夫妇，这起案件与印度国有银行马哈拉施特拉邦银行遭遇的网络攻击有关。近期该国多家银行接连发生网络安全事件，凸显了金融机构面临的网络安全挑战，对AI安全防护产品经理有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/-5FhcUwbMEVdLqg5ePQKRg": {
+    "title_clean": "蚂蚁百灵开源新一代Flash模型",
+    "summary": "蚂蚁百灵开源了新一代Flash模型，这是其AI大模型家族的新成员。作为国内科技巨头的重要AI布局，这一开源动作可能影响国内AI模型生态格局，对元宝产品经理了解国内AI模型发展动态和开源策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
   }
 }

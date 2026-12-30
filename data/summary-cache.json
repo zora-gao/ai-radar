@@ -213618,5 +213618,228 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/wislet": {
+    "title_clean": "Wislet：3D天气岛屿可视化工具",
+    "summary": "Wislet将天气信息以3D岛屿形式可视化呈现，将抽象的气象数据转化为具象的微型景观，为用户提供直观且富有创意的天气体验。这种创新交互方式对元宝在多模态展示和场景化服务方面具有启发价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/bloodmotion": {
+    "title_clean": "Bloodmotion：HTML转视频开源工具",
+    "summary": "Bloodmotion是一款开源软件，无需浏览器即可将HTML内容转换为视频。这一工具对产品经理有参考价值，因为它可能为AI助手提供新的内容生成方式，特别是在将网页内容转化为视频格式方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/tesser-2": {
+    "title_clean": "Tesser：AI 编程代理云平台",
+    "summary": "Tesser 是一个专为编程代理和工作树设计的云平台，为 AI 代码助手提供基础设施支持。该产品解决了 AI 编程代理需要稳定运行环境的问题，对元宝在 AI 编程助手领域的产品规划有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/github-copilot": {
+    "title_clean": "GitHub Copilot Automations for JetBrains：JetBrains IDE中AI编码任务自动化工具",
+    "summary": "GitHub推出Copilot Automations功能，允许开发者在JetBrains IDE中设置和调度重复性AI编码任务，提升开发效率。这一工具展示了AI在自动化编程工作流中的应用，对元宝产品经理在AI助手功能扩展和自动化场景设计方面有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash": {
+    "title_clean": "Anthropic移除隐藏追踪代码：用户隐私保护引发产品调整",
+    "summary": "Anthropic在Claude桌面应用中发现并移除了未披露的计算机信息收集工具，该工具引发用户强烈反弹和间谍软件指控。事件反映AI产品在数据收集与用户隐私间的平衡问题，对产品经理设计透明数据策略有警示意义。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct": {
+    "title_clean": "预测2027：谷歌将收购Instinct",
+    "summary": "该预测文章指出谷歌在AI领域仍有明显短板，缺乏能与独立AI Agent应用竞争的产品，可能将在2027年收购Instinct公司以填补这一空白。这对元宝产品经理有参考价值，反映了AI Agent领域竞争格局变化及大厂可能的战略动向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election": {
+    "title_clean": "意大利警告选举前网络攻击激增十倍",
+    "summary": "意大利政府官员警告称，过去三个月网络攻击数量较去年同期增长超过十倍，对关键行业构成系统性风险。这一趋势表明选举期间网络安全威胁显著上升，对AI安全防护产品和服务需求可能增加。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data": {
+    "title_clean": "AI与生物科技推动十亿美元级初创企业收购激增",
+    "summary": "根据Crunchbase数据，截至12月中旬，全球已有73家获得风投支持的私营公司今年以10亿美元或更高估值被收购，AI和生物科技领域成为推动这一并购浪潮的主要力量。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-30/coreweave-prepares-for-another-dizzying-year-in-ai-demand": {
+    "title_clean": "CoreWeave：AI云服务需求波动应对",
+    "summary": "CoreWeave作为云服务提供商在2026年经历了AI需求的大幅波动，反映了市场对AI服务需求的不稳定性。这对元宝产品经理了解AI服务市场波动性、客户需求变化以及云服务提供商的应对策略具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear": {
+    "title_clean": "SK海力斯计划斥资70亿美元购买ASML芯片制造设备",
+    "summary": "SK海力斯将斥资约70亿美元从ASML购买深紫外光刻设备，以扩大产能并与本土竞争对手三星电子展开竞争。这反映了半导体行业在AI芯片需求激增背景下的产能扩张趋势，对AI硬件供应链和芯片成本有直接影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats": {
+    "title_clean": "新加坡网络攻击事件：AI加剧黑客威胁致数百万数据泄露",
+    "summary": "新加坡遭遇大规模网络攻击，导致数百万人个人数据泄露，暴露了全球数字化程度最高经济体之一的安全漏洞。AI技术被用于增强黑客攻击能力，这对AI安全防护和合规性建设具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026": {
+    "title_clean": "亚洲2026年AI供应链IPO热潮与市场调整",
+    "summary": "2026年亚洲IPO市场因AI供应链需求强劲创下四年新高，但随后投资者对前景的担忧导致市场势头减弱。这一趋势反映了AI产业链投资热度及市场情绪变化，对元宝产品经理评估AI商业化路径和投资环境具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI搜索",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+    "title_clean": "Meta AI战略内外不一：公开宣传与内部认知存在差异",
+    "summary": "Meta公司公开宣传AI战略乐观积极，但首席AI官员私下表达了不同看法。这反映了大型科技公司AI战略宣传与实际内部认知可能存在差距，对产品经理评估AI产品市场定位和内部战略一致性有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": {
+    "title_clean": "AI使用成本将下降，开发成本将上升",
+    "summary": "AI投资者和创始人预测2027年AI智能服务成本将下降，基础设施将整合，前沿实验室的定价能力将面临压力，这将重塑AI公司的竞争格局和投资者的资金流向。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/liberty-global-to-sell-stake-in-belgium-s-wyre-for-711-million": {
+    "title_clean": "Liberty Global出售比利时宽带业务Wyre多数股权",
+    "summary": "Liberty Global将比利时宽带业务Wyre的多数股权以7.11亿欧元出售给法国私募股权集团Ardian，此举旨在减少债务并为计划中的上市做准备。这一交易反映了通信行业资产重组趋势，对元宝产品经理了解行业资本动向和潜在合作机会有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropics-loss-openais-win": {
+    "title_clean": "Anthropic的损失可能成为OpenAI的胜利",
+    "summary": "Anthropic与OpenAI在2026年取得显著进展，2027年对两家AI开发者将更为关键。OpenAI高管已讨论春季IPO计划，这可能改变AI行业竞争格局，对元宝产品经理了解头部企业战略动向有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-28/nordstrom-forges-path-forward-as-a-private-company-video": {
+    "title_clean": "Nordstrom：零售商私有化转型案例",
+    "summary": "Nordstrom在2025年回归私有化后庆祝125周年，其高管团队分享了公司战略转型经验。作为传统零售商私有化案例，对元宝探索AI助手在商业服务场景中的应用具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/singapore-s-ihh-healthcare-restricts-hospital-websites-post-cybersecurity-breach": {
+    "title_clean": "新加坡最大私立医疗集团IHH遭遇网络安全攻击后限制医院网站访问",
+    "summary": "新加坡最大私立医疗运营商IHH Healthcare遭遇网络安全攻击后，临时限制了部分网站和交互功能访问。此事件提醒产品经理关注AI系统在医疗场景中的安全防护措施，以及如何设计安全机制保障用户数据和服务连续性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

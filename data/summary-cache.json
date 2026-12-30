@@ -213518,5 +213518,105 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/outpost-7": {
+    "title_clean": "Outpost：软件开发机器安全工具",
+    "summary": "Outpost是一款专为软件开发机器设计的安全工具，旨在保护构建软件的机器免受安全威胁。对于元宝产品经理而言，这反映了AI开发工具链中安全防护的重要性，可作为AI助手在开发场景中安全功能的参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ai-usb-hub": {
+    "title_clean": "AI USB Hub：AI设备重启管理工具",
+    "summary": "这是一款AI USB集线器产品，允许AI代理逐个重启USB设备。对于元宝产品经理而言，这展示了AI代理在硬件设备管理方面的应用场景，可能启发AI助手在设备控制、故障排除等场景的功能拓展。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/left-on-readme": {
+    "title_clean": "Left on README：代码助手使用成本分析工具",
+    "summary": "Left on README 是一款工具，帮助开发者监控和分析其使用的AI代码助手的使用情况与成本。该工具能够追踪开发者如何与AI代码助手交互，以及这些交互产生的费用，为产品经理了解AI编程助手的使用模式和成本结构提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/taperec-cassette-memo": {
+    "title_clean": "TapeREC：iPhone磁带式语音录音工具",
+    "summary": "TapeREC是一款为iPhone设计的模拟磁带式语音录音工具，提供复古的触感体验。这款产品将传统磁带录音的物理交互与现代智能手机结合，为用户提供独特的录音体验，对元宝产品经理在AI交互设计上提供复古与现代融合的参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/yapshelf": {
+    "title_clean": "YapShelf：AI聊天内容知识库工具",
+    "summary": "YapShelf是一款将已有AI聊天内容转化为个人知识库的工具，帮助用户将对话信息整理为可检索的第二大脑，对产品经理有参考价值在于探索AI聊天内容管理与知识沉淀功能。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/aware-10": {
+    "title_clean": "Remote for Aware Sessions：AI编程会话远程共享工具",
+    "summary": "Remote for Aware Sessions 是一款允许用户通过链接共享实时AI编程会话的工具，使远程协作和代码审查更加便捷。产品经理可关注此类协作工具如何提升AI编程助手的实用性和团队协作效率。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/anvil-9": {
+    "title_clean": "Anvil：AI模型训练工具",
+    "summary": "Anvil是一款支持使用Claude Code、Codex或任何AI代理来训练开放模型的工具，为AI开发者提供模型训练能力，可能对元宝的产品经理在AI模型训练和集成方面提供参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/magic-middle-click": {
+    "title_clean": "Magic Middle Click：苹果Magic鼠标中键功能增强工具",
+    "summary": "一款为苹果Magic鼠标添加中键点击功能的工具，解决Magic鼠标缺乏中键的问题，提升用户在浏览网页和导航时的操作效率，对产品经理思考鼠标交互设计有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

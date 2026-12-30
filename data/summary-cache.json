@@ -213350,5 +213350,173 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/resaved": {
+    "title_clean": "Resaved：Mac端内容保存管理工具",
+    "summary": "Resaved是一款Mac应用，将用户保存的所有内容整合到一个统一库中，提供便捷的内容管理解决方案。产品经理可参考其内容聚合与组织方式，优化元宝的内容保存与分类功能。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california": {
+    "title_clean": "OpenAI IPO或为加州带来税收收益",
+    "summary": "Anthropic上月成功IPO为投资者和员工带来丰厚回报，同时为加州和纽约市创造了税收收益。这预示着OpenAI未来可能的IPO也将为加州政府带来可观的税收增长，对评估AI公司上市对地方经济的影响有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/stint": {
+    "title_clean": "Stint Browser：Rust无头浏览器工具",
+    "summary": "Stint Browser是一款基于Rust语言开发的无头浏览器，专为脚本编写、网络爬虫和AI代理设计，为自动化任务提供轻量级解决方案，对元宝产品经理在AI代理执行能力和跨应用操作场景方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df": {
+    "title_clean": "ZigZag：现代机器刺绣工具",
+    "summary": "ZigZag是一款专注于现代机器刺绣的工具软件，提供数字化刺绣设计和功能。对于元宝产品经理而言，此资讯虽与AI助手/Agent核心业务关联度不高，但可作为垂直领域AI应用场景的参考案例，了解AI在传统工艺数字化中的潜在应用价值。",
+    "score": 35,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/sec-asked-extensive-questions-around-anthropics-compute-deals-ipo": {
+    "title_clean": "SEC就Anthropic云计算交易提出多项IPO前质询",
+    "summary": "美国证券交易委员会要求Anthropic在其IPO招股说明书中详细披露其云计算承诺和与云提供商的关系，这反映了监管机构对AI公司计算成本和云依赖性的关注，对元宝产品经理了解AI公司基础设施成本和合规风险有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/8q2ua6d1nP1VCsnR60k9hg": {
+    "title_clean": "国产编程语言Flash重回全球前端编程前五",
+    "summary": "国产编程语言Flash在全球前端编程语言排名中重回前五，表明中国在前端开发领域仍有竞争力，这对元宝产品经理评估技术生态和用户开发环境变化有参考价值。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/IY1I4nhIZ2PGZy8vsbgQNQ": {
+    "title_clean": "AAAI2027ISparSROT：半松弛最优运输的近无损百倍加速",
+    "summary": "该研究提出了一种名为ISparSROT的算法，实现了半松弛最优运输的近无损百倍加速。这一技术突破可能对AI模型训练和优化产生重要影响，为元宝产品在处理大规模数据时提供性能优化参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models": {
+    "title_clean": "黑客窃取谷歌Gemini模型代码",
+    "summary": "谷歌披露黑客冒充员工窃取了Gemini模型代码，包括今年10月发布的Gemini 4 Carbon旗舰模型。此事件对AI产品经理有警示价值，提醒关注模型安全与代码保护措施。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/us-slams-eu-deforestation-rules-ahead-of-policy-s-rollout": {
+    "title_clean": "美国批评欧盟森林砍伐新规",
+    "summary": "美国特朗普政府批评欧盟即将实施的森林砍伐限制规则，认为该政策平衡性不足，可能威胁到数十亿美元的贸易利益。这一政策动向反映了国际环保政策与商业利益之间的冲突，对元宝产品经理了解全球政策环境变化及其潜在商业影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas": {
+    "title_clean": "美国东南部风险投资份额降至历史最低",
+    "summary": "根据Crunchbase数据，今年美国东南部地区初创公司仅获得不到3%的风险投资，创下历史新低，且这一比例已连续多年持续下降。这一趋势可能影响AI创业公司的区域分布和人才流向，对元宝产品经理评估市场扩张策略和区域竞争格局有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": {
+    "title_clean": "AI在2027年可能为员工带来更多安全漏洞",
+    "summary": "AI尚未导致就业末日，但正在挤压初级程序员岗位，同时创造建筑领域工作，并可能增加对网络安全防御人员的需求。这一趋势对产品经理评估AI对就业市场的影响及安全相关服务机会有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale": {
+    "title_clean": "韩国股市AI警示：世界领先股市涨跌循环",
+    "summary": "韩国股市在2026年经历了前所未有的繁荣与崩盘循环，市场波动为未来一年带来挑战。这一现象对AI产品经理有警示意义，提醒在AI投资热潮中需警惕市场波动风险，特别是在AI相关股票领域。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+    "title_clean": "OpenAI实现产品路线图：2027年AI创始人的5个经验教训",
+    "summary": "随着OpenAI和Anthropic进入新市场，一位风险投资家和两位科技公司高管分享了2027年AI初创公司创始人保持竞争力的5个经验教训，为产品经理提供了行业竞争策略参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares": {
+    "title_clean": "MicroStrategy 暂停比特币购买，回购2.43亿美元优先股",
+    "summary": "MicroStrategy暂停连续八周的比特币购买，转而回购2.43亿美元优先股。作为最大企业比特币持有者之一，这一动向可能反映其对当前比特币市场价值的重新评估，对AI产品经理理解企业级数字资产策略调整有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
   }
 }

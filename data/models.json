@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:55:41.534Z",
+  "generated_at": "2026-12-31T17:43:55.101Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -561,8 +561,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.3,
-      "price_out": 1.2,
+      "price_in": 0.15,
+      "price_out": 0.6,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -918,6 +918,31 @@
       "description_zh": "GLM-5.4是Z.ai首款具有原生视觉功能的旗舰模型，采用Z.ai首个具有增强推理和通用编码能力的Loop Transformer架构。"
     },
     {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "GLM 5.4 (TEE)",
+      "vendor": "Zhipu AI",
+      "vendor_slug": "z-ai",
+      "url": "https://openrouter.ai/z-ai/glm-5.4-20261202",
+      "created_at": "2026-12-02T04:47:16Z",
+      "context_length": 262144,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "price_in": 1.4,
+      "price_out": 4.4,
+      "is_free": false,
+      "supports_tools": true,
+      "supports_reasoning": true,
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "description_zh": "GLM-5.4是Z.ai首款具有原生视觉功能的旗舰模型，采用Z.ai首个具有增强推理和通用编码能力的Loop Transformer架构。"
+    },
+    {
       "id": "amazon/ergo-1.0",
       "name": "Amazon Ergo",
       "vendor": "Amazon",
@@ -955,8 +980,8 @@
       "output_modalities": [
         "text"
       ],
-      "price_in": 0.5,
-      "price_out": 1.498,
+      "price_in": 0.44,
+      "price_out": 1.317,
       "is_free": false,
       "supports_tools": true,
       "supports_reasoning": true,
@@ -1457,31 +1482,6 @@
       "supports_reasoning": true,
       "description": "GPT-6.2 Astra Pro is the same underlying model as GPT-6.2 Astra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far more...",
       "description_zh": "GPT-6.2 Astra Pro 与 GPT-6.2 Astra 的底层模型相同，推理模式设置为 pro，以便对复杂任务做出更高质量的响应。成本说明：专业模式花费更多......"
-    },
-    {
-      "id": "openai/gpt-6.2-astra",
-      "name": "GPT-6.2 Astra",
-      "vendor": "OpenAI",
-      "vendor_slug": "openai",
-      "url": "https://openrouter.ai/openai/gpt-6.2-astra-20261117",
-      "created_at": "2026-11-17T18:00:23Z",
-      "context_length": 1050000,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "file",
-        "image",
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "price_in": 8,
-      "price_out": 40,
-      "is_free": false,
-      "supports_tools": true,
-      "supports_reasoning": true,
-      "description": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific research, with stronger...",
-      "description_zh": "GPT-6.2 Astra 是 OpenAI GPT-6.2 系列中的旗舰型号，专为最困难的项目而打造。它适合现实世界的工程、专业工作和科学研究，具有更强的..."
     }
   ]
 }

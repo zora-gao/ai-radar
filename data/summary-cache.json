@@ -213841,5 +213841,140 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/git-jukebox": {
+    "title_clean": "git-jukebox：GitHub提交记录音乐生成工具",
+    "summary": "git-jukebox是一款将GitHub代码提交记录转化为音乐的工具，通过将提交历史转化为音频形式，为开发者提供一种创意方式回顾项目演进历程。这种趣味性交互方式可能启发AI助手在开发者场景中的创意表达形式。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/c1l7nemFVQUeT5jumZSvVQ": {
+    "title_clean": "心2026年度榜单正式揭晓",
+    "summary": "心2026年度榜单正式揭晓，但未提供具体榜单内容或评选标准。作为产品经理，需关注榜单中的AI产品和服务，分析其创新点和市场表现，以获取行业趋势和竞品动态参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/haudYR71bnpOJT7qW9Bo7w": {
+    "title_clean": "Bench已死，大Index当立：RSI统一度量衡",
+    "summary": "该资讯讨论了AI评估领域从Bench到Index的转变，提出RSI(可能是某种评估指标)终于有了统一的度量标准。这对AI产品经理有参考价值，可能影响产品性能评估方法和行业标准制定。",
+    "score": 55,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "AI搜索",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/oWUFHqL7UkjM2sWncYjxOg": {
+    "title_clean": "数学「大统一」重大突破？匿名大神1816万行代码挑战朗兰兹纲领",
+    "summary": "一位匿名开发者发布了1816万行代码，试图解决数学领域的重大难题朗兰兹纲领，这可能对数学基础研究产生深远影响。作为AI产品经理，此资讯虽不直接相关，但展示了AI在解决复杂科学问题上的潜力，值得长期关注AI与基础科学交叉领域的应用机会。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/brookfield-and-cdk-reach-debt-revamp-deal-giving-it-more-time": {
+    "title_clean": "Brookfield与CDK达成债务重组协议延长还款期限",
+    "summary": "Brookfield Business Partners与CDK Global达成协议，将约12亿美元债务转为次级债，换取2.5年的还款期限延长。这一债务重组反映了CDK Global面临的财务压力，对了解企业级SaaS服务商的财务状况和风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/4RfMZRpOxOIdQX40RRLhRw": {
+    "title_clean": "浙大、ETH、微软联手：3DGS技术实现0.57秒照片直出可仿真",
+    "summary": "浙江大学、苏黎世联邦理工学院和微软合作研发新技术，终结3D高斯溅射(3DGS)后处理时代，实现0.57秒内直接从照片生成可仿真3D内容，大幅提升3D生成效率，对AI多模态交互和内容生成领域有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation": {
+    "title_clean": "SpaceX切断员工对Anthropic Claude的访问权限",
+    "summary": "SpaceX和特斯拉上月在Anthropic投诉其工程师秘密蒸馏Claude训练Grok模型后，切断了员工对Anthropic Claude的访问权限。这反映了AI公司间模型训练数据来源的争议和知识产权保护问题，对AI产品经理在模型训练合规性和数据来源方面有警示意义。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video": {
+    "title_clean": "Hacker窃取Gemini AI代码引发安全专家担忧",
+    "summary": "黑客入侵云测试环境，窃取了谷歌Gemini 4 Hydrogen和Gemini 4 Carbon人工智能模型的代码副本。这一安全事件引发专家担忧，对AI模型的安全防护和数据保护提出警示，产品经理需关注AI系统的安全风险防范。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump": {
+    "title_clean": "Intel CEO 谈论收购半导体初创公司应对CPU业务下滑",
+    "summary": "英特尔CEO李慕廉在采访中透露，公司正在收购一家已发展至141人的半导体初创公司，此举旨在应对其CPU业务面临的挑战。这一收购动向对AI芯片市场格局和英特尔在AI硬件领域的战略调整具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say": {
+    "title_clean": "Google 模型安全事件引发专家关注",
+    "summary": "Google披露Gemini 4模型代码遭攻击者获取，这是主流AI开发商首次遭遇此类安全事件。专家认为这应推动AI模型安全防护的改进，对AI产品经理评估安全风险和防护措施具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code": {
+    "title_clean": "Google Gemini AI模型代码遭黑客窃取",
+    "summary": "Google遭遇重大安全漏洞，黑客窃取了Gemini AI模型的部分代码。这一事件引发安全行业担忧，业界高管警告称代码被盗可能导致模型被复制或滥用，对AI产品安全性和商业机密保护提出警示。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

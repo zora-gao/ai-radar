@@ -213976,5 +213976,130 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/0security": {
+    "title_clean": "0security：开源AI安全漏洞检测修复工具",
+    "summary": "0security是一款开源AI工具，专门用于发现和修复安全漏洞。它通过AI技术自动检测系统中的安全问题并提供修复方案，对产品经理了解AI在安全领域的应用场景和自动化解决方案有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says": {
+    "title_clean": "新加坡医疗系统成为黑客攻击重点目标",
+    "summary": "新加坡卫生部长表示，医疗系统已成为黑客攻击的关键目标，攻击者利用人工智能技术实施网络攻击。这对AI安全防护和医疗数据保护具有重要参考价值，提示元宝需加强在医疗场景下的安全防护能力。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai": {
+    "title_clean": "NSA建议紧急弃用易受AI攻击的加密方法",
+    "summary": "美国国家安全局等机构建议企业尽快弃用特定加密方法，这些方法被认为特别容易受到AI攻击。这一安全警示对AI安全领域的产品经理具有重要参考价值，提示需关注AI对传统加密技术的威胁及应对策略。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/workflou": {
+    "title_clean": "workflou：AI应用可视化工具",
+    "summary": "workflou是一款AI应用可视化工具，帮助用户理解AI生成的应用工作原理。该工具通过可视化方式展示AI创建的应用如何运行，为产品经理提供了AI应用开发与理解的新视角，有助于提升AI产品的透明度和用户信任度。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/blood-dav": {
+    "title_clean": "blood-dav：WebDAV二进制工具",
+    "summary": "blood-dav是一个用Blood语言编写的WebDAV工具，以单一二进制文件形式提供WebDAV功能。WebDAV是一种基于HTTP的协议，用于在网络上共享和编辑文件，这款工具可能为元宝团队提供文件共享和远程访问的技术参考。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws": {
+    "title_clean": "马来西亚银行新加坡平台遭黑客攻击：利用认证漏洞盗取客户资金",
+    "summary": "马来西亚银行新加坡平台的安全漏洞被黑客利用，导致客户资金被未经授权转移。这一事件突显了在线金融服务中身份认证安全的重要性，对AI助手在金融场景中的安全设计有警示意义。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid": {
+    "title_clean": "意大利初创公司Domyn竞标欧盟AI数据中心项目",
+    "summary": "意大利AI初创公司Domyn在最后时刻提交竞标，计划在意大利建设欧盟规划的AI数据中心之一。这反映了欧洲AI基础设施建设的竞争态势，对元宝产品经理了解AI产业区域布局和基础设施需求有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt": {
+    "title_clean": "Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+    "summary": "马斯克称SpaceX与Anthropic已解决AI模型访问争议，此前有报道称SpaceX被切断访问权限。这反映了AI企业间合作关系的动态变化，对元宝产品经理了解AI服务提供商间的商业合作模式有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/Z1lVQz7duHEiAbtZdlwToQ": {
+    "title_clean": "OpenAI在iPhone上推出App开发工具",
+    "summary": "OpenAI在iPhone上推出新工具，可能简化App开发流程，减少对Xcode的依赖。这标志着AI在移动开发领域的应用拓展，对元宝产品经理评估AI辅助开发工具的市场潜力和用户价值有参考意义。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
+    "title_clean": "小鹏CEO：人形机器人业务未来3-4年利润或将超过汽车业务",
+    "summary": "小鹏CEO何小鹏表示，公司的人形机器人业务预计在3-4年内产生的利润将超过汽车业务。这一表态反映了AI机器人领域的高增长潜力，对元宝产品经理评估AI助手商业化路径和长期盈利模式具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "AI Agent"
+    ],
+    "v": 4
   }
 }

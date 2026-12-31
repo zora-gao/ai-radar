@@ -214259,5 +214259,139 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://mp.weixin.qq.com/s/BSrvfMTkaXvDH1b5T7bwkg": {
+    "title_clean": "AI独立进行材料研究，GPT-6.3 Astra通过率仅37.5%",
+    "summary": "清华大学电子系与诺亚方舟实验室合作研究显示，当前AI在独立完成材料研究任务时表现有限，GPT-6.3 Astra的通过率仅为37.5%。这一发现对AI助手在科研领域的应用边界提供了重要参考，提示产品经理需关注AI在专业领域的局限性及可能的改进方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/UnqoWVsyMMHBG_9K8_eCrQ": {
+    "title_clean": "Grok被曝秘密蒸馏Claude，马斯克炮轰《纽约时报》",
+    "summary": "Grok被指控秘密使用Claude模型进行蒸馏训练，马斯克连续发推文强烈反驳《纽约时报》的报道。这一事件反映了AI模型训练的伦理争议和行业竞争态势，对产品经理了解AI模型开发边界和公关应对策略有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video": {
+    "title_clean": "Gary Gensler谈2027年IPO市场前景",
+    "summary": "美国SEC主席Gary Gensler指出当前IPO市场呈现两极分化，SpaceX、Anthropic和SK Hynix等少数大型企业占据了约80%的IPO融资额，这对AI创业公司的融资环境具有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation": {
+    "title_clean": "FCC批准第二座太空数据中心星座项目",
+    "summary": "美国联邦通信委员会批准Starcloud公司运营最多88,000个太空数据中心，这是继首个项目后的第二座太空数据中心星座获准。这一进展对元宝产品经理有参考价值，表明太空计算基础设施正在发展，可能为未来AI服务提供新型分布式计算场景。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/dan-ives-sees-markets-mispricing-tech-opportunities-video": {
+    "title_clean": "Dan Ives：2027年科技市场投资机会分析",
+    "summary": "Yorkville Ives & Co.高级董事Dan Ives分享2027年科技市场展望，包括资本支出和盈利预期，英伟达CEO黄仁勋及公司状况，以及他认为被市场低估的一个关键领域。对元宝产品经理了解科技投资趋势和AI硬件市场发展有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/what-fed-watcher-lou-crandall-learned-in-his-career-video": {
+    "title_clean": "传奇美联储观察家44年职业生涯经验分享",
+    "summary": "传奇美联储观察家Lou Crandall分享其44年职业生涯经验，他创办的《货币市场观察》通讯在近半个世纪里对金融市场产生了深远影响。这些经验对理解市场趋势和决策逻辑有重要参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real": {
+    "title_clean": "OpenAI的Jalapeño芯片项目进展",
+    "summary": "OpenAI备受关注的定制AI芯片Jalapeño项目取得实质性进展，据报道Oracle公司已参与该项目。这表明OpenAI正在推进其硬件基础设施战略，可能影响其AI服务的成本结构和性能表现，对产品经理评估AI基础设施战略有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography": {
+    "title_clean": "AI安全警告推动全球密码系统更新",
+    "summary": "近期针对广泛使用的数字安全系统的AI威胁警告，使这一原本小众的数学和技术领域受到关注。这提示AI安全威胁可能影响基础加密系统，对元宝产品经理评估AI安全防护能力及数据安全策略有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips": {
+    "title_clean": "Oracle：借款160亿美元购买OpenAI定制数据中心芯片",
+    "summary": "Oracle已安排近160亿美元贷款，用于购买OpenAI定制设计的数据中心芯片，这是AI开发者首次此类融资安排。这反映了大型科技公司对AI基础设施的巨额投资，对元宝产品经理了解AI算力供应链和成本结构有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash": {
+    "title_clean": "Anthropic：Claude Opus 5.6 数据政策引发用户不满",
+    "summary": "Anthropic最新AI模型Claude Opus 5.6的数据政策引发用户强烈不满，继此前引入使用限制后，公司在数据处理方面的进一步措施导致用户抗议。这对AI产品经理有重要参考价值，提示在模型升级和数据政策调整时需平衡商业利益与用户体验。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million": {
+    "title_clean": "Ant Group's Robotics Arm：蚂蚁集团机器人部门融资8.4亿美元",
+    "summary": "蚂蚁集团旗下机器人部门Robbyant完成8.4亿美元融资，由20多家投资者参与。这反映了金融科技巨头在机器人领域的战略布局，对元宝产品经理了解AI技术多元化应用场景和大型科技公司AI投资方向有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

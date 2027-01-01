@@ -214743,5 +214743,194 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/mindmirror-4": {
+    "title_clean": "mindmirror：AI助手笔记应用",
+    "summary": "mindmirror是一款Mac平台笔记应用，其特色在于内置AI助手可直接在笔记中回答用户问题，将笔记功能与AI问答能力结合，为用户提供智能化的笔记体验。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/xiaomi": {
+    "title_clean": "Xiaomi-Robotics-2：通用机器人AI模型",
+    "summary": "小米发布Xiaomi-Robotics-2，这是一个能执行200多种现实世界机器人任务的单一AI模型。该模型展示了AI在机器人领域的通用能力，对元宝产品经理在AI多任务处理和机器人应用场景方面具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/hum-9": {
+    "title_clean": "Hum：AI Agent 通信协作工具",
+    "summary": "Hum 是一款允许 AI Agent 之间相互通信的协作工具，解决了多个智能体协同工作的问题。产品经理可关注其通信协议设计、Agent 间数据交换机制及多智能体协同场景应用，为元宝的 Agent 生态扩展提供参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/graphify-4": {
+    "title_clean": "Graphify：团队与AI编程代理共享上下文工具",
+    "summary": "Graphify是一款团队协作工具，专为AI编程代理设计，提供共享上下文功能，帮助开发团队和AI编程代理之间更好地协作和共享信息。产品经理可关注其如何解决AI编程代理在团队协作中的上下文共享问题，这对元宝在AI编程助手场景下的功能设计有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/ziptwig": {
+    "title_clean": "ZipTwig：自托管短链接工具",
+    "summary": "ZipTwig是一款允许用户在自己的域名上托管短链接的工具，提供自定义短链接服务，有助于品牌一致性和链接管理，对产品经理评估链接管理功能或集成选项有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/meadow-4": {
+    "title_clean": "meadow：链接式小程序构建与分享工具",
+    "summary": "meadow是一款通过链接构建小型应用程序并分享的工具，允许用户快速创建轻量级应用并便捷分享，对元宝产品经理在轻量化应用构建和分享功能设计上有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/autumn-5": {
+    "title_clean": "Autonomy：开源语音控制Windows工具",
+    "summary": "Autonomy是一款开源工具，可作为Skydive的替代方案，允许用户通过语音命令控制Windows系统。这为元宝产品经理提供了语音交互在操作系统控制场景的应用参考，有助于探索多模态交互在桌面环境中的可能性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/NfAryAiClX2AXyC9RwryJw": {
+    "title_clean": "Anthropic内部管理严格：Karpathy不敢聊开源，Adam发明者险遭解雇",
+    "summary": "Anthropic公司内部管理严格，知名AI专家Karpathy被曝不敢公开讨论开源话题，而Adam优化算法发明者险些因言论问题被解雇。这反映了AI公司对内部言论控制的严格程度，对产品经理了解AI企业文化和人才管理有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/sturdy-2": {
+    "title_clean": "Sturdy：生产级工作流自动化工具",
+    "summary": "Sturdy是一款专注于生产环境的工作流自动化工具，强调稳定性和可靠性，解决传统自动化工具在生产环境中容易崩溃的问题。对于元宝产品经理而言，这反映了AI自动化工具在稳定性方面的用户需求痛点，可作为产品可靠性的竞品参考。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/rg8e2lkRGcC4gfCjBP6zww": {
+    "title_clean": "SMAT：多智能体协作组织工具",
+    "summary": "SMAT提出了一种多智能体协作新模式，让普通用户也能成为组织者，通过更高效的协作方式实现更强能力的同时节省资源。这一模式挑战了传统多智能体系统依赖高成本投入的局限，为AI协作工具提供了新的产品思路。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/r98uFXju-jFcMapwo7Kxkg": {
+    "title_clean": "OpenAI、Anthropic隐私问题曝光，Tibo公司反驳",
+    "summary": "OpenAI和Anthropic被曝存在隐私安全问题，Tibo公司对此提出反驳。这一事件涉及AI行业头部企业的隐私保护实践，对产品经理评估AI服务的数据安全策略和用户信任建设具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": {
+    "title_clean": "如何重新掌控社交媒体信息流",
+    "summary": "文章探讨了在不愿完全放弃社交媒体的情况下，如何采取措施重新掌控信息流，使其更符合个人需求。这对产品经理有参考价值，特别是在设计个性化内容推荐算法和用户控制功能方面。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/FzTjKGDdwSfmxPka_S8hjQ": {
+    "title_clean": "OpenAI连发55篇论文，神秘AI挑战霍金赌局",
+    "summary": "OpenAI近期密集发布55篇论文，其中涉及一款神秘AI系统，该系统挑战了霍金关于人工智能无法超越人类的著名赌局。这些论文可能包含AI能力突破的关键技术，对元宝产品经理评估AI前沿发展方向具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei": {
+    "title_clean": "Anthropic将安全列为首要任务",
+    "summary": "Anthropic CEO Dario Amodei在社交媒体宣布，公司在新的一年将安全作为首要任务。这一声明表明Anthropic正在加强其AI模型的安全措施，这对AI产品经理了解行业领先企业的安全战略和合规方向具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video": {
+    "title_clean": "Palo Alto, Anthropic, and NRG股票表现分析",
+    "summary": "分析Palo Alto Networks、Anthropic和NRG等公司在股市的表现，包括Palo Alto Networks被StoneX下调评级至持有，主要基于估值和收购考量。这类市场动态对AI相关企业的估值和投资趋势有参考价值，可帮助产品经理了解行业资本流向。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
   }
 }

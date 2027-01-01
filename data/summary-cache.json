@@ -214518,5 +214518,230 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/dotell": {
+    "title_clean": "DoTell：AI思维导图工具",
+    "summary": "DoTell是一款AI思维导图工具，能够将用户想法可视化呈现，帮助整理和扩展创意。对于元宝产品经理而言，这代表了AI在创意辅助和知识组织方面的应用场景，可作为产品功能扩展的参考方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/vm-bridge": {
+    "title_clean": "VM Bridge：云VM闲置时自动休眠工具",
+    "summary": "VM Bridge是一款云虚拟机管理工具，能够在VM闲置时自动将其休眠，帮助用户节省云资源成本。该工具特别适合需要运行Google Antigravity等应用的用户，通过智能休眠机制优化云资源使用效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/spotyum": {
+    "title_clean": "Spotyum：视频美食识别与订购工具",
+    "summary": "Spotyum是一款能够识别视频中食物并提供名称，支持直接订购或烹饪指导的工具。该产品将视频内容识别与电商/餐饮服务结合，为用户提供从发现到消费的闭环体验，对元宝在多模态识别与服务场景整合方面具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/lucebox": {
+    "title_clean": "Lucebox：桌面端AI代码执行工具",
+    "summary": "Lucebox是一款可在用户桌面物理设备上运行AI代码助手的工具，允许开发者在本地环境中执行AI代理的代码任务，提供更安全、低延迟的代码执行环境，对需要本地化AI代码执行场景的产品经理有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/audialmusic-ai": {
+    "title_clean": "Audial Audio to MIDI：音频转MIDI工具",
+    "summary": "Audial Audio to MIDI可将任何音频轨道转换为MIDI格式，准确率达到94%的鼓音符识别。这款工具对音乐创作者和AI音频处理产品经理具有参考价值，展示了音频转MIDI技术的实用性和准确性提升。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/starvessel": {
+    "title_clean": "StarVessel：代码编写代理工具",
+    "summary": "StarVessel是一款代码编写代理工具，能够展示每个模型请求的具体实现细节。产品经理可参考其透明化AI代码生成过程的设计思路，优化元宝在代码生成场景中的用户交互与结果解释能力。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/kelvin-2": {
+    "title_clean": "Kelvin：电路板设计工具",
+    "summary": "Kelvin是一款电路板设计工具，支持手动设计和通过提示进行设计。这款产品为AI在专业工程设计领域的应用提供了新思路，可能启发元宝在垂直领域AI工具化方面的产品方向。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/convoza-2": {
+    "title_clean": "Convoza：多聊天应用统一管理工具",
+    "summary": "Convoza是一款Mac应用，将多个聊天软件整合在一个窗口中，并提供回复辅助功能。产品经理可参考其多平台消息聚合与智能回复设计，优化元宝的多应用交互体验。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/metal-3": {
+    "title_clean": "Metal：Mac并行编程代理工具",
+    "summary": "Metal是一款在Mac设备上运行并行编程代理的工具，允许开发者同时执行多个编码任务，提高开发效率。对于元宝产品经理而言，这反映了AI代理在编程辅助场景的应用潜力，以及多任务并行处理在AI工具中的价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/blober-io": {
+    "title_clean": "Blober.io：多云文件传输工具",
+    "summary": "Blober.io是一款支持25+种云服务之间文件传输的工具，包括iCloud和Proton等。产品经理可参考其多云集成方案，为元宝用户扩展跨平台文件管理能力，提升服务场景覆盖。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets": {
+    "title_clean": "Smiggle和Chemist Warehouse成为澳大利亚最新黑客攻击目标",
+    "summary": "澳大利亚知名品牌Smiggle和Chemist Warehouse遭遇黑客攻击，这两家公司均为亿万富翁Solomon Lew旗下Premier Investments Ltd所有。此次事件表明大型零售企业面临网络安全威胁，对AI助手产品在数据安全与隐私保护方面的功能设计具有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/openai-tesla-run-time-year-end-deadlines": {
+    "title_clean": "OpenAI, Tesla 年底截止日期时间紧迫",
+    "summary": "OpenAI和特斯拉等科技巨头面临年底截止日期的紧迫压力，暗示这些公司可能未能完成年初设定的某些目标或承诺。这对产品经理有警示价值，提醒在产品规划和时间管理上需保持合理预期，避免过度承诺。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/LvRQXhH5kyDth2o55_h74g": {
+    "title_clean": "灵巧手：工业机器人自我制造技术",
+    "summary": "该资讯报道了灵巧手技术已应用于工业生产环境，实现了自我制造的能力。这对元宝产品经理在AI机器人自主执行任务、工业自动化场景应用方面具有重要参考价值，展示了AI技术在物理世界中的实际应用可能性。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks": {
+    "title_clean": "弗吉尼亚州成为第五个因网络攻击宣布紧急状态的州",
+    "summary": "弗吉尼亚州州长Abigail Spanberger在州社会服务和野生动物机构遭受网络攻击后宣布进入紧急状态，本月早些时候已有四个州采取了类似措施。这反映了关键基础设施面临的网络安全威胁日益严重，对AI安全防护和政府服务场景的AI应用有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler": {
+    "title_clean": "Xcel Energy：与超大规模云服务商签订20年数据中心供电协议",
+    "summary": "Xcel Energy与一家未公开的超大规模云服务商签订20年供电协议，将为数据中心提供电力，资本投资约80亿美元。这反映了AI数据中心对稳定能源供应的长期需求，对元宝产品经理评估AI服务基础设施成本和可持续性有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+    "title_clean": "AI提出专家也感到陌生的全新数学理论",
+    "summary": "AI正在自主提出创新性数学概念，包括一种专家也感到陌生的全新数学理论。这展示了AI在基础科学研究领域的突破性进展，对元宝产品经理了解AI的创造性思维能力和前沿应用场景具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "用户需求",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country": {
+    "title_clean": "法国总理称AI助长的网络攻击激增",
+    "summary": "法国总理塞巴斯蒂安·勒库尔表示，该国正面临规模和强度前所未有的网络攻击浪潮，这些攻击由AI技术赋能。这一趋势对AI安全防护产品开发具有重要参考价值，提示产品经理需关注AI在网络安全领域的双刃剑效应。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange": {
+    "title_clean": "韩国阻止Naver收购最大加密货币交易所",
+    "summary": "韩国监管机构阻止了互联网巨头Naver Corp对韩国最大加密货币交易所的收购，这项价值超过100亿美元的交易可能因此搁浅。这对元宝产品经理了解加密货币服务监管环境及企业收购策略有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

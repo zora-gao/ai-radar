@@ -214393,5 +214393,130 @@
       "商业化"
     ],
     "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video": {
+    "title_clean": "AI芯片供应紧张或将持续至2027年",
+    "summary": "英特尔数据中心和AI集团前高管Sandra Rivera表示，半导体需求预计将持续增长至2027年，AI芯片供应可能持续紧张。这对元宝产品经理评估AI基础设施成本和供应链风险具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/joe-gatto-and-syntilay-launch-3d-printed-shoe-video": {
+    "title_clean": "Syntilay：3D打印定制鞋品牌",
+    "summary": "喜剧演员Joe Gatto与定制鞋公司Syntilay合作推出3D打印鞋履系列，灵感来源于他的救援狗。该合作展示了AI与3D打印技术在个性化定制产品中的应用，为元宝产品经理提供了AI在个性化定制服务场景的参考案例。",
+    "score": 45,
+    "priority": "P3",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+    "title_clean": "AI项目坟场：失败与未达预期的AI项目清单",
+    "summary": "本文整理了从苹果反复延迟的Siri AI到OpenAI混乱的'超级应用'发布等一系列失败或未达预期的AI项目，为产品经理提供AI产品失败案例的参考，帮助规避类似风险。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/exclusive-hackers-breached-datadog-system-accessed-partner-data": {
+    "title_clean": "Datadog系统遭黑客入侵，合作伙伴数据被访问",
+    "summary": "Datadog企业软件公司近日发布安全通知，确认有未经授权方入侵其系统并获取敏感信息。这一事件对AI服务提供商的数据安全防护具有重要参考价值，提醒产品经理需重视第三方服务的数据安全风险。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-31/tesla-heads-for-yearly-decline-micron-falls-again-video": {
+    "title_clean": "特斯拉股价年度下跌；美光科技再度下滑 | 股市动态",
+    "summary": "特斯拉(TSLA)股价或将出现2022年以来首次年度下跌，投资者对其人工智能产品的热情消退，同时SpaceX项目进展不顺。美光科技股价再度下滑。这对AI行业投资情绪和AI产品商业化进程有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states": {
+    "title_clean": "Snap与各州达成5亿美元和解协议：加强儿童安全保护措施",
+    "summary": "Snap公司同意支付高达5亿美元，并为其热门社交平台Snapchat实施全面的保护措施，以解决各州总检察长提出的儿童安全相关指控。这笔和解反映了社交媒体平台在保护未成年用户方面的法律责任增加，对元宝产品经理在设计和实施AI助手安全机制方面具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-30/dixon-retains-display-business-targets-despite-scrapped-china-jv": {
+    "title_clean": "Dixon：显示制造业务维持目标",
+    "summary": "印度Dixon Technologies表示，尽管与中国HKC O的合资计划失败，其显示制造业务的财务目标和生产时间表仍保持不变。这对元宝产品经理了解国际显示制造业务布局和供应链调整有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-pulls-controversial-feature-secretly-collected-user-device-data": {
+    "title_clean": "Anthropic撤回秘密收集用户设备数据的功能",
+    "summary": "Anthropic撤回了一项收集用户设备详细信息的功能，包括硬件、系统和网络设置，并就未提前通知客户推出此功能道歉。这反映了AI公司在数据收集与用户隐私之间的平衡挑战，对产品经理设计功能时如何处理用户数据有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+    "title_clean": "2026年科技领域重大发现回顾：网络安全、AI、电动汽车与气候科技",
+    "summary": "本文回顾了2026年在网络安全与防御、人工智能、电动汽车与自动驾驶、风险投资以及气候科技等领域的重大发现与突破，为产品经理提供了行业发展趋势和关键创新点的参考。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "竞品动态",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://huggingface.co/blog/agentic-resource-discovery": {
+    "title_clean": "Agentic Resource Discovery 1.0 和 Banyan：连接 AI Agent 与全球开放数据",
+    "summary": "Agentic Resource Discovery 1.0 和 Banyan 是两项新技术，旨在帮助 AI Agent 访问和利用全球开放数据资源。这对元宝产品经理有重要参考价值，因为它展示了如何扩展 AI Agent 的能力边界，使其能够连接和利用外部数据源，从而增强实用性和服务场景。",
+    "score": 85,
+    "priority": "P0",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
   }
 }

@@ -214932,5 +214932,202 @@
       "竞品动态"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/devrevenue": {
+    "title_clean": "DevRevenue：Chrome扩展变现工具",
+    "summary": "DevRevenue是一个无需后端即可帮助Chrome扩展开发者实现变现的平台，为AI助手类产品的插件商业化提供了参考方案，产品经理可关注其轻量级变现模式对元宝生态扩展的启发价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "商业化",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/skope-4": {
+    "title_clean": "Skope：AI设计品味工具",
+    "summary": "Skope是一款为AI代理提供设计品味能力的工具，旨在提升AI在视觉设计方面的判断力和审美能力，可能帮助AI代理更好地理解和生成符合人类审美偏好的设计内容，对元宝产品经理在AI多模态能力和设计场景拓展方面具有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor": {
+    "title_clean": "Anthropic：误将用户数据分享给第三方供应商",
+    "summary": "Anthropic公司意外将用户信息（包括部分移动位置数据）分享给外部供应商，这是近期引发对AI巨头客户处理方式批评的最新事件。此事件对产品经理有参考价值，提醒在AI服务中需重视数据安全与隐私保护措施。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "用户需求",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data": {
+    "title_clean": "Anthropic：因共享聊天和位置数据道歉",
+    "summary": "Anthropic PBC就近期两起隐私事件道歉，承认曾与外部供应商共享用户的聊天内容和位置数据。这提醒产品经理需重视AI聊天机器人数据隐私保护，避免类似数据泄露风险。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "用户需求",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/UYrvV9X8peiBQ7BJHsLo8Q": {
+    "title_clean": "Nature Scientific Data：清华北邮团队发布移动网络数据集",
+    "summary": "清华大学和北京邮电大学团队在Nature Scientific Data上发布了移动网络数据集，解决了移动网络数据获取困难的问题，为AI模型训练和通信研究提供了高质量数据资源，对AI助手在通信场景中的应用开发具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/grumbo": {
+    "title_clean": "Grumbo：AI工作监督助手",
+    "summary": "Grumbo是一款AI助手工具，专门用于监督AI代理的工作完成情况，当AI代理完成任务后，它会强制用户回到工作中，帮助用户保持工作专注度和效率。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/predictions-2027-nvidia-scandal-spark-third-trump-impeachment": {
+    "title_clean": "Predictions 2027：英伟达丑闻可能引发特朗普第三次弹劾",
+    "summary": "该文章预测2027年可能发生的政治事件，涉及英伟达CEO黄仁勋与特朗普的政治关系。文章提到特朗普曾干预黄仁勋被解雇事件，并派遣副总统JD Vance处理相关事宜。对元宝产品经理的参考价值有限，主要关注政治风险而非AI产品发展。",
+    "score": 25,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2027-01-01/the-odd-lots-2026-ama-episode-video": {
+    "title_clean": "The Odd Lots 2026 AMA Episode：金融播客年度问答节目",
+    "summary": "这是Odd Lots播客2026年首期节目，延续传统回答听众提问。作为金融领域知名播客，此AMA(Ask Me Anything)节目可能涉及金融科技、市场趋势等话题，对元宝产品经理了解金融领域用户需求与专业内容形式有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/UYN29FjoynV6D39NfHjeZQ": {
+    "title_clean": "GeneLoop：智能体效率自进化工具",
+    "summary": "GeneLoop是一款提升AI智能体效率的工具，通过自进化技术实现处理速度提升2.23倍，Token消耗减少56%。该产品对元宝产品经理在优化AI助手性能和资源消耗方面具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "AI助手",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai": {
+    "title_clean": "弗吉尼亚州因AI网络攻击宣布进入紧急状态",
+    "summary": "弗吉尼亚州因持续的AI网络攻击威胁宣布进入紧急状态，这些攻击已影响州政府机构。此事件凸显AI网络安全威胁对政府服务的实际影响，对AI安全防护和政府服务连续性规划具有重要参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder": {
+    "title_clean": "预测2027年：Anthropic将失去一位联合创始人",
+    "summary": "该预测文章指出，Anthropic在成立六年来一直保持七位联合创始人的稳定团队结构，但作者预测这一情况将在2027年发生变化，一位联合创始人将离开。这对了解Anthropic团队稳定性及潜在领导层变动对产品方向的影响有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy": {
+    "title_clean": "追踪保险公司AI债务持有状况的挑战",
+    "summary": "作者尝试追踪保险公司持有的AI相关债务资产，但发现过程并不容易。这反映了AI金融投资领域的信息透明度问题，对元宝产品经理了解AI在金融领域的应用和潜在风险有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network": {
+    "title_clean": "SpaceX：605颗卫星月球通信网络",
+    "summary": "SpaceX向美国联邦通信委员会申请发射和运营Lunarlink网络，该网络由605颗卫星组成，旨在为月球提供通信基础设施支持。这一项目可能为未来月球基地和深空探索提供关键通信保障，对元宝产品经理了解太空通信技术发展和潜在应用场景有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-29/ionq-to-join-s-p-midcap-400-index-xerox-rallies-video": {
+    "title_clean": "IonQ加入标普中盘400指数；赛博攻击担忧推动Xerox股价上涨",
+    "summary": "IonQ将取代Equitable Holdings进入标普中盘400指数，股价上涨；Nvidia股价在科技股波动中保持稳定。这反映了量子计算企业IonQ获得市场认可，以及网络安全事件对传统企业股价的影响，对AI和科技行业投资趋势有参考价值。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-30/tech-faces-rocky-ride-in-dc-says-cleo-capital-s-kunst-video": {
+    "title_clean": "科技行业在华盛顿面临挑战：Cleo Capital创始人预测政策环境将影响科技发展",
+    "summary": "Cleo Capital创始人兼普通合伙人Sarah Kunst表示，科技行业在华盛顿特区的政策环境将是未来一年最值得关注的故事。她分析了科技企业如何应对政策变化及其对行业的影响，为产品经理提供了政策环境变化可能带来的商业机会和挑战。",
+    "score": 45,
+    "priority": "P3",
+    "type": "news",
+    "channels": [
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/e2dIZsw2ZBfd1BQxPzOe8w": {
+    "title_clean": "KIWI：机器人世界模型延迟减半技术",
+    "summary": "KIWI推出技术将机器人世界模型带来的额外延迟减半，解决了机器人每步'想象'未来的性能瓶颈，提升实时决策效率，对AI机器人交互与执行能力优化有直接参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:24:16.784Z",
+  "generated_at": "2027-01-02T11:01:28.075Z",
   "source": "OpenRouter",
   "count": 60,
   "items": [
@@ -24,7 +24,7 @@
       "supports_tools": false,
       "supports_reasoning": false,
       "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
-      "description_zh": null
+      "description_zh": "River-1 Base 是一个预训练的基础模型，而不是聊天或指令调整的模型。它预测原始文本或代码的延续，因此它不会可靠地回答问题或遵循......"
     },
     {
       "id": "moonshotai/kimi-k3.2-flash",

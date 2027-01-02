@@ -215129,5 +215129,171 @@
       "用户需求"
     ],
     "v": 4
+  },
+  "https://www.producthunt.com/products/fluid-8": {
+    "title_clean": "Fluid：AI Agent GPU算力托管平台",
+    "summary": "Fluid提供可暂停和分叉的GPU机器服务，专为AI Agent设计，允许用户灵活管理计算资源，降低AI应用运行成本，对元宝产品经理在AI Agent资源管理方面有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "商业化",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/iclare-mail": {
+    "title_clean": "iClare Mail：开源邮件客户端AI助手",
+    "summary": "iClare Mail是一款开源邮件客户端，集成了用户可自主控制的AI助手功能，为邮件管理提供智能化支持。产品经理可参考其AI助手与邮件服务的结合方式，探索元宝在办公场景下的应用可能性。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/typekite": {
+    "title_clean": "TypeKite：AI智能键盘工具",
+    "summary": "TypeKite是一款AI键盘应用，在修改用户输入文本前会先征求用户确认，旨在提供更智能的文本输入体验，同时尊重用户对文本修改的控制权，对产品经理设计AI辅助输入功能有参考价值。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/timbrel": {
+    "title_clean": "Timbrel：AI音乐分离工具",
+    "summary": "Timbrel是一款AI音乐分离工具，可将任何歌曲分离成不同的音轨（如人声、鼓、贝斯等），让用户能够单独播放或编辑特定乐器部分。这对音乐创作者和学习者有实用价值，元宝可考虑在音乐创作或教育场景中集成类似功能。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "AI Agent"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/omi-teamup": {
+    "title_clean": "Omi TeamUp：AI虚拟队友工具",
+    "summary": "Omi TeamUp是一款AI虚拟队友工具，能够模拟人类队友在计算机上独立操作，协助用户完成协作任务。该产品为团队协作提供了AI辅助的新思路，对元宝产品经理探索AI助手在协作场景中的应用具有参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/pastry-2": {
+    "title_clean": "Pastry：Mac设计协作工具",
+    "summary": "Pastry是一款Mac平台的设计应用，支持与Claude、Codex和Cursor等AI工具共享协作，为设计师提供AI辅助设计环境，可能改变传统设计工作流程。",
+    "score": 65,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "AI助手",
+      "服务场景",
+      "多模态"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/spotter-7": {
+    "title_clean": "Spotter：Mac窗口管理工具",
+    "summary": "Spotter是一款Mac应用，能够可视化展示系统中所有窗口的位置和状态，帮助用户快速了解和管理多窗口界面，提升工作效率。对于元宝产品经理而言，这类界面管理工具的设计思路可借鉴到多任务处理场景中。",
+    "score": 55,
+    "priority": "P2",
+    "type": "product",
+    "channels": [
+      "服务场景",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/articles/2027-01-02/china-tightens-oversight-of-mini-app-commerce-platforms": {
+    "title_clean": "中国加强小程序电商平台监管",
+    "summary": "中国发布新规要求小程序电商平台加强商户验证、交易监控和消费者保护，这将影响元宝等AI助手在电商场景的服务合规性，产品经理需关注监管变化对AI服务接入的影响。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "服务场景",
+      "商业化",
+      "用户需求"
+    ],
+    "v": 4
+  },
+  "https://www.producthunt.com/products/lusor": {
+    "title_clean": "Lusor：AI代理跨平台应用执行工具",
+    "summary": "Lusor是一款让AI代理能够在iPhone和Android设备上实际操作真实应用的工具，解决了AI代理无法直接与用户设备交互的痛点，为元宝产品经理提供了AI代理实现跨平台操作能力的技术参考。",
+    "score": 85,
+    "priority": "P0",
+    "type": "product",
+    "channels": [
+      "AI Agent",
+      "服务场景",
+      "竞品动态"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/videos/2027-01-01/everybody-s-business-is-openai-s-skydive-worth-the-price-tag": {
+    "title_clean": "OpenAI推出Skydive：语音控制电脑工具",
+    "summary": "OpenAI在12月发布了Skydive工具，允许用户通过语音控制电脑。这一产品标志着OpenAI在代理式AI开发领域的最新进展，为用户提供了全新的交互方式，对AI助手产品经理在多模态交互和语音控制功能设计方面具有重要参考价值。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI助手",
+      "多模态",
+      "服务场景"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/SQP3m6HCwbMav8kgisS7iA": {
+    "title_clean": "MiniMax-H3推理态，效果炸裂",
+    "summary": "MiniMax发布了H3模型的推理态版本，声称效果显著提升。作为国内AI大模型的重要参与者，MiniMax的模型进展对国内AI助手产品竞争格局有参考价值，产品经理可关注其实际性能表现与商业化进展。",
+    "score": 65,
+    "priority": "P2",
+    "type": "news",
+    "channels": [
+      "竞品动态",
+      "AI助手"
+    ],
+    "v": 4
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls": {
+    "title_clean": "2027年AI趋势展望：更多AI Agent、IPO与行业警示",
+    "summary": "该文章预测了2027年AI领域的五大趋势，包括AI Agent的进一步发展、AI公司IPO热潮以及行业面临的挑战与警示。对元宝产品经理有参考价值，可帮助把握AI助手和Agent产品的未来发展方向及市场机会。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "AI Agent",
+      "竞品动态",
+      "商业化"
+    ],
+    "v": 4
+  },
+  "https://mp.weixin.qq.com/s/6WZmOBBO76mZzEEFpM-6kA": {
+    "title_clean": "MAGI-2：开源前沿视频模型",
+    "summary": "MAGI-2正式开源，为全球开发者提供新的前沿视频生成模型。这对元宝产品经理具有重要参考价值，特别是在视频生成和多模态AI领域的技术发展方面，可能影响产品在视频内容生成和多媒体交互方面的能力规划。",
+    "score": 75,
+    "priority": "P1",
+    "type": "news",
+    "channels": [
+      "多模态",
+      "AI助手",
+      "服务场景"
+    ],
+    "v": 4
   }
 }
